@@ -14,7 +14,7 @@ Domain → DNS → Hosting → Website Live → DNS Check → TLS Certificate �
 نه لزوماً. باز شدن سایت یک Reality است؛ فعال بودن DNS یک Reality دیگر؛ آماده بودن گواهی (TLS Certificate) مرحله‌ای دیگر؛ و Enforce HTTPS نیز مرحله‌ای جداست. این مراحل را با هم یکی ندان.
 
 ## ۲. Fact / Evidence / Unknown
-- FACT: Website opens. EVIDENCE: مرورگر صفحه را با موفقیت بارگذاری می‌کند.
+- FACT: Website opened on the tested client. EVIDENCE: مرورگر آزمایش‌شده صفحه را با موفقیت بارگذاری کرد.
 - FACT: GitHub reports DNS check successful. EVIDENCE: در تنظیمات GitHub Pages عبارت «DNS check successful» دیده می‌شود.
 - FACT: Certificate provisioning/activation has progressed. EVIDENCE: فقط همان وضعیت دقیقی که GitHub نشان می‌دهد.
 - UNKNOWN: آیا HTTPS enforcement آماده است یا نه، تا وقتی GitHub گزینه را فعال کند یا redirect مستقل verify شود.
@@ -25,6 +25,7 @@ Domain → DNS → Hosting → Website Live → DNS Check → TLS Certificate �
 
 ## ۴. GitHub Pages Reality Flow
 Repository → Settings → Pages. Custom Domain را ببین. وضعیت DNS را بخوان. وضعیت certificate را بخوان. وضعیت Enforce HTTPS را ببین. چیزی را بدون فهم تغییر نده. وقتی Enforce HTTPS آماده شد، آن را طبق مستندات رسمی GitHub فعال کن. بعد HTTP و HTTPS را جدا Reality-test کن.
+Reality Note: طبق مستندات GitHub، پس از تنظیم custom domain ممکن است تا ۲۴ ساعت طول بکشد تا گزینهٔ Enforce HTTPS در دسترس قرار گیرد. بنابراین unavailable بودن موقت این گزینه به‌تنهایی اثبات نمی‌کند که DNS یا سایت خراب است.
 
 ## ۵. مهم‌ترین هشدار
 وقتی چیزی pending است، از ترس شروع به تغییر تصادفی این موارد نکن: DNS، A records، CNAME، MX، Email records، Custom Domain.
@@ -43,7 +44,7 @@ Repository → Settings → Pages. Custom Domain را ببین. وضعیت DNS �
 | Observed Problem | Do Not Assume | Check |
 |---|---|---|
 | Not secure | Website is broken | HTTP or HTTPS? Certificate status? Enforce HTTPS status? |
-| Enforce HTTPS disabled | DNS is broken | GitHub certificate/provisioning status |
+| Enforce HTTPS unavailable | DNS is broken | GitHub certificate/provisioning status |
 | Website works on one device differently from another | One device proves global Reality | URL, browser state/cache, HTTPS status, another independent test |
 
 ## ۸. Tina Principle
