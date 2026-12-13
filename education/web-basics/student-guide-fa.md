@@ -1,106 +1,130 @@
-# روش‌های مدرن ساخت و انتشار وب‌سایت — جزوهٔ دانشجویی
+# Tina World Systems Education
+## Modern Ways to Build and Publish a Website
+### University Edition v1.0 — Beginner Level
+راهنمای آموزشی مستقل از Tina World Systems؛ ادعای تأیید یا اعتبار دانشگاهی ندارد.
+روش یادگیری هر فصل: Learn → Try → Observe → Explain
 
-## فصل ۱: از صفر شروع کنیم
-- **وب‌سایت (Website)**: مجموعه‌ای از صفحه‌ها زیر یک نام. تشبیه: یک خانه.
-- **صفحهٔ وب (Web Page)**: یک صفحه از آن خانه؛ یک اتاق.
-- **مرورگر (Browser)**: برنامه‌ای که صفحه را نشان می‌دهد؛ پنجرهٔ نگاه تو.
-- **دامنه (Domain)**: نام سایت، مثل tinaworldsystems.com؛ آدرس خانه.
-- **DNS**: دفترچهٔ آدرس اینترنت؛ نام را به مقصد وصل می‌کند.
-- **هاستینگ (Hosting)**: جایی که فایل‌های سایت نگهداری و تحویل داده می‌شوند؛ خود ساختمان.
-- **سرور (Server)**: کامپیوتری که به درخواست مرورگر جواب می‌دهد.
-- **مخزن (Repository)**: پوشهٔ پروژه با تاریخچهٔ تغییرات (Git).
-- **Frontend**: بخشی که کاربر می‌بیند و در مرورگر اجرا می‌شود.
-- **Backend**: منطق سمت سرور که کاربر نمی‌بیند.
-- **Database**: محل نگهداری منظم داده‌ها.
-تشبیه‌ها برای فهم‌اند؛ تعریف فنی همان جملهٔ اول هر مورد است.
-تمرین: برای یک سایت دلخواه، دامنه و هاستینگش را جدا نام ببر.
+## این جزوه چه چیزی را آموزش نمی‌دهد؟
+امنیت کامل production، مهندسی پیشرفتهٔ backend، DevOps حرفه‌ای، مدیریت database و penetration testing. این جزوه مقدمه است.
 
-## فصل ۲: سه زبان پایه
-- HTML = ساختار (structure): تیتر، پاراگراف، لینک، تصویر.
-- CSS = ظاهر (presentation): رنگ، فاصله، چیدمان.
-- JavaScript = رفتار در مرورگر (behavior): کلیک، تغییر صفحه بدون بارگذاری دوباره.
-تمرین: یک تیتر HTML بنویس، با CSS رنگش کن، با JavaScript یک دکمه اضافه کن.
+## فصل ۱: وب از چه قطعاتی ساخته شده؟
+Concept: وب‌سایت مجموعه‌ای از صفحه‌ها زیر یک نام است. دامنه (Domain) نام سایت است؛ DNS نام را به مقصد وصل می‌کند؛ هاستینگ (Hosting) جایی است که فایل‌ها نگهداری و تحویل داده می‌شوند؛ سرور (Server) به درخواست مرورگر جواب می‌دهد؛ مخزن (Repository) پوشهٔ پروژه با تاریخچهٔ تغییرات است؛ Frontend بخش قابل مشاهده در مرورگر و Backend منطق سمت سرور است؛ Database محل نگهداری منظم داده‌هاست. تشبیه خانه و آدرس فقط برای فهم است، نه تعریف فنی.
+Example: در یک سایت واقعی، نام دامنه با محل فایل‌ها یکی نیست.
+Reality Note: داشتن دامنه یعنی سایت داری؟ نه؛ باید جداگانه verify شود که صفحه واقعاً باز می‌شود.
+Try It: برای یک سایت دلخواه، دامنه و هاستینگش را جدا نام ببر.
+Check Yourself: DNS چه کاری می‌کند؟
 
-## فصل ۳: Static در برابر Dynamic
-سایت Static از فایل‌های آماده تشکیل شده: portfolio، رزومه، سایت سادهٔ شرکت، مستندات، landing page.
-وقتی login، دادهٔ خصوصی هر کاربر، عملیات database، secret سمت سرور یا API اختصاصی لازم است، backend لازم می‌شود.
-اما مطلق‌گویی نکن: خیلی از تعامل‌ها با JavaScript در مرورگر و بدون backend انجام می‌شوند.
-تمرین: برای هر مثال بگو static کافی است یا backend لازم است و چرا.
+## فصل ۲: HTML، CSS، JavaScript
+Concept: HTML ساختار صفحه است؛ CSS ظاهر و چیدمان؛ JavaScript زبان برنامه‌نویسی وب برای رفتار، منطق و تعامل است و در این جزوه تمرکز روی اجرای آن در مرورگر است.
+Example: تیتر با HTML، رنگش با CSS، واکنش دکمه با JavaScript.
+Reality Note: JavaScript فقط «تغییر صفحه» نیست؛ منطق برنامه هم با آن نوشته می‌شود.
+Try It: یک تیتر بنویس، رنگش کن، یک دکمهٔ تعاملی اضافه کن.
+Check Yourself: هر سه زبان چه نقشی دارند؟
 
-## فصل ۴: روش‌های انتشار
-- **GitHub Pages**: هاستینگ static از داخل repository؛ برای دانشجوی کدنویس عالی؛ مدیریت سرور ندارد؛ custom domain دارد؛ backend ندارد.
-- **Static/Edge hosting platforms** (مثل Cloudflare Pages، Netlify، Vercel): انتشار از Git با CDN و TLS آماده؛ بعضی‌ها function هم دارند.
-- **Website builders** (مثل WordPress.com، Wix): بدون کدنویسی؛ سریع، ولی کنترل کمتر.
-- **Shared hosting سنتی**: هاست اشتراکی با پنل؛ برای سایت‌های کلاسیک.
-- **VPS**: سرور مجازی خودت؛ کنترل کامل، ولی patch و امنیت و نگهداری با توست.
-- **Serverless/Full-stack platforms**: frontend و function و database managed کنار هم.
-- **Local only**: فقط روی کامپیوتر خودت؛ برای یادگیری، نه انتشار.
-هر روش را وقتی انتخاب نکن که نیازت را پوشش نمی‌دهد: مثلاً Pages برای login و database کافی نیست؛ VPS برای یک صفحهٔ ساده زیادی است.
+## فصل ۳: Static و Dynamic
+Concept: سایت Static از فایل‌های آماده تشکیل شده: portfolio، رزومه، سایت سادهٔ شرکت، مستندات. بسیاری از قابلیت‌هایی مثل login، دادهٔ خصوصی، database و منطق محرمانه به backend یا managed service مناسب نیاز دارند؛ لزوماً backend اختصاصی خودت نه.
+Example: صفحهٔ معرفی شرکت static کافی است؛ پنل کاربری به backend یا سرویس managed نیاز دارد.
+Reality Note: بعضی تعامل‌ها با JavaScript در مرورگر و بدون backend انجام می‌شوند.
+Try It: سه مثال را طبقه‌بندی کن: static، backend، یا managed service.
+Check Yourself: چرا secret نباید در frontend باشد؟
 
-## فصل ۵: درخت تصمیم
-فقط یک صفحهٔ ساده می‌خواهی؟ → Static hosting.
-می‌خواهی کدنویسی یاد بگیری؟ → GitHub Pages یا static platform.
-login/database لازم داری؟ → Backend یا managed service.
-می‌خواهی مدیریت سرور یاد بگیری؟ → VPS تمرینی.
-اصلاً کدنویسی نمی‌خواهی؟ → Website builder.
+## فصل ۴: روش‌های مدرن انتشار
+Concept: Static hosting فایل آماده تحویل می‌دهد؛ Git-connected hosting با هر push منتشر می‌کند؛ Website builderها low-code/no-code هستند و قابلیتشان بسته به ابزار و نیاز متفاوت است؛ Shared hosting هاست اشتراکی کلاسیک است؛ VPS سرور مجازی خودت است؛ Serverless و Edge platformها اجرا را بدون مدیریت مستقیم سرور می‌دهند و قابلیت backendشان Depends on platform است؛ Managed backend serviceها authentication و database آماده می‌دهند. نام providerها فقط مثال‌اند، نه تبلیغ.
+Example: GitHub Pages نمونهٔ static hosting از repository است.
+Reality Note: قابلیت هر provider را از مستندات رسمی خودش بخوان؛ ادعای provider تا وقتی تست نکرده‌ای، Fact تو نیست.
+Try It: برای پروژه‌ات یک روش انتخاب کن و دلیلش را در دو جمله بنویس.
+Check Yourself: کدام روش مدیریت سرور می‌خواهد؟
 
-## فصل ۶: مطالعهٔ موردی واقعی — Tina World Systems
-دامنه tinaworldsystems.com و ایمیل شرکت نزد Porkbun است؛ source در GitHub repository است؛ هاستینگ static با GitHub Pages است؛ HTTPS با TLS همان پلتفرم برقرار شد؛ ایمیل شرکت touraj@tinaworldsystems.com است.
-درس: Domain، email، source و hosting چهار چیز جدا هستند و لازم نیست یک شرکت همه را کنترل کند.
+## فصل ۵: انتخاب معماری با کمترین پیچیدگی
+Concept: Use the simplest architecture that satisfies the real requirement. پیچیدگی افتخار نیست.
+Example: Portfolio ساده → Static. سایت شرکتی ساده → Static. Login و دادهٔ خصوصی → Managed/backend capability. پردازش اختصاصی طولانی → ممکن است backend/server runtime مناسب لازم باشد.
+Reality Note: معماری پیچیده‌تر یعنی خرابی و نگهداری بیشتر، بدون سود واقعی.
+Try It: برای سه سناریو ساده‌ترین معماری را انتخاب کن.
+Check Yourself: چرا برای یک صفحهٔ ساده VPS انتخاب خوبی نیست؟
 
-## فصل ۷: پشت صحنه
-دانشجو سایت را می‌نویسد → Repository → Hosting platform → DNS → Domain → Browser.
-و HTTPS یعنی اتصال مرورگر به هاستینگ رمزگذاری و هویتش تأیید می‌شود (TLS).
+## فصل ۶: Serverless ≠ No Servers
+Concept: سرورها هنوز وجود دارند. تفاوت این است که developer لزوماً آن سرورها را مستقیم provision، patch و scale نمی‌کند.
+Example: function کوچکی که با هر درخواست روی زیرساخت provider اجرا می‌شود.
+Reality Note: «بدون سرور» شعار بازاریابی است؛ مسئولیت دقیق را مستندات provider مشخص می‌کند.
+Try It: تفاوت «سرور نیست» و «من سرور مدیریت نمی‌کنم» را توضیح بده.
+Check Yourself: در serverless چه چیزی هنوز با توست؟ (کد و داده و قرارداد.)
 
-## فصل ۸: Lab — اولین سایتت را منتشر کن
-۱) یک repository عمومی بساز. ۲) فایل index.html با یک تیتر بساز. ۳) در Settings → Pages انتشار از branch اصلی را فعال کن. ۴) URL منتشرشده را باز کن و ببین. ۵) Custom domain مرحلهٔ پیشرفتهٔ اختیاری است.
-هیچ password یا secret داخل source نگذار.
+## فصل ۷: مطالعهٔ موردی واقعی — Tina World Systems
+Concept: اجزای مستقل به هم وصل شدند: Domain و DNS و Email نزد یک provider؛ Repository و Static Hosting نزد GitHub؛ Custom Domain روی همان دامنه؛ TLS/HTTPS از پلتفرم هاستینگ. ایمیل شرکت touraj@tinaworldsystems.com جدا از وب‌سایت کار می‌کند.
+Example و درس: تغییر Website DNS نباید کورکورانه Email DNS (رکوردهای MX و مانند آن) را خراب کند.
+Reality Note: موفقیت وب‌سایت جدا از سلامت ایمیل verify می‌شود.
+Try It: هفت قطعهٔ این معماری را فهرست کن.
+Check Yourself: چرا حذف رکورد MX خطرناک است؟
 
-## فصل ۹: مسیرهای دیگر
-- No-Code Beginner: با builder شروع کن.
-- Static Coding Beginner: HTML/CSS/JS + Pages.
-- Managed/Serverless Beginner: بعد از static، یک API کوچک با function تجربه کن.
-- Traditional Server Student: Linux و مدیریت سرور روی VPS تمرینی.
+## فصل ۸: پشت صحنه و HTTPS
+Concept: دانشجو می‌نویسد → Repository → Hosting منتشر می‌کند. کاربر دامنه را می‌زند → Browser از DNS مقصد را می‌پرسد → Hosting صفحه را تحویل می‌دهد. HTTPS از TLS برای ارتباط امن استفاده می‌کند و certificate در احراز هویت سایت نقش دارد.
+Example: قفل کنار آدرس در مرورگر نشانهٔ همین اتصال است.
+Reality Note: HTTPS سالم یعنی اتصال امن است، نه اینکه backend حتماً امن است.
+Try It: زنجیره را در چهار قدم با زبان خودت توضیح بده.
+Check Yourself: certificate چه نقشی دارد؟
 
-## فصل ۱۰: Serverless بدون تبلیغات
-Serverless یعنی سروری وجود ندارد؟ نه. یعنی تو مستقیم سرور زیرین را مدیریت نمی‌کنی؛ مسئولیت دقیق به provider بستگی دارد.
+## فصل ۹: Lab — اولین سایتت را منتشر کن
+Do: یک repository عمومی بساز. Why: source و تاریخچه‌اش یک جای مشخص داشته باشد.
+Do: فایل index.html با یک تیتر بساز. Why: صفحهٔ ورودی سایت همین فایل است.
+Do: در تنظیمات هاستینگ، انتشار از branch اصلی را فعال کن. Why: فایل‌ها باید از repository به هاستینگ برسند.
+Do: URL منتشرشده را باز کن. Why: پیام موفقیت کافی نیست؛ Reality را ببین.
+Do (اختیاری پیشرفته): Custom domain با تنظیم DNS. Why: نام خودت روی سایت باشد؛ رکوردهای ایمیل را دست نزن.
+Reality Test پایان Lab: URL opens? Correct content? Mobile works? HTTPS status? No secrets exposed?
+Check Yourself: اگر URL باز نشد، اول چه چیزی را بررسی می‌کنی؟
 
-## فصل ۱۱: کارهایی که نباید بکنی
-Password و API key داخل GitHub نگذار؛ database password داخل JavaScript نگذار؛ سند شخصی منتشر نکن؛ رکورد DNS را بدون فهم حذف نکن؛ رکوردهای MX ایمیل را هنگام تغییر DNS سایت پاک نکن؛ هشدار HTTP را نادیده نگیر؛ پیام موفقیت را مساوی Reality فرض نکن.
+## فصل ۱۰: امنیت و Secret
+Concept: Password و API key داخل repository عمومی نگذار؛ database password داخل JavaScript نگذار؛ سند شخصی منتشر نکن؛ رکورد DNS را بدون فهم حذف نکن؛ هشدار HTTP را نادیده نگیر.
+Example: repository عمومی یعنی هرکس فایل‌ها را می‌بیند؛ secret لو رفته باید عوض شود، حذف از repo کافی نیست.
+Reality Note: پیام موفقیت مساوی Reality نیست.
+Try It: سه مورد را انتخاب کن و پیامد هرکدام را بنویس.
+Check Yourself: چرا حذف secret از repo کافی نیست؟
 
-## فصل ۱۲: Reality Test دانشجو
-Source Ready ≠ Website Live؛ Website Live ≠ HTTPS Working؛ HTTPS Working ≠ Backend Secure؛ Build Success ≠ Correct Result.
-چک کن: URL باز می‌شود؟ محتوا درست است؟ HTTPS سالم است؟ موبایل درست است؟ لینک‌ها کار می‌کنند؟ چیز محرمانه‌ای public نشده؟ سرویس‌های قبلی (مثل ایمیل) سالم مانده‌اند؟
+## فصل ۱۱: Reality Test دانشجو
+Concept: Source Ready ≠ Website Live؛ Website Live ≠ HTTPS Working؛ HTTPS Working ≠ Backend Secure؛ Build Success ≠ Correct Result.
+Example: سایت باز می‌شود ولی HTTPS خراب است — هنوز PASS نیست.
+Try It: چک‌لیست را روی سایت خودت اجرا کن: URL، محتوا، HTTPS، موبایل، لینک‌ها، نبود secret، سلامت سرویس‌های قبلی.
+Check Yourself: چهار نابرابری را از حفظ بگو.
 
-## فصل ۱۳: خرابی‌های رایج
-- 404: Pages فعال نیست، branch اشتباه، یا فایل ورودی نیست → تنظیمات را verify کن؛ فرض نکن سایت خراب است.
-- DNS resolve نمی‌شود: رکورد اشتباه یا propagation → صبر و بررسی رکورد؛ فرض نکن دامنه از دست رفته.
+## فصل ۱۲: Failure Intelligence — عیب‌یابی
+مدل هر خرابی: Observed Problem → Known Evidence → Possible Causes → What to Check → What Not to Assume.
+- 404: Pages خاموش، branch اشتباه، فایل ورودی گمشده → تنظیمات انتشار را چک کن؛ فرض نکن سایت نابود شده.
+- DNS failure: رکورد اشتباه یا propagation → رکورد و صبر؛ فرض نکن دامنه از دست رفته.
 - TLS pending: certificate در حال صدور → صبر کن؛ فرض نکن DNS خراب است.
-- تصویر/CSS لود نمی‌شود: مسیر فایل اشتباه → path را چک کن.
-- Secret لو رفته: فوراً عوضش کن؛ حذف از repo کافی نیست.
+- Broken CSS/image: مسیر فایل اشتباه → path را چک کن.
+- Wrong branch/source: انتشار از جای اشتباه → تنظیمات را با repository مقایسه کن.
+- Exposed secret: فوراً rotate کن؛ فرض نکن حذف کافی است.
+- Email failure after DNS change: رکورد MX آسیب دیده → رکوردهای ایمیل را برگردان؛ فرض نکن وب‌سایت مقصر است.
+Try It (Break/Fix): در محیط تمرینی یک مسیر تصویر را عمداً اشتباه کن، علتش را پیدا و درستش کن.
+Check Yourself: برای 404 سه علت ممکن نام ببر.
 
-## فصل ۱۴: چه چیزی عوض شده؟
-امروز لازم نیست اول سرور مدیریت کنی: انتشار متصل به Git، static hosting و CDN، TLS آماده، preview deployment، serverless function، database و authentication managed، object storage و CI/CD آماده وجود دارد. این‌ها ابزارند، نه جادو.
-
-## فصل ۱۵: سرور واقعی کجا معنا دارد؟
-یادگیری Linux و مدیریت سرور، پردازش طولانی، runtime خاص، کنترل پایدار، یا وقتی محدودیت managed/serverless جواب نمی‌دهد.
-
-## فصل ۱۶: جدول مقایسه
+## فصل ۱۳: جدول مقایسه
 | Method | Difficulty | Coding | Server Mgmt | Good For | Backend | Custom Domain | Limitation |
 |---|---|---|---|---|---|---|---|
-| GitHub Pages | کم | بله | نه | سایت static | نه | بله | فقط static |
-| Static/Edge platform | کم | بله | نه | سایت + function سبک | محدود | بله | محدودیت پلتفرم |
-| Website builder | خیلی کم | نه | نه | شروع سریع | محدود | بله | کنترل کم |
+| Static hosting | کم | بله | نه | سایت static | نه | بله | فقط static |
+| Static/Edge platform | کم | بله | نه | سایت + function سبک | Depends on platform | بله | محدودیت پلتفرم |
+| Website builder | خیلی کم | low/no-code | نه | شروع سریع | محدود | بله | کنترل کم |
 | Shared hosting | متوسط | گاهی | کم | سایت کلاسیک | بله | بله | انعطاف کم |
 | VPS | زیاد | بله | بله | کنترل کامل | بله | بله | نگهداری با تو |
 | Serverless platform | متوسط | بله | نه | اپ مدرن | بله | بله | وابستگی به provider |
+Try It (Compare): دو ردیف را برای پروژه‌ات مقایسه کن.
 
-## فصل ۱۷: فرهنگ لغت
-HTML ساختار صفحه؛ CSS ظاهر؛ JavaScript رفتار مرورگر؛ Domain نام سایت؛ DNS دفتر آدرس؛ Hosting محل فایل‌ها؛ Server پاسخ‌دهنده به درخواست؛ Static فایل آماده؛ Dynamic ساخته‌شده با دادهٔ زنده؛ Frontend سمت کاربر؛ Backend سمت سرور؛ API قرارداد ارتباط برنامه‌ها؛ Database نگهدارندهٔ داده؛ Repository پوشهٔ پروژه با تاریخچه؛ Git ابزار تاریخچه؛ GitHub میزبان repository؛ CDN شبکهٔ تحویل نزدیک کاربر؛ TLS رمزگذاری اتصال؛ HTTPS وب امن؛ Deployment انتشار؛ CI/CD ساخت و انتشار خودکار؛ Serverless اجرا بدون مدیریت سرور؛ Function قطعه‌کد کوچک اجراشونده با رویداد؛ Object Storage نگهداری فایل؛ Authentication اثبات هویت؛ Secret راز مثل کلید؛ Environment Variable تنظیم بیرون از کد.
+## فصل ۱۴: فرهنگ لغت و مسیر یادگیری
+HTML ساختار؛ CSS ظاهر؛ JavaScript زبان برنامه‌نویسی وب؛ Domain نام سایت؛ DNS دفتر آدرس؛ Hosting محل فایل‌ها؛ Server پاسخ‌دهنده؛ Static فایل آماده؛ Dynamic ساخته‌شده با دادهٔ زنده؛ Frontend سمت کاربر؛ Backend سمت سرور؛ API قرارداد برنامه‌ها؛ Database نگهدارندهٔ داده؛ Repository پروژه با تاریخچه؛ Git ابزار تاریخچه؛ CDN تحویل نزدیک کاربر؛ TLS رمزگذاری و احراز هویت اتصال؛ HTTPS وب امن؛ Deployment انتشار؛ CI/CD ساخت و انتشار خودکار؛ Serverless اجرا بدون مدیریت مستقیم سرور؛ Function قطعه‌کد رویدادی؛ Object Storage نگهداری فایل؛ Authentication اثبات هویت؛ Secret راز؛ Environment Variable تنظیم بیرون از کد.
+مسیر: Level 0 وب چطور کار می‌کند؛ 1 HTML؛ 2 CSS؛ 3 JavaScript؛ 4 Git؛ 5 انتشار static؛ 6 دامنه و DNS و HTTPS؛ 7 API؛ 8 Database و Authentication؛ 9 Serverless در برابر سرور سنتی؛ 10 پروژهٔ full-stack کوچک.
+Try It: سطح فعلی‌ات و قدم بعدی را بنویس.
 
-## فصل ۱۸: مسیر یادگیری
-Level 0 وب چطور کار می‌کند؛ 1 HTML؛ 2 CSS؛ 3 JavaScript؛ 4 Git و Repository؛ 5 انتشار static؛ 6 دامنه و DNS و HTTPS؛ 7 API؛ 8 Database و Authentication؛ 9 Serverless در برابر سرور سنتی؛ 10 پروژهٔ full-stack کوچک.
-برای اولین سایت لازم نیست همه را طی کنی.
+## پروژهٔ نهایی: Build and Publish Your First Website
+یکی را انتخاب کن: Portfolio، Class Project، Résumé، یا Simple Organization Page.
+یک صفحه بساز، در repository بگذار، منتشر کن، URL تحویل بده، Reality checklist را اجرا کن، معماری را در یک پاراگراف توضیح بده، و بگو اگر روزی database لازم شد چه چیزی باید تغییر کند.
 
-## منابع
-MDN Web Docs (developer.mozilla.org)، GitHub Docs (docs.github.com)، مستندات رسمی هر پلتفرم.
+## Final Student Checklist
+باید بتوانی توضیح دهی: Domain چیست؟ DNS چیست؟ Hosting چیست؟ Frontend و Backend چه فرقی دارند؟ Static و Dynamic چه فرقی دارند؟ چرا secret نباید در repository عمومی باشد؟ و چطور Reality سایتت را خودت verify می‌کنی؟
+
+## Sources
+- MDN Web Docs — "How the Web works": https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Web_standards/How_the_web_works
+- MDN Web Docs — HTML/CSS/JavaScript basics: https://developer.mozilla.org/en-US/docs/Learn_web_development
+- GitHub Docs — "About GitHub Pages": https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages
+- GitHub Docs — "Creating a GitHub Pages site": https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site
+- GitHub Docs — "Managing a custom domain for your GitHub Pages site": https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site
+- GitHub Docs — "Securing your GitHub Pages site with HTTPS": https://docs.github.com/en/pages/getting-started-with-github-pages/securing-your-github-pages-site-with-https
+قابلیت متغیر هر provider از مستندات رسمی همان provider خوانده شود؛ قیمت و limit در این جزوه نیامده است.
