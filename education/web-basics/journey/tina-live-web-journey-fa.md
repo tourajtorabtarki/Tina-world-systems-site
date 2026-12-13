@@ -18,7 +18,7 @@ What We Actually Did: repository عمومی tina-world-systems-site ساخته �
 نه. Source Ready ≠ Website Live. Reality Test: URL عمومی را در مرورگر باز کن و صفحهٔ درست را ببین؛ وجود فایل در repository کافی نیست.
 
 ## سؤال ۴ تا ۶: index.html چیست؟ چرا مرورگر صفحهٔ اصلی را پیدا می‌کند؟ HTML/CSS/JavaScript چه فرقی دارند؟
-index.html فایل ورودی پیش‌فرض صفحهٔ اصلی است؛ سرور هنگام درخواست ریشهٔ سایت معمولاً همین فایل را تحویل می‌دهد. HTML ساختار، CSS ظاهر و چیدمان، JavaScript زبان برنامه‌نویسی وب برای رفتار و منطق است (در این آموزش تمرکز روی مرورگر).
+index.html نام رایجی برای فایل ورودی صفحهٔ اصلی سایت‌های static است. اینکه یک platform دقیقاً چگونه فایل ورودی را انتخاب می‌کند باید از مستندات همان platform بررسی شود. HTML ساختار، CSS ظاهر و چیدمان، JavaScript زبان برنامه‌نویسی وب برای رفتار و منطق است (در این آموزش تمرکز روی مرورگر).
 
 ## سؤال ۷ و ۸: repository چگونه Website می‌شود؟ Settings → Pages مخصوص چیست؟
 با فعال‌کردن GitHub Pages، GitHub فایل‌های branch انتخاب‌شده را منتشر می‌کند. مسیر Settings → Pages مخصوص GitHub Pages است؛ providerهای دیگر ممکن است مسیر متفاوتی داشته باشند.
@@ -26,10 +26,11 @@ What We Actually Did: Touraj Pages را از branch اصلی فعال کرد. Ev
 
 ## سؤال ۹: چطور tinaworldsystems.com را به سایت GitHub وصل کنم؟
 Domain، DNS، GitHub Pages و Custom Domain را جدا نگه دار: نام دامنه نزد Porkbun، رکوردهای DNS مسیر را نشان می‌دهند، GitHub Pages فایل‌ها را تحویل می‌دهد، Custom Domain تنظیم GitHub برای شناختن نام توست. جزئیات از مستندات رسمی GitHub خوانده شود.
-What We Actually Did: رکوردهای A دامنهٔ اصلی به GitHub Pages و CNAME برای www تنظیم شدند؛ رکوردهای ایمیل دست نخوردند. Reality Test: https://tinaworldsystems.com باز شد (200). PASS.
+What We Actually Did: رکوردهای A دامنهٔ اصلی به GitHub Pages و CNAME برای www تنظیم شدند؛ رکوردهای ایمیل دست نخوردند. Reality Test: https://tinaworldsystems.com باز شد (200). Website delivery on the custom domain: PASS. این verdict سلامت Email یا HTTPS enforcement را ثابت نمی‌کند.
 
 ## سؤال ۱۰ تا ۱۳: DNS چیست؟ A record؟ CNAME؟ چرا نتیجه فوراً همه‌جا یکسان نیست؟
-DNS سامانهٔ نگاشت نام دامنه به منابع شبکه است؛ «دفتر آدرس» فقط analogy است. A record نام را به نشانی IPv4 وصل می‌کند. CNAME نام را به نام دیگری وصل می‌کند. طبق مستندات GitHub، تغییرات DNS ممکن است برای propagation زمان نیاز داشته باشند؛ پس نتیجه ممکن است مدتی همه‌جا یکسان نباشد.
+DNS سامانهٔ نگاشت نام دامنه به منابع شبکه است؛ «دفتر آدرس» فقط analogy است. A record نام را به نشانی IPv4 وصل می‌کند. CNAME نام را به نام دیگری وصل می‌کند. طبق مستندات GitHub، تغییرات DNS ممکن است تا ۲۴ ساعت برای propagation زمان نیاز داشته باشند؛ پس نتیجه ممکن است مدتی همه‌جا یکسان نباشد.
+Reality Note: سه زمان را یکی ندان: DNS propagation (طبق GitHub Docs تا ۲۴ ساعت)، HTTPS availability پس از تنظیم custom domain (طبق GitHub troubleshooting تا یک ساعت) و availability گزینهٔ Enforce HTTPS (طبق GitHub Docs تا ۲۴ ساعت) سه وضعیت متفاوت‌اند و باید جدا بررسی شوند؛ این‌ها یک تایمر واحد نیستند.
 
 ## سؤال ۱۴: اگر Website مشکل داشت، همهٔ DNS records را پاک کنم؟
 NO. DNS ممکن است همزمان سرویس‌های مستقل را پشتیبانی کند. Email و Website سرویس‌های معماری جدا هستند. A/AAAA/CNAME/MX/SPF/DKIM/DMARC نقش‌های یکسان ندارند. هیچ رکوردی را فقط چون نمی‌دانی چیست حذف نکن.

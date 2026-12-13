@@ -18,7 +18,7 @@ What We Actually Did: The public repository tina-world-systems-site was created;
 No. Source Ready ≠ Website Live. Reality Test: open the public URL and see the correct page; a file existing in a repository is not enough.
 
 ## Q4–Q6: What is index.html? Why does the browser find the home page? HTML vs CSS vs JavaScript?
-index.html is the default entry file of the home page; for a request to the site root the server usually delivers this file. HTML is structure, CSS is appearance and layout, JavaScript is the web's programming language for behavior and logic (in this course, focused on the browser).
+index.html is a common name for the home-page entry file of static sites. Exactly how a platform selects its entry file must be checked in that platform's documentation. HTML is structure, CSS is appearance and layout, JavaScript is the web's programming language for behavior and logic (in this course, focused on the browser).
 
 ## Q7–Q8: How does a repository become a website? What is Settings → Pages?
 Enabling GitHub Pages makes GitHub publish the chosen branch's files. The Settings → Pages flow is specific to GitHub Pages; other providers may use different flows.
@@ -26,10 +26,11 @@ What We Actually Did: Touraj enabled Pages from the main branch. Evidence: his r
 
 ## Q9: How do I connect tinaworldsystems.com to the GitHub site?
 Keep Domain, DNS, GitHub Pages, and Custom Domain separate: the name lives at Porkbun, DNS records point the way, GitHub Pages delivers files, Custom Domain is GitHub's setting for recognizing your name. Read details in official GitHub documentation.
-What We Actually Did: Apex A records pointed to GitHub Pages and a www CNAME was set; email records were untouched. Reality Test: https://tinaworldsystems.com opened (200). PASS.
+What We Actually Did: Apex A records pointed to GitHub Pages and a www CNAME was set; email records were untouched. Reality Test: https://tinaworldsystems.com opened (200). Website delivery on the custom domain: PASS. This verdict does not prove Email health or HTTPS enforcement.
 
 ## Q10–Q13: What is DNS? A record? CNAME? Why isn't the result identical everywhere immediately?
-DNS is a naming system that maps domain names to network resources; "address book" is only an analogy. An A record maps a name to an IPv4 address. A CNAME maps a name to another name. According to GitHub documentation, DNS changes may need time to propagate, so results may differ for a while.
+DNS is a naming system that maps domain names to network resources; "address book" is only an analogy. An A record maps a name to an IPv4 address. A CNAME maps a name to another name. According to GitHub documentation, DNS changes can take up to 24 hours to propagate, so results may differ for a while.
+Reality Note: Do not merge three timings: DNS propagation (GitHub Docs: up to 24 hours), HTTPS availability after custom-domain configuration (GitHub troubleshooting: up to an hour), and Enforce HTTPS option availability (GitHub Docs: up to 24 hours) are three different states and must be checked separately; they are not one timer.
 
 ## Q14: If the website has a problem, should I delete all DNS records?
 NO. DNS may support independent services at the same time. Email and website are architecturally separate services. A/AAAA/CNAME/MX/SPF/DKIM/DMARC do not have identical roles. Never delete a record just because you don't know what it is.
