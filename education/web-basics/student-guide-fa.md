@@ -1,7 +1,13 @@
+<!-- Edition: University Edition v1.0 | Level: Beginner | Language: Persian | Status: Release Candidate -->
 # Tina World Systems Education
-## Modern Ways to Build and Publish a Website
-### University Edition v1.0 — Beginner Level
-راهنمای آموزشی مستقل از Tina World Systems؛ ادعای تأیید یا اعتبار دانشگاهی ندارد.
+## روش‌های مدرن ساخت و انتشار وب‌سایت
+### راهنمای مقدماتی دانشجویان
+### University Edition v1.0 — Level: Beginner
+Prepared by Tina World Systems Education — Educational Guide
+راهنمای آموزشی مستقل؛ هیچ ادعای accreditation یا تأیید دانشگاهی ندارد.
+
+## این جزوه چه چیزی را آموزش می‌دهد؟
+مفهوم وب، تشخیص دامنه (Domain) و DNS و میزبانی (Hosting)، آشنایی مقدماتی با HTML و CSS و JavaScript، تفاوت Static و Dynamic، زمان نیاز به سمت سرور (Backend)، روش‌های مدرن انتشار، انتشار اولین سایت واقعی، بررسی Reality سایت، اصول اولیهٔ امنیت و Secret، و انتخاب مسیر یادگیری بعدی.
 روش یادگیری هر فصل: Learn → Try → Observe → Explain
 
 ## این جزوه چه چیزی را آموزش نمی‌دهد؟

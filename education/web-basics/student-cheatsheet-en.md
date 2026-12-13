@@ -1,3 +1,4 @@
+<!-- Edition: University Edition v1.0 | Level: Beginner | Language: English | Status: Release Candidate -->
 # Quick Review — Build and Publish a Website (Beginner)
 - Domain is the name; DNS connects name to destination; Hosting holds files; Repository holds project + history.
 - HTML structure; CSS appearance; JavaScript web programming language for behavior and logic (here, in the browser).

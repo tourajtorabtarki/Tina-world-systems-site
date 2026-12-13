@@ -1,7 +1,13 @@
+<!-- Edition: University Edition v1.0 | Level: Beginner | Language: English | Status: Release Candidate -->
 # Tina World Systems Education
 ## Modern Ways to Build and Publish a Website
-### University Edition v1.0 — Beginner Level
-An independent educational guide from Tina World Systems; no university accreditation or endorsement is claimed.
+### A Beginner's Guide for Students
+### University Edition v1.0 — Level: Beginner
+Prepared by Tina World Systems Education — Educational Guide
+An independent educational guide; no accreditation or university endorsement is claimed.
+
+## What This Guide Teaches
+What the web is, telling domain, DNS, and hosting apart, introductory HTML, CSS, and JavaScript, static versus dynamic, when a backend is needed, modern publishing methods, publishing your first real site, verifying its Reality, basic security and secrets, and choosing your next learning path.
 Every chapter follows: Learn → Try → Observe → Explain
 
 ## What This Guide Does Not Teach

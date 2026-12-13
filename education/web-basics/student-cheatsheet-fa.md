@@ -1,3 +1,4 @@
+<!-- Edition: University Edition v1.0 | Level: Beginner | Language: Persian | Status: Release Candidate -->
 # مرور سریع — ساخت و انتشار وب‌سایت (Beginner)
 - Domain نام سایت؛ DNS نام را به مقصد وصل می‌کند؛ Hosting محل فایل‌ها؛ Repository پروژه با تاریخچه.
 - HTML ساختار؛ CSS ظاهر؛ JavaScript زبان برنامه‌نویسی وب برای رفتار و منطق (اینجا در مرورگر).
