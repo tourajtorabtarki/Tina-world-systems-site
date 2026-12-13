@@ -4,46 +4,115 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tina World Systems Corporation</title>
-<meta name="description" content="Tina World Systems Corporation — technology research, systems architecture, software, intelligent systems, and experimental engineering.">
+<meta name="description" content="Tina World Systems Corporation — research in light-based computing, intelligent systems, and evidence-driven engineering.">
 <link rel="canonical" href="https://tinaworldsystems.com/">
 <style>
-body{font-family:system-ui,-apple-system,sans-serif;margin:0;color:#1a1a1a;background:#fff;line-height:1.6}
-main{max-width:760px;margin:0 auto;padding:48px 20px}
-h1{font-size:2rem;margin-bottom:.2em}
-h2{margin-top:2em}
+:root{--ink:#10131a;--muted:#4a5160;--line:#e3e6ee;--accent:#b8860b;--bg:#ffffff;--soft:#f6f7fb}
+*{box-sizing:border-box}
+body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;margin:0;color:var(--ink);background:var(--bg);line-height:1.65}
+header{background:linear-gradient(160deg,#0b0e17 0%,#141a2e 70%,#1c2440 100%);color:#f2f4fa;padding:72px 20px 60px}
+.wrap{max-width:820px;margin:0 auto}
+.eyebrow{letter-spacing:.22em;text-transform:uppercase;font-size:.78rem;color:#d9b45b;margin:0 0 14px}
+h1{font-size:2.6rem;line-height:1.15;margin:0 0 16px;font-weight:700}
+.lede{font-size:1.2rem;color:#c9d1e6;max-width:640px;margin:0}
+main{padding:20px}
+section{padding:34px 0 6px;border-bottom:1px solid var(--line)}
+section:last-of-type{border-bottom:none}
+h2{font-size:1.45rem;margin:0 0 12px}
+h3{font-size:1.08rem;margin:22px 0 6px}
+p{margin:0 0 14px;color:var(--muted)}
+p strong{color:var(--ink)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin:18px 0 26px}
+.card{background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:20px}
+.card h3{margin-top:0}
+.card p{margin:0;font-size:.97rem}
+.rule{border-left:3px solid var(--accent);padding:4px 0 4px 16px;margin:18px 0 26px}
+.rule p{margin:0;font-size:1.05rem;color:var(--ink)}
 a{color:#0b5cad}
-footer{border-top:1px solid #ddd;margin-top:3em;padding-top:1em;color:#555}
+.btn{display:inline-block;background:#0b0e17;color:#fff;text-decoration:none;padding:11px 20px;border-radius:8px;margin:4px 8px 18px 0;font-weight:600}
+footer{border-top:1px solid var(--line);margin-top:20px;padding:26px 20px 44px;color:var(--muted);font-size:.95rem}
+@media(max-width:560px){h1{font-size:2rem}header{padding:52px 20px 44px}}
 </style>
 </head>
 <body>
+<header>
+<div class="wrap">
+<p class="eyebrow">Tina World Systems Corporation</p>
+<h1>Computing with light.<br>Engineering with evidence.</h1>
+<p class="lede">We research light-based and photonic approaches to
+computation, intelligent systems, and the engineering discipline
+required to turn new physical ideas into reliable technology.</p>
+</div>
+</header>
 <main>
-<h1>Tina World Systems Corporation</h1>
-<p>Technology research, systems architecture, software, intelligent
-systems, and experimental engineering.</p>
+<div class="wrap">
 
-<h2>About</h2>
-<p>Tina World Systems Corporation is a technology research company
-working on Tina systems, software research, intelligent systems, and
-experimental technology. Our work is evidence-driven: claims are
-tested against reality before they are published.</p>
+<section>
+<h2>What we pursue</h2>
+<p><strong>Tina World Systems Corporation</strong> is a technology
+research company. Our central question is simple to state and hard
+to answer: <strong>can light itself carry computation</strong> —
+faster, cooler, and more efficiently than moving electrons alone?</p>
+<div class="cards">
+<div class="card">
+<h3>Light-based computing</h3>
+<p>Research into photonic and optical approaches to information
+processing: using the physics of light — its speed, parallelism,
+and wave nature — as a computational resource.</p>
+</div>
+<div class="card">
+<h3>Intelligent systems</h3>
+<p>Software and systems architecture for intelligent machines:
+memory, decision-making, and human–machine collaboration designed
+around verifiable behavior.</p>
+</div>
+<div class="card">
+<h3>Evidence engineering</h3>
+<p>Methods and tools that separate fact from claim: measurement,
+reproducibility, and reality testing before any result is
+published.</p>
+</div>
+</div>
+</section>
 
-<h2>Research</h2>
-<ul>
-<li>Tina systems</li>
-<li>Software research</li>
-<li>Intelligent systems</li>
-<li>Experimental technology</li>
-</ul>
+<section>
+<h2>How we work</h2>
+<p>New physical ideas are easy to announce and hard to prove. Our
+work follows one discipline from first sketch to final result:</p>
+<div class="rule">
+<p><strong>Designed is not implemented. Implemented is not tested.
+Tested is not correct. Reality is the final judge.</strong></p>
+</div>
+<p>Claims are tested against measurement before they are published.
+What is unknown is labeled unknown. What fails is recorded, studied,
+and used to make the next design honest. We believe this discipline —
+not announcement — is how a research company earns trust with
+universities, partners, and the public.</p>
+</section>
 
+<section>
 <h2>Education</h2>
-<p><a href="/education/web-basics/">Education</a> — Web Basics: Modern Ways to Build and Publish a Website (Persian and English).</p>
+<p>We publish what we learn while building. Our education program
+teaches modern web and systems fundamentals in Persian and English,
+drawn from real builds — including the problems, the evidence, and
+the corrections.</p>
+<a class="btn" href="/education/web-basics/">Tina Education — Web Basics</a>
+</section>
 
+<section>
 <h2>Contact</h2>
-<p>Email: <a href="mailto:touraj@tinaworldsystems.com">touraj@tinaworldsystems.com</a></p>
+<p>For research collaboration, academic exchange, and general
+inquiries:</p>
+<p><a href="mailto:touraj@tinaworldsystems.com">touraj@tinaworldsystems.com</a></p>
+</section>
 
-<footer>
-<p>Tina World Systems Corporation</p>
-</footer>
+</div>
 </main>
+<footer>
+<div class="wrap">
+<p>Tina World Systems Corporation — light-based computing research,
+intelligent systems, and evidence-driven engineering.</p>
+</div>
+</footer>
 </body>
 </html>
