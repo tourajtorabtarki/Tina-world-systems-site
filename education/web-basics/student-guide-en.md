@@ -56,7 +56,7 @@ Try It: Explain "no servers exist" versus "I do not manage servers."
 Check Yourself: What remains yours in serverless? (Code, data, contracts.)
 
 ## Chapter 7: Real Case Study — Tina World Systems
-Concept: Independent parts were connected: domain, DNS, and email with one provider; repository and static hosting with GitHub; a custom domain; TLS/HTTPS from the hosting platform. Company email, touraj@tinaworldsystems.com, works separately from the website.
+Concept: Independent parts were connected: domain, DNS, and email with one provider; repository and static hosting with GitHub; a custom domain; TLS/HTTPS from the hosting platform. Email and the website are architecturally separate services, and the health of each should be Reality-tested independently.
 Example and lesson: Changing website DNS must not blindly break email DNS records such as MX.
 Reality Note: Website success and email health are verified separately.
 Try It: List the seven parts of this architecture.
@@ -72,7 +72,7 @@ Check Yourself: What role does the certificate play?
 ## Chapter 9: Lab — Publish Your First Website
 Do: Create a public repository. Why: Source and history need one clear home.
 Do: Create index.html with a heading. Why: It is the site's entry page.
-Do: Enable publishing from the main branch in hosting settings. Why: Files must travel from repository to hosting.
+Do: For this GitHub Pages lab, enable publishing from the main branch in Settings → Pages. Other hosting providers use different setup flows. Why: Files must travel from repository to hosting.
 Do: Open the published URL. Why: A success message is not enough; observe Reality.
 Do (optional advanced): Custom domain via DNS. Why: Your own name on the site; do not touch email records.
 Final Reality Test: URL opens? Correct content? Mobile works? HTTPS status? No secrets exposed?
@@ -94,7 +94,7 @@ Check Yourself: Recite the four inequalities.
 ## Chapter 12: Failure Intelligence — Troubleshooting
 Model: Observed Problem → Known Evidence → Possible Causes → What to Check → What Not to Assume.
 - 404: Pages off, wrong branch, missing entry file → check publishing settings; do not assume the site is destroyed.
-- DNS failure: Wrong record or propagation → verify and wait; do not assume the domain is lost.
+- DNS failure: Verify the DNS configuration and check propagation status; do not assume the domain is lost.
 - TLS pending: Certificate being issued → wait; do not assume DNS is broken.
 - Broken CSS/image: Wrong file path → check paths.
 - Wrong branch/source: Publishing from the wrong place → compare settings with the repository.
@@ -115,7 +115,7 @@ Check Yourself: Name three possible causes of a 404.
 Try It (Compare): Compare two rows for your project.
 
 ## Chapter 14: Glossary and Learning Path
-HTML structure; CSS appearance; JavaScript web programming language; Domain site name; DNS address book; Hosting where files live; Server answers requests; Static ready-made files; Dynamic built from live data; Frontend user side; Backend server side; API program contract; Database data storage; Repository project with history; Git history tool; CDN delivery near users; TLS encryption and authentication of the connection; HTTPS secure web; Deployment publishing; CI/CD automated build and release; Serverless running without directly managing servers; Function small event-run code; Object Storage file storage; Authentication proving identity; Secret a key or password; Environment Variable config outside code.
+HTML structure; CSS appearance; JavaScript web programming language; Domain site name; DNS: a naming system that maps domain names to network resources such as IP addresses ("address book" is only an analogy); Hosting where files live; Server answers requests; Static ready-made files; Dynamic: content or behavior that can change at runtime based on data, users, requests, or program logic; Frontend user side; Backend server side; API program contract; Database data storage; Repository project with history; Git history tool; CDN delivery near users; TLS: a protocol used to secure network communication through encryption, integrity protection, and authentication; HTTPS secure web; Deployment publishing; CI/CD automated build and release; Serverless running without directly managing servers; Function small event-run code; Object Storage file storage; Authentication proving identity; Secret a key or password; Environment Variable config outside code.
 Path: Level 0 how the web works; 1 HTML; 2 CSS; 3 JavaScript; 4 Git; 5 publish static; 6 domain, DNS, HTTPS; 7 API; 8 database and authentication; 9 serverless vs traditional server; 10 a small full-stack project.
 Try It: Write your current level and next step.
 
