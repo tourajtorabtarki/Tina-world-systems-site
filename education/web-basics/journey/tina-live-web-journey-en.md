@@ -25,7 +25,7 @@ Enabling GitHub Pages makes GitHub publish the chosen branch's files. The Settin
 What We Actually Did: Touraj enabled Pages from the main branch. Evidence: his report plus independent observation of the live site.
 
 ## Q9: How do I connect tinaworldsystems.com to the GitHub site?
-Keep Domain, DNS, GitHub Pages, and Custom Domain separate: the name lives at Porkbun, DNS records point the way, GitHub Pages delivers files, Custom Domain is GitHub's setting for recognizing your name. Read details in official GitHub documentation.
+Keep Domain, DNS, GitHub Pages, and Custom Domain separate: the domain was registered/managed at Porkbun, DNS records point the way, GitHub Pages delivers files, Custom Domain is GitHub's setting for recognizing your name. Read details in official GitHub documentation.
 What We Actually Did: Apex A records pointed to GitHub Pages and a www CNAME was set; email records were untouched. Reality Test: https://tinaworldsystems.com opened (200). Website delivery on the custom domain: PASS. This verdict does not prove Email health or HTTPS enforcement.
 
 ## Q10–Q13: What is DNS? A record? CNAME? Why isn't the result identical everywhere immediately?

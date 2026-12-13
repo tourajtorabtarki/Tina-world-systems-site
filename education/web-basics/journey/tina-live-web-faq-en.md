@@ -1,11 +1,11 @@
 <!-- Status: DRAFT / RED-TEAM REQUIRED | Level: Beginner | Language: English -->
 # Real Student Questions — Tina Education
 - "I know nothing; where do I start?" Start by telling Domain, DNS, and Hosting apart. Then build and publish one simple page.
-- "I bought a domain; what's next?" Choose hosting, place an index.html, then connect DNS following that provider's official documentation.
-- "GitHub feels strange; what must I really learn?" Repository, Commit, Push, and Pages are enough to start.
+- "I bought a domain; what's next?" If you choose the Static Site path, prepare the project entry file according to the platform documentation; in this course we use GitHub Pages and index.html.
+- "GitHub feels strange; what must I really learn?" For this beginner course, Repository, Commit, Push, and Pages are enough to get started.
 - "What is a repository?" A project folder with change history.
 - "What are Commit and Push?" A commit records one version of changes; push sends it to GitHub.
-- "What if I break DNS?" The website, email, or both may become unreachable; never delete a record you don't understand.
+- "What if I break DNS?" Depending on which record you change, the website, email, or another service may be affected. Do not delete a record you do not understand.
 - "How do I know I didn't break email?" Test independently: send and receive a test email; Website PASS is not enough.
 - "Why does the site differ on phone and computer?" Possible causes: browser, cache, URL, viewport. Gather Evidence first, then conclude.
 - "Why won't the PDF open?" HTTP 200 is not enough; test the actual file format, size, and opening it.
