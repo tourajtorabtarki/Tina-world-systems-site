@@ -56,7 +56,7 @@ Try It: تفاوت «سرور نیست» و «من سرور مدیریت نمی�
 Check Yourself: در serverless چه چیزی هنوز با توست؟ (کد و داده و قرارداد.)
 
 ## فصل ۷: مطالعهٔ موردی واقعی — Tina World Systems
-Concept: اجزای مستقل به هم وصل شدند: Domain و DNS و Email نزد یک provider؛ Repository و Static Hosting نزد GitHub؛ Custom Domain روی همان دامنه؛ TLS/HTTPS از پلتفرم هاستینگ. ایمیل شرکت touraj@tinaworldsystems.com جدا از وب‌سایت کار می‌کند.
+Concept: اجزای مستقل به هم وصل شدند: Domain و DNS و Email نزد یک provider؛ Repository و Static Hosting نزد GitHub؛ Custom Domain روی همان دامنه؛ TLS/HTTPS از پلتفرم هاستینگ. ایمیل و وب‌سایت از نظر معماری سرویس‌های جداگانه‌اند و سلامت هرکدام باید مستقل Reality-test شود.
 Example و درس: تغییر Website DNS نباید کورکورانه Email DNS (رکوردهای MX و مانند آن) را خراب کند.
 Reality Note: موفقیت وب‌سایت جدا از سلامت ایمیل verify می‌شود.
 Try It: هفت قطعهٔ این معماری را فهرست کن.
@@ -72,7 +72,7 @@ Check Yourself: certificate چه نقشی دارد؟
 ## فصل ۹: Lab — اولین سایتت را منتشر کن
 Do: یک repository عمومی بساز. Why: source و تاریخچه‌اش یک جای مشخص داشته باشد.
 Do: فایل index.html با یک تیتر بساز. Why: صفحهٔ ورودی سایت همین فایل است.
-Do: در تنظیمات هاستینگ، انتشار از branch اصلی را فعال کن. Why: فایل‌ها باید از repository به هاستینگ برسند.
+Do: در تنظیمات هاستینگ، انتشار از branch اصلی را فعال کن (در GitHub Pages مسیر Settings → Pages است؛ مسیر سایر hosting providerها ممکن است متفاوت باشد). Why: فایل‌ها باید از repository به هاستینگ برسند.
 Do: URL منتشرشده را باز کن. Why: پیام موفقیت کافی نیست؛ Reality را ببین.
 Do (اختیاری پیشرفته): Custom domain با تنظیم DNS. Why: نام خودت روی سایت باشد؛ رکوردهای ایمیل را دست نزن.
 Reality Test پایان Lab: URL opens? Correct content? Mobile works? HTTPS status? No secrets exposed?
@@ -94,7 +94,7 @@ Check Yourself: چهار نابرابری را از حفظ بگو.
 ## فصل ۱۲: Failure Intelligence — عیب‌یابی
 مدل هر خرابی: Observed Problem → Known Evidence → Possible Causes → What to Check → What Not to Assume.
 - 404: Pages خاموش، branch اشتباه، فایل ورودی گمشده → تنظیمات انتشار را چک کن؛ فرض نکن سایت نابود شده.
-- DNS failure: رکورد اشتباه یا propagation → رکورد و صبر؛ فرض نکن دامنه از دست رفته.
+- DNS failure: تنظیمات DNS و وضعیت propagation را بررسی کن؛ فرض نکن دامنه از دست رفته.
 - TLS pending: certificate در حال صدور → صبر کن؛ فرض نکن DNS خراب است.
 - Broken CSS/image: مسیر فایل اشتباه → path را چک کن.
 - Wrong branch/source: انتشار از جای اشتباه → تنظیمات را با repository مقایسه کن.
@@ -115,7 +115,7 @@ Check Yourself: برای 404 سه علت ممکن نام ببر.
 Try It (Compare): دو ردیف را برای پروژه‌ات مقایسه کن.
 
 ## فصل ۱۴: فرهنگ لغت و مسیر یادگیری
-HTML ساختار؛ CSS ظاهر؛ JavaScript زبان برنامه‌نویسی وب؛ Domain نام سایت؛ DNS دفتر آدرس؛ Hosting محل فایل‌ها؛ Server پاسخ‌دهنده؛ Static فایل آماده؛ Dynamic ساخته‌شده با دادهٔ زنده؛ Frontend سمت کاربر؛ Backend سمت سرور؛ API قرارداد برنامه‌ها؛ Database نگهدارندهٔ داده؛ Repository پروژه با تاریخچه؛ Git ابزار تاریخچه؛ CDN تحویل نزدیک کاربر؛ TLS رمزگذاری و احراز هویت اتصال؛ HTTPS وب امن؛ Deployment انتشار؛ CI/CD ساخت و انتشار خودکار؛ Serverless اجرا بدون مدیریت مستقیم سرور؛ Function قطعه‌کد رویدادی؛ Object Storage نگهداری فایل؛ Authentication اثبات هویت؛ Secret راز؛ Environment Variable تنظیم بیرون از کد.
+HTML ساختار؛ CSS ظاهر؛ JavaScript زبان برنامه‌نویسی وب؛ Domain نام سایت؛ DNS سامانه‌ای برای نگاشت نام‌های دامنه به اطلاعات موردنیاز شبکه (تشبیه «دفتر آدرس» فقط analogy است)؛ Hosting محل فایل‌ها؛ Server پاسخ‌دهنده؛ Static فایل آماده؛ Dynamic محتوا یا رفتاری که می‌تواند هنگام اجرا بر اساس داده، کاربر یا منطق برنامه تغییر کند؛ Frontend سمت کاربر؛ Backend سمت سرور؛ API قرارداد برنامه‌ها؛ Database نگهدارندهٔ داده؛ Repository پروژه با تاریخچه؛ Git ابزار تاریخچه؛ CDN تحویل نزدیک کاربر؛ TLS پروتکلی که HTTPS برای ارتباط امن از آن استفاده می‌کند و certificate در احراز هویت سایت نقش دارد؛ HTTPS وب امن؛ Deployment انتشار؛ CI/CD ساخت و انتشار خودکار؛ Serverless اجرا بدون مدیریت مستقیم سرور؛ Function قطعه‌کد رویدادی؛ Object Storage نگهداری فایل؛ Authentication اثبات هویت؛ Secret راز؛ Environment Variable تنظیم بیرون از کد.
 مسیر: Level 0 وب چطور کار می‌کند؛ 1 HTML؛ 2 CSS؛ 3 JavaScript؛ 4 Git؛ 5 انتشار static؛ 6 دامنه و DNS و HTTPS؛ 7 API؛ 8 Database و Authentication؛ 9 Serverless در برابر سرور سنتی؛ 10 پروژهٔ full-stack کوچک.
 Try It: سطح فعلی‌ات و قدم بعدی را بنویس.
 
