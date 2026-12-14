@@ -11,6 +11,14 @@ a.btn{display:block;background:#1c2a4a;color:#fff;padding:14px 18px;margin:10px 
 a.btn:hover{background:#273a63}
 .principle{background:#121a30;padding:16px;border-radius:10px;direction:ltr;text-align:left;font-family:monospace}
 </style>
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#0b0e17">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/icon.svg">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Tina">
 </head>
 <body>
 <main>
@@ -42,5 +50,8 @@ Observed Problem → Evidence → Diagnosis → Correction → Independent Reali
 If Diagnosis is not proven, keep it UNKNOWN.
 </div>
 </main>
+<script>
+if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("/sw.js").catch(()=>{}))}
+</script>
 </body>
 </html>

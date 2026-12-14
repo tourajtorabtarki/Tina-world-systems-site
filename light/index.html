@@ -33,6 +33,14 @@ a{color:#0b5cad}
 footer{border-top:1px solid var(--line);margin-top:20px;padding:26px 20px 44px;color:var(--muted);font-size:.95rem}
 @media(max-width:560px){h1{font-size:2rem}header{padding:52px 20px 44px}}
 </style>
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#0b0e17">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/icon.svg">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Tina">
 </head>
 <body>
 <header>
@@ -132,5 +140,8 @@ inquiries:</p>
 intelligent systems, and evidence-driven engineering.</p>
 </div>
 </footer>
+<script>
+if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("/sw.js").catch(()=>{}))}
+</script>
 </body>
 </html>
