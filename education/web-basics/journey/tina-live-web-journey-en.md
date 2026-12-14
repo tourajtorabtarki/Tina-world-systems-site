@@ -41,7 +41,7 @@ Website Works ≠ Email Works. Each has an independent Reality Test. In the Tina
 No. Build Success ≠ Correct Result. Test: URL, correct page, mobile, links, downloads, HTTPS, regression.
 
 ## Q17: Why was Education published separately first?
-After the site launched, the building experience itself became education: Persian and English Student Guides, Quick References, and Education at its own path /education/web-basics/, with the Homepage untouched at first. Reason: reduce the regression surface; test the direct URL first, then integrate into the Homepage if PASS.
+After the site launched, the building experience itself became education: English Student Guides and Quick References, and Education at its own path /education/web-basics/, with the Homepage untouched at first. Reason: reduce the regression surface; test the direct URL first, then integrate into the Homepage if PASS.
 
 ## Q18–Q19: The real PDF bug — if a file URL returns 200, is the file healthy?
 The story without hiding the mistake: first it was reported that the PDFs returned HTTP 200, but a real Reality Test on iPhone showed the Correct Result was wrong. Root cause: the binary upload method was wrong, and files named like PDFs were not the correct binary result (base64 text had been stored).
@@ -62,7 +62,7 @@ The PASSed HTTPS Reality lesson lives in this same path (lesson-https-reality-en
 
 ## Where Did We Start, Where Are We?
 BEFORE: Domain owned; Website state not established / not live in the earlier documented state; Hosting architecture unresolved; GitHub publishing path not yet established in that earlier state; Education not published; HTTPS Reality not established.
-NOW (only with Evidence): Website published; GitHub Pages connected; Custom domain connected; Homepage live; Education linked from Homepage; Persian Student Guide; English Student Guide; Persian Quick Reference; English Quick Reference; HTTPS Reality Lesson FA; HTTPS Reality Lesson EN; Mobile Reality tests performed; PDF delivery failure found through Reality Test and corrected; HTTPS enforcement final state remains whatever current Reality indicates — UNKNOWN is not upgraded to PASS.
+NOW (only with Evidence): Website published; GitHub Pages connected; Custom domain connected; Homepage live; Education linked from Homepage; English Student Guide; English Quick Reference; HTTPS Reality Lesson EN; Mobile Reality tests performed; PDF delivery failure found through Reality Test and corrected; HTTPS enforcement final state remains whatever current Reality indicates — UNKNOWN is not upgraded to PASS.
 
 ## Tina Education Rule
 Every Real Problem Can Become a Lesson — but only when: Observed Problem → Evidence → Diagnosis → Correction → Independent Reality Test → Lesson. If the Diagnosis is not proven, the Lesson keeps that part UNKNOWN.
