@@ -1,0 +1,28 @@
+{
+  "_signature": {
+    "company": "Tina World Systems Corporation",
+    "product": "Tina Accent Profile",
+    "version": "1.0",
+    "date": "2026-12-30",
+    "file": "tina-accent-schema-v1.json",
+    "sha256_of_content": "57d96d44449771dcd5a79535a2bb325e1929486d6fb90351ddba70bff9a5eb9f",
+    "note": "Tamper-evidence: if content changes, fingerprint breaks. Original stays with Tina World Systems Corporation."
+  },
+  "content": {
+    "standard": "Tina Accent Profile Schema",
+    "version": "1.0",
+    "publisher": "Tina World Systems Corporation",
+    "fields": {
+      "id": "stable accent id, e.g. fa-IR-tehran",
+      "name": "human name",
+      "language": "ISO language code",
+      "region": "city/region",
+      "color": "stable color address",
+      "pronunciation_rules": "how it sounds",
+      "avoid": "never become this",
+      "example": "sample phrase",
+      "type": "pronunciation-rules-not-voice-recording"
+    },
+    "import_guide": "Any AI or app: read content.accents, pick by id, apply pronunciation_rules, respect avoid list."
+  }
+}
