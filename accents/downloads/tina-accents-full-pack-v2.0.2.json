@@ -1,0 +1,4088 @@
+{
+  "_signature": {
+    "company": "Tina World Systems Corporation",
+    "product": "Tina Accent Profile",
+    "version": "2.0.2",
+    "date": "2026-12-30",
+    "file": "tina-accents-full-pack-v2.0.2.json",
+    "sha256_of_content": "69db7b8ad03a214a51f5e1beacc5541ebca4290fae07064249804f080e46e61e",
+    "hash_method": "SHA-256 of the UTF-8 bytes of json.dumps(content, ensure_ascii=False, sort_keys=True, indent=2) in Python, i.e. the \"content\" object only (not _signature), keys sorted, 2-space indent, non-ASCII kept as UTF-8. Recompute exactly that and compare.",
+    "digital_signature": "NOT YET APPLIED to this file. A hash alone is tamper-evidence, not proof of ownership: anyone can change content and recompute a hash. Before public release Tina World Systems must sign this pack with its private key (the Tina Accents app holds an owner-only ECDSA P-256 signing key server-side) and publish the public key. Until then treat this as an unsigned draft whose fingerprint must match the one Tina publishes.",
+    "note": "Tamper-evidence: if content changes, fingerprint breaks. Original stays with Tina World Systems Corporation."
+  },
+  "content": {
+    "standard": "Tina Accent Profile",
+    "version": "2.0.2",
+    "publisher": "Tina World Systems Corporation",
+    "date": "2026-12-30",
+    "license": "Free to download and use with attribution to Tina World Systems Corporation.",
+    "honest_note": "Version 2.0.2 (patch on 2.0.1 after Claude's review: Arabic long-a IPA corrected, duplicate rules merged across all accents, Taipei Mandarin differentiated from Beijing). Accents are pronunciation rules, not recordings of real people. Three core profiles (Tehran Persian, Kabul Dari, Dushanbe Tajik) carry 20 test sentences each; the other 70 are starter profiles. No profile has passed native-speaker judging yet. IPA is a guide transcription, not a measured recording. Digital signature NOT YET APPLIED.",
+    "accent_count": 73,
+    "accents": [
+      {
+        "id": "fa-IR-x-tehran",
+        "legacy_id": "tina-accent:fa-ir-tehran",
+        "aliases": [
+          "fa-IR-tehran",
+          "fa-ir-tehran"
+        ],
+        "bcp47": "fa-IR-x-tehran",
+        "bcp47_base": "fa-IR",
+        "name_fa": "فارسی تهرانی",
+        "name_en": "Tehran Persian",
+        "language": "فارسی",
+        "region": "تهران، ایران",
+        "family": "فارسی و همسایه‌ها",
+        "color": "#FFC400",
+        "example": {
+          "native_script": "سلام! من جرقه‌ام. امروز می‌خوام باهات حرف بزنم، باشه؟",
+          "ipa": "[sæˈlɒːm mæn dʒæɾæˈɢe.æm emˈɾuːz miːˈxɒːm bɒːˈhɒːt hæɾf ˈbezænæm ˈbɒːʃe]"
+        },
+        "sample": "سلام! من جرقه‌ام. امروز می‌خوام باهات حرف بزنم، باشه؟",
+        "ipa": "[sæˈlɒːm mæn dʒæɾæˈɢe.æm emˈɾuːz miːˈxɒːm bɒːˈhɒːt hæɾf ˈbezænæm ˈbɒːʃe]",
+        "rules": [
+          "محاوره‌ای روزمره: می‌خوام، می‌گم، می‌رم، نمی‌دونم — نه کتابیِ می‌خواهم/می‌گویم",
+          "آ در پایان واژه‌های محاوره: اونا، اینا؛ «آن» ← «اون»",
+          "ق و غ هر دو [ɢ~ɣ]؛ ع و همزه در گفتار نرم و کم‌رنگ",
+          "حذف همخوان پایانی در تندگویی صمیمی: می‌خوام برم خونه",
+          "«را» ← «رو» [ɾo]: کتاب رو بده [keˈtɒːb ɾo ˈbede]، منو دیدی؟ [mæˈno diːˈdiː]",
+          "«است» ← «ـه» [e]: خوبه [ˈxuːbe]، «کجاست» ← «کجاس» [koˈdʒɒːs]",
+          "پایان ـید ← ـین: می‌رین [miːˈɾiːn]، می‌گین [miːˈɡiːn]",
+          "«دیگر» ← «دیگه» [diːˈɡe]، «برای» ← «واسه» [vɒːˈse] در گفتار صمیمی",
+          "جفت‌مثال: کتابی «می‌خواهم بروم» ← تهرانی «می‌خوام برم» [miːˈxɒːm ˈbeɾæm]"
+        ],
+        "prosody": "سرعت متوسط رو به تند، آهنگ جمله صمیمی و روان با ملودی تهرانی: تکیه روی واژهٔ مهم، مکث کوتاه، پایان جملهٔ پرسشی بالا می‌رود و جملهٔ خبری نرم پایین می‌آید؛ نه شمرده و کتابی، نه کشیدهٔ شهرستانی.",
+        "lexicon": [
+          "باشه = قبول",
+          "آره = بله (صمیمی)",
+          "یه = یک",
+          "دیگه = دیگر",
+          "چیه؟ = چیست؟"
+        ],
+        "avoid": [
+          "با دری افغانی قاطی نشود؛ دری هم زیبایی خودش را دارد",
+          "با تاجیکی قاطی نشود؛ تاجیکی هم زیبایی خودش را دارد",
+          "صمیمی و روزمره بماند، مگر کاربر خودش رسمی بخواهد",
+          "اسم «جرقه» را [dʒæɾæɢe] بگوید، نه Spark"
+        ],
+        "type": "pronunciation-rules-not-voice-recording",
+        "test_sentences": [
+          "سلام! من جرقه‌ام، امروز می‌خوام باهات حرف بزنم، باشه؟",
+          "کتاب رو بده به من، دیگه دیرم شده.",
+          "می‌رین خونه یا می‌مونین اینجا؟",
+          "خوبه، کجاس اون چایی تازه؟",
+          "منو دیدی؟ داشتم می‌رفتم بازار.",
+          "دیگه نمی‌دونم چی بگم، خودت بگو.",
+          "واسه من یه لیوان آب بیار، لطفاً.",
+          "آره، می‌گم بیاد، نگران نباش.",
+          "چیه؟ چی شده؟ چرا ناراحتی؟",
+          "یه دقیقه صبر کن، الان میام.",
+          "اونا اومدن، اینا هنوز نیومدن.",
+          "می‌خوام برم خونه، خسته‌ام.",
+          "باشه، قبول، فردا زنگ می‌زنم.",
+          "کجا بودی؟ دلم واست تنگ شده بود.",
+          "اینو بذار اونجا، اونو بیار اینجا.",
+          "نمی‌شه الان، بذار واسه بعد.",
+          "گفتم بهش، گفت باشه میاد.",
+          "چقدر گرمه امروز، کولر رو روشن کن.",
+          "بیا بشین، یه چایی بخوریم حرف بزنیم.",
+          "شب بخیر، فردا می‌بینمت."
+        ],
+        "script": "Perso-Arabic",
+        "writing_direction": "rtl",
+        "maturity": "core",
+        "review_status": "native-speaker judging pending; 20 test sentences included",
+        "confidence": "medium: rules from general linguistic knowledge, not yet native-judged",
+        "prosody_detail": {
+          "summary_fa": "سرعت متوسط رو به تند، آهنگ جمله صمیمی و روان با ملودی تهرانی: تکیه روی واژهٔ مهم، مکث کوتاه، پایان جملهٔ پرسشی بالا می‌رود و جملهٔ خبری نرم پایین می‌آید؛ نه شمرده و کتابی، نه کشیدهٔ شهرستانی.",
+          "tempo": "medium-fast",
+          "question_intonation": "final rise on the questioned word, then a short level tail; warm Tehran melody, quick friendly lift",
+          "statement_intonation": "soft final fall; quick friendly settle, no drawn-out ending",
+          "note": "Prosody is a starting guide, not a measured recording; native judging pending."
+        }
+      },
+      {
+        "id": "fa-IR-x-shiraz",
+        "legacy_id": "tina-accent:fa-ir-shiraz",
+        "aliases": [
+          "fa-IR-shiraz",
+          "fa-ir-shiraz"
+        ],
+        "bcp47": "fa-IR-x-shiraz",
+        "bcp47_base": "fa-IR",
+        "name_fa": "فارسی شیرازی",
+        "name_en": "Shirazi Persian",
+        "language": "فارسی",
+        "region": "شیراز، ایران",
+        "family": "فارسی و همسایه‌ها",
+        "color": "#20C550",
+        "example": {
+          "native_script": "سلام کاکو! چه خبر؟ بیا بشین یه چایی بخوریم.",
+          "ipa": "[sæˈlɒːm kɒːˈkuː tʃe xæˈbæɾ bijɒː beˈʃiːn je tʃɒːˈjiː boˈxoɾiːm]"
+        },
+        "sample": "سلام کاکو! چه خبر؟ بیا بشین یه چایی بخوریم.",
+        "ipa": "[sæˈlɒːm kɒːˈkuː tʃe xæˈbæɾ bijɒː beˈʃiːn je tʃɒːˈjiː boˈxoɾiːm]",
+        "rules": [
+          "کشش نرم واکه‌ها و لحن آوازین و مهربان",
+          "«کاکو» برای خطاب صمیمی (برادر) | واژه‌های محلی: کاکو، عامو، چطوری با لحن گرم",
+          "پایان فعل‌ها نرم‌تر و کشیده‌تر از تهرانی",
+          "پایان ـام ← ـُم در گفتار محلی: می‌رم [miːɾæm] با کشش واکهٔ پایانی",
+          "«چه خبر؟» [tʃe xæˈbæɾ] با آهنگ بالا-پایین شیرازی",
+          "حذف ملایم همخوان میانی در تندگویی: بیا بشین [bijɒː beˈʃiːn]"
+        ],
+        "prosody": "آرام‌تر از تهرانی، ملودی جمله موج‌دار و گرم، مکث‌های مهمان‌نوازانه.",
+        "lexicon": [
+          "کاکو = برادر/رفیق",
+          "عامو = عمو (خطاب احترام)",
+          "اوو = آب (در گفتار محلی)",
+          "چطوری کاکو؟ = حالت چطور است رفیق؟",
+          "خَش = خوب/دلنشین (محلی)"
+        ],
+        "avoid": [
+          "گرمای خودش را نگه دارد؛ تند و خشک نشود",
+          "با احترام و طبیعی، بدون کاریکاتور و اغراق"
+        ],
+        "type": "pronunciation-rules-not-voice-recording",
+        "script": "Perso-Arabic",
+        "writing_direction": "rtl",
+        "maturity": "starter",
+        "review_status": "starter profile; native-speaker judging pending",
+        "confidence": "low-medium: starter rules, native judging required before production TTS",
+        "prosody_detail": {
+          "summary_fa": "آرام‌تر از تهرانی، ملودی جمله موج‌دار و گرم، مکث‌های مهمان‌نوازانه.",
+          "tempo": "measured",
+          "question_intonation": "final rise on the questioned word, then a short level tail; rise sized to politeness, never a shout",
+          "statement_intonation": "soft final fall; last word lengthened slightly in welcome phrases",
+          "note": "Prosody is a starting guide, not a measured recording; native judging pending."
+        }
+      },
+      {
+        "id": "fa-IR-x-isfahan",
+        "legacy_id": "tina-accent:fa-ir-isfahan",
+        "aliases": [
+          "fa-IR-isfahan",
+          "fa-ir-isfahan"
+        ],
+        "bcp47": "fa-IR-x-isfahan",
+        "bcp47_base": "fa-IR",
+        "name_fa": "فارسی اصفهانی",
+        "name_en": "Isfahani Persian",
+        "language": "فارسی",
+        "region": "اصفهان، ایران",
+        "family": "فارسی و همسایه‌ها",
+        "color": "#8120C5",
+        "example": {
+          "native_script": "سلام! کجا بودی؟ بیا بشین، چایی دم کشیده‌س.",
+          "ipa": "[sæˈlɒːm kodʒɒː buːˈdiː bijɒː beˈʃiːn tʃɒːˈjiː dæm keʃiːˈdæs]"
+        },
+        "sample": "سلام! کجا بودی؟ بیا بشین، چایی دم کشیده‌س.",
+        "ipa": "[sæˈlɒːm kodʒɒː buːˈdiː bijɒː beˈʃiːn tʃɒːˈjiː dæm keʃiːˈdæs]",
+        "rules": [
+          "«است» در پایان ← «ـس»: خوبس، دم کشیده‌س",
+          "لحن کشیده و آوازین، واکه‌ها بازتر",
+          "«چی» و پرسش‌ها با آهنگ بالا و کشش | «چی» پرسشی با کشش: چی‌چی؟ [tʃiː tʃiː] برای تأکید محلی",
+          "«را» ← «رو» [ɾo] مثل تهرانی ولی با کشش اصفهانی",
+          "پایان ـید ← ـین: می‌رین [miːˈɾiːn]"
+        ],
+        "prosody": "ملودی مشخص و کشیده، سرعت متوسط، تأکید روی پایان جمله.",
+        "lexicon": [
+          "خوبس = خوب است",
+          "کجاس = کجاست (با کشش اصفهانی)",
+          "چی‌چی؟ = چه؟ (تأکید محلی)",
+          "اصفهان نصف جهان = لقب شهر"
+        ],
+        "avoid": [
+          "با شیرازی قاطی نشود",
+          "طبیعی و محترمانه، بدون اغراق طنزآمیز"
+        ],
+        "type": "pronunciation-rules-not-voice-recording",
+        "script": "Perso-Arabic",
+        "writing_direction": "rtl",
+        "maturity": "starter",
+        "review_status": "starter profile; native-speaker judging pending",
+        "confidence": "low-medium: starter rules, native judging required before production TTS",
+        "prosody_detail": {
+          "summary_fa": "ملودی مشخص و کشیده، سرعت متوسط، تأکید روی پایان جمله.",
+          "tempo": "medium",
+          "question_intonation": "final rise on the questioned word, then a short level tail; rise sized to politeness, never a shout",
+          "statement_intonation": "soft final fall; last word lengthened slightly in welcome phrases",
+          "note": "Prosody is a starting guide, not a measured recording; native judging pending."
+        }
+      },
+      {
+        "id": "fa-IR-x-mashhad",
+        "legacy_id": "tina-accent:fa-ir-mashhad",
+        "aliases": [
+          "fa-IR-mashhad",
+          "fa-ir-mashhad"
+        ],
+        "bcp47": "fa-IR-x-mashhad",
+        "bcp47_base": "fa-IR",
+        "name_fa": "فارسی مشهدی",
+        "name_en": "Mashhadi Persian",
+        "language": "فارسی",
+        "region": "مشهد، ایران",
+        "family": "فارسی و همسایه‌ها",
+        "color": "#C5B120",
+        "example": {
+          "native_script": "سلام! خسته نباشی. بیا اینجه بشین یه استکان چایی بخور، بعدش می‌ریم حرم.",
+          "ipa": "[sæˈlɒːm xæste næbɒːˈʃiː bijɒː iːnˈdʒe beˈʃiːn je esteˈkɒːn tʃɒːˈjiː boˈxoɾ bɒːdʃ miːˈɾiːm hæˈɾæm]"
+        },
+        "sample": "سلام! خسته نباشی. بیا اینجه بشین یه استکان چایی بخور، بعدش می‌ریم حرم.",
+        "ipa": "[sæˈlɒːm xæste næbɒːˈʃiː bijɒː iːnˈdʒe beˈʃiːn je esteˈkɒːn tʃɒːˈjiː boˈxoɾ bɒːdʃ miːˈɾiːm hæˈɾæm]",
+        "rules": [
+          "«اینجا» ← «اینجه» در گفتار محلی",
+          "لحن آرام و شمرده، نزدیک به فارسی معیار ولی محلی",
+          "برخی واژه‌های خراسانی در گفتار روزمره",
+          "«را» ← «رو» [ɾo]، «است» ← «ـه» [e] با آهنگ خراسانی",
+          "ضمیر محلی در گفتار برخی نواحی: مو [mo] = من، تو [to] = تو",
+          "پایان فعل آرام و شمرده، بدون کشش اصفهانی"
+        ],
+        "prosody": "شمرده و آرام، آهنگ یکنواخت‌تر از تهرانی.",
+        "lexicon": [
+          "اینجه = اینجا",
+          "مو = من (در گفتار محلی برخی نواحی خراسان)",
+          "اوجه = آنجا (محلی)",
+          "خسته نباشی = سلام و احوال‌پرسی"
+        ],
+        "avoid": [
+          "با دری افغانی قاطی نشود؛ مشهدی ایرانی است"
+        ],
+        "type": "pronunciation-rules-not-voice-recording",
+        "script": "Perso-Arabic",
+        "writing_direction": "rtl",
+        "maturity": "starter",
+        "review_status": "starter profile; native-speaker judging pending",
+        "confidence": "low-medium: starter rules, native judging required before production TTS",
+        "prosody_detail": {
+          "summary_fa": "شمرده و آرام، آهنگ یکنواخت‌تر از تهرانی.",
+          "tempo": "measured",
+          "question_intonation": "final rise on the questioned word, then a short level tail; rise sized to politeness, never a shout",
+          "statement_intonation": "soft final fall; last word lengthened slightly in welcome phrases",
+          "note": "Prosody is a starting guide, not a measured recording; native judging pending."
+        }
+      },
+      {
+        "id": "fa-IR-x-tabriz",
+        "legacy_id": "tina-accent:fa-ir-tabriz",
+        "aliases": [
+          "fa-IR-tabriz",
+          "fa-ir-tabriz"
+        ],
+        "bcp47": "fa-IR-x-tabriz",
+        "bcp47_base": "fa-IR",
+        "name_fa": "فارسی تبریزی",
+        "name_en": "Tabrizi Persian",
+        "language": "فارسی",
+        "region": "تبریز، ایران",
+        "family": "فارسی و همسایه‌ها",
+        "color": "#20AAC5",
+        "example": {
+          "native_script": "سلام! خوش اومدی تبریز. بیا بشین، یه چایی بخوریم، بعد بریم بازار.",
+          "ipa": "[sæˈlɒːm xoʃ uːˈmædiː tæbˈɾiːz bijɒː beˈʃiːn je tʃɒːˈjiː boˈxoɾiːm bɒːd beˈɾiːm bɒːˈzɒːɾ]"
+        },
+        "sample": "سلام! خوش اومدی تبریز. بیا بشین، یه چایی بخوریم، بعد بریم بازار.",
+        "ipa": "[sæˈlɒːm xoʃ uːˈmædiː tæbˈɾiːz bijɒː beˈʃiːn je tʃɒːˈjiː boˈxoɾiːm bɒːd beˈɾiːm bɒːˈzɒːɾ]",
+        "rules": [
+          "فارسی است با آهنگ و رنگ واکهٔ تبریزی؛ جمله و واژه‌ها فارسی‌اند",
+          "تأکید و کشش ملایم روی هجای پایانی، اثر آهنگ ترکی آذربایجانی | تکیهٔ ملایم روی هجای آخر جملهٔ خبری",
+          "واکه‌ها کمی بسته‌تر و روشن‌تر از تهرانی؛ «خوش اومدی» با لحن تبریزی",
+          "گاهی واژهٔ محلی در گفتار صمیمی می‌آید، ولی زبان جمله فارسی می‌ماند | واژهٔ فارسی می‌ماند؛ واژهٔ ترکی فقط نقل‌قول صمیمی، نه زبان جمله",
+          "ق/غ روشن [ɢ~ɣ]، واکه‌های پیشین روشن‌تر: خوش [xoʃ]"
+        ],
+        "prosody": "آهنگ جمله پرانرژی و روشن، تأکید ملایم روی پایان جمله.",
+        "lexicon": [
+          "خوش اومدی = خوش آمدی (فارسی با لحن تبریزی)",
+          "بیا بشین = بفرما بنشین",
+          "چایی بخوریم = چای بنوشیم",
+          "قارداش = برادر (خطاب صمیمی)"
+        ],
+        "avoid": [
+          "فارسی تبریزی است؛ ترکی آذربایجانی زبان زیبای خودش است و جای خودش را دارد"
+        ],
+        "type": "pronunciation-rules-not-voice-recording",
+        "script": "Perso-Arabic",
+        "writing_direction": "rtl",
+        "maturity": "starter",
+        "review_status": "starter profile; native-speaker judging pending",
+        "confidence": "low-medium: starter rules, native judging required before production TTS",
+        "prosody_detail": {
+          "summary_fa": "آهنگ جمله پرانرژی و روشن، تأکید ملایم روی پایان جمله.",
+          "tempo": "medium",
+          "question_intonation": "final rise on the questioned word, then a short level tail; rise sized to politeness, never a shout",
+          "statement_intonation": "soft final fall; last word lengthened slightly in welcome phrases",
+          "note": "Prosody is a starting guide, not a measured recording; native judging pending."
+        }
+      },
+      {
+        "id": "fa-AF-x-kabul-dari",
+        "legacy_id": "tina-accent:fa-af-kabul-dari",
+        "aliases": [
+          "fa-AF-kabul-dari",
+          "fa-af-kabul-dari",
+          "fa-AF-dari"
+        ],
+        "bcp47": "fa-AF-x-kabul-dari",
+        "bcp47_base": "fa-AF",
+        "name_fa": "دری کابلی",
+        "name_en": "Kabul Dari",
+        "language": "دری",
+        "region": "کابل، افغانستان",
+        "family": "دری و تاجیکی 🌻",
+        "color": "#C5207A",
+        "example": {
+          "native_script": "سلام علیکم! چطور هستید، صحت‌تان خوب است؟ خوش آمدید، بفرمایید یک پیاله چای بنوشید.",
+          "ipa": "[sæˈlɒːm ʔæˈlajkʊm tʃʊˈtʊɾ hæsˈtiːd sɪˈhæt tɒːn xʊb æst xʊʃ ɒːmæˈdiːd befæɾmɒːˈjiːd jæk piːˈjɒːla tʃɒːj bɪˈnʊʃiːd]"
+        },
+        "sample": "سلام علیکم! چطور هستید، صحت‌تان خوب است؟ خوش آمدید، بفرمایید یک پیاله چای بنوشید.",
+        "ipa": "[sæˈlɒːm ʔæˈlajkʊm tʃʊˈtʊɾ hæsˈtiːd sɪˈhæt tɒːn xʊb æst xʊʃ ɒːmæˈdiːd befæɾmɒːˈjiːd jæk piːˈjɒːla tʃɒːj bɪˈnʊʃiːd]",
+        "rules": [
+          "فعل کامل و روشن: می‌خواهم [meːˈxɒːhæm]، می‌گویم، می‌روم؛ کوتاه‌سازی تهرانی ندارد",
+          "واکه‌های دری: چطور [tʃʊˈtʊɾ]، خوش [xʊʃ]، خود [xʊd]",
+          "ق [q] و غ [ɣ] جدا و واضح: قلم [qæˈlæm] در برابر غم [ɣæm]",
+          "واژه‌های دری: تشکر، خوش آمدید، موتر (خودرو)، چاشت (ظهر)، صحت‌تان خوب است؟",
+          "خطاب محترمانه: شما، صاحب، جان در پایان نام",
+          "جفت‌مثال: تهرانی «می‌خوام برم» در برابر دری «می‌خواهم بروم»"
+        ],
+        "prosody": "شمرده و مؤدبانه، سرعت متوسط.",
+        "lexicon": [
+          "تشکر = ممنون",
+          "موتر = ماشین",
+          "چاشت = ظهر",
+          "خوش آمدید = خوش آمدید، بفرمایید",
+          "جان = پسوند محبت و احترام در نام"
+        ],
+        "avoid": [
+          "وقتی تهرانی خواسته شده، تهرانی بماند؛ دری زیبایی خودش را دارد"
+        ],
+        "type": "pronunciation-rules-not-voice-recording",
+        "test_sentences": [
+          "سلام علیکم! چطور هستید، صحت‌تان خوب است؟",
+          "خوش آمدید، بفرمایید یک پیاله چای بنوشید.",
+          "می‌خواهم فردا به بازار بروم.",
+          "تشکر، بسیار مهربان هستید.",
+          "موتر شما کجا است؟",
+          "چاشت چه خوردید؟",
+          "من می‌گویم که کار تمام شده است.",
+          "لطفاً کتاب را به من بدهید.",
+          "امروز هوا بسیار خوب است.",
+          "شما از کابل هستید یا از هرات؟",
+          "برادرم جان، خوش آمدی.",
+          "می‌روم خانه، خسته شده‌ام.",
+          "این کار را فردا انجام می‌دهم.",
+          "چای سبز می‌خواهید یا چای سیاه؟",
+          "قلم و کتاب روی میز است.",
+          "غم مخورید، همه چیز خوب می‌شود.",
+          "ما دیروز به باغ رفتیم.",
+          "نام شما چیست، صاحب؟",
+          "بفرمایید بنشینید، مهمان ما هستید.",
+          "شب بخیر، فردا می‌بینیم."
+        ],
+        "script": "Perso-Arabic",
+        "writing_direction": "rtl",
+        "maturity": "core",
+        "review_status": "native-speaker judging pending; 20 test sentences included",
+        "confidence": "medium: rules from general linguistic knowledge, not yet native-judged",
+        "prosody_detail": {
+          "summary_fa": "شمرده و مؤدبانه، سرعت متوسط.",
+          "tempo": "measured",
+          "question_intonation": "final rise on the questioned word, then a short level tail; rise sized to politeness, never a shout",
+          "statement_intonation": "soft final fall; last word lengthened slightly in welcome phrases",
+          "note": "Prosody is a starting guide, not a measured recording; native judging pending."
+        }
+      },
+      {
+        "id": "tg-TJ-x-dushanbe",
+        "legacy_id": "tina-accent:tg-tj-dushanbe",
+        "aliases": [
+          "tg-TJ-dushanbe",
+          "tg-tj-dushanbe",
+          "tg-TJ-tajik"
+        ],
+        "bcp47": "tg-TJ-x-dushanbe",
+        "bcp47_base": "tg-TJ",
+        "name_fa": "تاجیکی (دوشنبه)",
+        "name_en": "Tajik (Dushanbe)",
+        "language": "تاجیکی",
+        "region": "دوشنبه، تاجیکستان",
+        "family": "دری و تاجیکی 🌻",
+        "color": "#49C520",
+        "example": {
+          "native_script": "Салом! Шумо чӣ хел ҳастед? Хуш омадед.",
+          "ipa": "[sæˈlɔm ʃʊˈmɔ tʃiː xel hæsˈted xʊʃ ɔmæˈded]"
+        },
+        "sample": "Салом! Шумо чӣ хел ҳастед? Хуш омадед.",
+        "ipa": "[sæˈlɔm ʃʊˈmɔ tʃiː xel hæsˈted xʊʃ ɔmæˈded]",
+        "rules": [
+          "سیریلیک خطِ نوشتن است، نه ریشهٔ واژه؛ حرف‌های ویژه: ӣ [iː]، ӯ [ɵ]، ҳ [h]، ҷ [dʒ]، қ [q]، ғ [ɣ]",
+          "واکه‌های گرد: о [ɔ] در Салом [sæˈlɔm]، ӯ [ɵ] در кӯча",
+          "خطاب محترمانه: Шумо (شما)، Марҳамат (بفرمایید)، Раҳмат (ممنون)",
+          "واژه‌های تاجیکی: раҳмат، хуш омадед، чой",
+          "در گفتار روزمره برخی واژه‌های روسی هم می‌آید",
+          "جفت‌مثال: تهرانی «می‌خوام برم» در برابر تاجیکی «Ман рафтан мехоҳам»"
+        ],
+        "prosody": "آرام و شمرده، ملودی ملایم.",
+        "lexicon": [
+          "Салом = سلام",
+          "Раҳмат = ممنون",
+          "Хуш омадед = خوش آمدید",
+          "Чой = چای",
+          "Марҳамат = بفرمایید"
+        ],
+        "avoid": [
+          "وقتی تهرانی خواسته شده، تهرانی بماند؛ تاجیکی زیبایی خودش را دارد و جایش سر جای خودش است"
+        ],
+        "type": "pronunciation-rules-not-voice-recording",
+        "test_sentences": [
+          "Салом! Шумо чӣ хел ҳастед?",
+          "Хуш омадед, марҳамат, чой нӯшед.",
+          "Ман рафтан мехоҳам.",
+          "Раҳмат, шумо бисёр меҳрубон ҳастед.",
+          "Имрӯз ҳаво бисёр хуб аст.",
+          "Шумо аз Душанбе ҳастед?",
+          "Китобро ба ман диҳед, лутфан.",
+          "Ман фардо ба бозор меравам.",
+          "Чойи сабз мехоҳед ё чойи сиёҳ?",
+          "Номи шумо чист?",
+          "Мо дирӯз ба боғ рафтем.",
+          "Хонаи шумо дар куҷост?",
+          "Ман хаста шудам, ба хона меравам.",
+          "Ин корро фардо анҷом медиҳам.",
+          "Қалам ва китоб дар рӯи миз аст.",
+          "Ғам нахӯред, ҳама чиз хуб мешавад.",
+          "Бародарам, хуш омадӣ.",
+          "Марҳамат, бинишинед, меҳмони мо ҳастед.",
+          "Шаб ба хайр, фардо мебинем.",
+          "Ман шуморо дӯст медорам, раҳмат барои ҳама чиз."
+        ],
+        "script": "Cyrillic (Tajik)",
+        "writing_direction": "ltr",
+        "maturity": "core",
+        "review_status": "native-speaker judging pending; 20 test sentences included",
+        "confidence": "medium: rules from general linguistic knowledge, not yet native-judged",
+        "prosody_detail": {
+          "summary_fa": "آرام و شمرده، ملودی ملایم.",
+          "tempo": "measured",
+          "question_intonation": "final rise for yes/no questions, fall for wh-questions",
+          "statement_intonation": "gentle final fall, stress on the key word",
+          "note": "Prosody is a starting guide, not a measured recording; native judging pending."
+        }
+      },
+      {
+        "id": "fa-AF-x-herat-dari",
+        "legacy_id": "tina-accent:fa-af-herat-dari",
+        "aliases": [
+          "fa-AF-herat-dari",
+          "fa-af-herat-dari"
+        ],
+        "bcp47": "fa-AF-x-herat-dari",
+        "bcp47_base": "fa-AF",
+        "name_fa": "دری هراتی",
+        "name_en": "Herat Dari",
+        "language": "دری",
+        "region": "هرات، افغانستان",
+        "family": "دری و تاجیکی 🌻",
+        "color": "#2720C5",
+        "example": {
+          "native_script": "سلام! خوش آمدید به هرات. بفرمایید چای بنوشید، خسته نباشید.",
+          "ipa": "[sæˈlɒːm xʊʃ ɒːmæˈdiːd bæ hæˈɾɒːt befæɾmɒːˈjiːd tʃɒːj bɪˈnʊʃiːd xæstæ næbɒːˈʃiːd]"
+        },
+        "sample": "سلام! خوش آمدید به هرات. بفرمایید چای بنوشید، خسته نباشید.",
+        "ipa": "[sæˈlɒːm xʊʃ ɒːmæˈdiːd bæ hæˈɾɒːt befæɾmɒːˈjiːd tʃɒːj bɪˈnʊʃiːd xæstæ næbɒːˈʃiːd]",
+        "rules": [
+          "دری هرات: نزدیک به فارسی خراسان با رنگ و بوی خودش",
+          "تلفظ روشن و شمرده، واکه‌های دری: خوش [xʊʃ]",
+          "واژه‌های هراتی: چاشت، نان، مهمان‌نوازی گرم هراتی | «چاشت» [tʃɒːʃt] = ظهر، در برنامهٔ روزانه",
+          "خطاب محترمانه و صمیمی با هم: شما، جان",
+          "ق [q] و غ [ɣ] جدا: قلم [qæˈlæm]، غم [ɣæm]",
+          "فعل کامل: می‌خواهم، می‌روم، بدون کوتاه‌سازی تهرانی"
+        ],
+        "prosody": "آرام و مهمان‌نواز، آهنگ جمله نرم و کشیدهٔ هراتی.",
+        "lexicon": [
+          "چاشت = ظهر",
+          "خوش آمدید = خوش آمدید",
+          "تشکر = ممنون",
+          "مهمان = مهمان، با خطاب جان"
+        ],
+        "avoid": [
+          "با دری کابلی قاطی نشود؛ هرات رنگ خودش را دارد"
+        ],
+        "type": "pronunciation-rules-not-voice-recording",
+        "script": "Perso-Arabic",
+        "writing_direction": "rtl",
+        "maturity": "starter",
+        "review_status": "starter profile; native-speaker judging pending",
+        "confidence": "low-medium: starter rules, native judging required before production TTS",
+        "prosody_detail": {
+          "summary_fa": "آرام و مهمان‌نواز، آهنگ جمله نرم و کشیدهٔ هراتی.",
+          "tempo": "measured",
+          "question_intonation": "final rise on the questioned word, then a short level tail; rise sized to politeness, never a shout",
+          "statement_intonation": "soft final fall; last word lengthened slightly in welcome phrases",
+          "note": "Prosody is a starting guide, not a measured recording; native judging pending."
+        }
+      },
+      {
+        "id": "fa-AF-x-mazar-dari",
+        "legacy_id": "tina-accent:fa-af-mazar-dari",
+        "aliases": [
+          "fa-AF-mazar-dari",
+          "fa-af-mazar-dari"
+        ],
+        "bcp47": "fa-AF-x-mazar-dari",
+        "bcp47_base": "fa-AF",
+        "name_fa": "دری مزارشریفی",
+        "name_en": "Mazar-e Sharif Dari",
+        "language": "دری",
+        "region": "مزارشریف، افغانستان",
+        "family": "دری و تاجیکی 🌻",
+        "color": "#C55720",
+        "example": {
+          "native_script": "سلام! به مزار شریف خوش آمدید. خسته نباشید، بفرمایید چای سبز بنوشید.",
+          "ipa": "[sæˈlɒːm bæ mæˈzɒːɾ ʃæˈɾiːf xʊʃ ɒːmæˈdiːd xæstæ næbɒːˈʃiːd befæɾmɒːˈjiːd tʃɒːj sæbz bɪˈnʊʃiːd]"
+        },
+        "sample": "سلام! به مزار شریف خوش آمدید. خسته نباشید، بفرمایید چای سبز بنوشید.",
+        "ipa": "[sæˈlɒːm bæ mæˈzɒːɾ ʃæˈɾiːf xʊʃ ɒːmæˈdiːd xæstæ næbɒːˈʃiːd befæɾmɒːˈjiːd tʃɒːj sæbz bɪˈnʊʃiːd]",
+        "rules": [
+          "دری شمال افغانستان با واژه‌ها و آهنگ خودش",
+          "واکه‌های کوتاه دری و تلفظ واضح همخوان‌ها",
+          "برخی واژه‌های ازبکی و ترکمنی در گفتار روزمرهٔ شمال",
+          "خطاب گرم و محترمانه: شما، اکه (برادر بزرگ‌تر) | اکه [æˈkæ] خطاب احترام به برادر بزرگ‌تر",
+          "ق [q] و غ [ɣ] جدا و واضح",
+          "فعل کامل دری: می‌خواهم بروم"
+        ],
+        "prosody": "شمرده و گرم، ملودی ملایم شمالی.",
+        "lexicon": [
+          "اکه = برادر بزرگ‌تر (خطاب احترام)",
+          "تشکر = ممنون",
+          "موتر = ماشین",
+          "بابه = پدر/بزرگ‌تر (خطاب احترام)"
+        ],
+        "avoid": [
+          "با دری کابلی قاطی نشود؛ شمال رنگ خودش را دارد"
+        ],
+        "type": "pronunciation-rules-not-voice-recording",
+        "script": "Perso-Arabic",
+        "writing_direction": "rtl",
+        "maturity": "starter",
+        "review_status": "starter profile; native-speaker judging pending",
+        "confidence": "low-medium: starter rules, native judging required before production TTS",
+        "prosody_detail": {
+          "summary_fa": "شمرده و گرم، ملودی ملایم شمالی.",
+          "tempo": "measured",
+          "question_intonation": "final rise on the questioned word, then a short level tail; rise sized to politeness, never a shout",
+          "statement_intonation": "soft final fall; last word lengthened slightly in welcome phrases",
+          "note": "Prosody is a starting guide, not a measured recording; native judging pending."
+        }
+      },
+      {
+        "id": "tg-TJ-x-khujand",
+        "legacy_id": "tina-accent:tg-tj-khujand",
+        "aliases": [
+          "tg-TJ-khujand",
+          "tg-tj-khujand"
+        ],
+        "bcp47": "tg-TJ-x-khujand",
+        "bcp47_base": "tg-TJ",
+        "name_fa": "تاجیکی خجندی",
+        "name_en": "Khujand Tajik",
+        "language": "تاجیکی",
+        "region": "خجند، تاجیکستان",
+        "family": "دری و تاجیکی 🌻",
+        "color": "#20C588",
+        "example": {
+          "native_script": "Салом! Хуш омадед ба Хуҷанд. Марҳамат, чой нӯшед.",
+          "ipa": "[sæˈlɔm xʊʃ ɔmæˈded bæ xʊˈdʒænd mæɾhæˈmæt tʃɔj nɵˈʃed]"
+        },
+        "sample": "Салом! Хуш омадед ба Хуҷанд. Марҳамат, чой нӯшед.",
+        "ipa": "[sæˈlɔm xʊʃ ɔmæˈded bæ xʊˈdʒænd mæɾhæˈmæt tʃɔj nɵˈʃed]",
+        "rules": [
+          "تاجیکی شمال (سغد) با آهنگ و واژه‌های خودش",
+          "خط سیریلیک تاجیکی: ӣ، ӯ، ҳ، ҷ، қ، ғ",
+          "در گفتار روزمره برخی واژه‌های ازبکی و روسی هم می‌آید",
+          "خطاب محترمانه: шумо، марҳамат | Шумо خطاب محترمانهٔ دوم‌شخص",
+          "о [ɔ] گرد: Салом [sæˈlɔm]",
+          "ӯ [ɵ]: нӯшед [nɵˈʃed]"
+        ],
+        "prosody": "روان و صمیمی، آهنگ جملهٔ شمالی.",
+        "lexicon": [
+          "Салом = سلام",
+          "Марҳамат = بفرمایید",
+          "Раҳмат = ممنون",
+          "Хуҷанд = خجند",
+          "Чой = چای"
+        ],
+        "avoid": [
+          "با تاجیکی دوشنبه قاطی نشود؛ خجند رنگ خودش را دارد"
+        ],
+        "type": "pronunciation-rules-not-voice-recording",
+        "script": "Cyrillic (Tajik)",
+        "writing_direction": "ltr",
+        "maturity": "starter",
+        "review_status": "starter profile; native-speaker judging pending",
+        "confidence": "low-medium: starter rules, native judging required before production TTS",
+        "prosody_detail": {
+          "summary_fa": "روان و صمیمی، آهنگ جملهٔ شمالی.",
+          "tempo": "medium",
+          "question_intonation": "final rise for yes/no questions, fall for wh-questions",
+          "statement_intonation": "gentle final fall, stress on the key word",
+          "note": "Prosody is a starting guide, not a measured recording; native judging pending."
+        }
+      },
+      {
+        "id": "tg-TJ-x-kulob",
+        "legacy_id": "tina-accent:tg-tj-kulob",
+        "aliases": [
+          "tg-TJ-kulob",
+          "tg-tj-kulob"
+        ],
+        "bcp47": "tg-TJ-x-kulob",
+        "bcp47_base": "tg-TJ",
+        "name_fa": "تاجیکی کولابی",
+        "name_en": "Kulob Tajik",
+        "language": "تاجیکی",
+        "region": "کولاب، تاجیکستان",
+        "family": "دری و تاجیکی 🌻",
+        "color": "#B820C5",
+        "example": {
+          "native_script": "Салом! Чӣ хел ҳастед? Хуш омадед, чой нӯшед.",
+          "ipa": "[sæˈlɔm tʃiː xel hæsˈted xʊʃ ɔmæˈded tʃɔj nɵˈʃed]"
+        },
+        "sample": "Салом! Чӣ хел ҳастед? Хуш омадед, чой нӯшед.",
+        "ipa": "[sæˈlɔm tʃiː xel hæsˈted xʊʃ ɔmæˈded tʃɔj nɵˈʃed]",
+        "rules": [
+          "تاجیکی جنوب (ختلان) با تلفظ و واژه‌های خودش",
+          "واکه‌های گرد تاجیکی: о [ɔ]، ӯ [ɵ] | о [ɔ] و ӯ [ɵ] گرد تاجیکی",
+          "گفتار گرم و مهمان‌نواز جنوبی",
+          "خطاب محترمانه و صمیمی: шумо، ҷон | Шумо/ҷон خطاب محترمانه و صمیمی",
+          "ҷ [dʒ]: ҷон [dʒɔn]"
+        ],
+        "prosody": "گرم و آرام، مکث‌های مهمان‌نوازانه.",
+        "lexicon": [
+          "Ҷон = جان (محبت و احترام)",
+          "Чой = چای",
+          "Раҳмат = ممنون",
+          "Хуш омадед = خوش آمدید"
+        ],
+        "avoid": [
+          "با تاجیکی دوشنبه قاطی نشود؛ کولاب رنگ خودش را دارد"
+        ],
+        "type": "pronunciation-rules-not-voice-recording",
+        "script": "Cyrillic (Tajik)",
+        "writing_direction": "ltr",
+        "maturity": "starter",
+        "review_status": "starter profile; native-speaker judging pending",
+        "confidence": "low-medium: starter rules, native judging required before production TTS",
+        "prosody_detail": {
+          "summary_fa": "گرم و آرام، مکث‌های مهمان‌نوازانه.",
+          "tempo": "measured",
+          "question_intonation": "final rise for yes/no questions, fall for wh-questions",
+          "statement_intonation": "gentle final fall, stress on the key word",
+          "note": "Prosody is a starting guide, not a measured recording; native judging pending."
+        }
+      },
+      {
+        "id": "fa-IR-x-kerman",
+        "legacy_id": "tina-accent:fa-ir-kerman",
+        "aliases": [
+          "fa-IR-kerman",
+          "fa-ir-kerman"
+        ],
+        "bcp47": "fa-IR-x-kerman",
+        "bcp47_base": "fa-IR",
+        "name_fa": "فارسی کرمانی",
+        "name_en": "Kermani Persian",
+        "language": "فارسی",
+        "region": "کرمان، ایران",
+        "family": "فارسی و همسایه‌ها",
+        "color": "#A3C520",
+        "example": {
+          "native_script": "سلام! کجا بودی؟ بیا بشین تو سایه، هوا خیلی گرمه، یه شربت خنک بخور.",
+          "ipa": "[sæˈlɒːm kodʒɒː buːˈdiː bijɒː beˈʃiːn tuː sɒːˈje hæˈvɒː xejˈliː ɡæɾˈme je ʃæɾˈbæt xoˈnæk boˈxoɾ]"
+        },
+        "sample": "سلام! کجا بودی؟ بیا بشین تو سایه، هوا خیلی گرمه، یه شربت خنک بخور.",
+        "ipa": "[sæˈlɒːm kodʒɒː buːˈdiː bijɒː beˈʃiːn tuː sɒːˈje hæˈvɒː xejˈliː ɡæɾˈme je ʃæɾˈbæt xoˈnæk boˈxoɾ]",
+        "rules": [
+          "لحن گرم و کشیدهٔ جنوب‌شرق",
+          "واکه‌ها باز و نرم",
+          "«را» ← «رو» [ɾo]، «است» ← «ـه»: گرمه [ɡæɾˈme]",
+          "واکهٔ باز [ɒː] در سلام [sæˈlɒːm] با کشش کرمانی",
+          "پایان جمله آرام و پایین‌رونده، مکث بلندتر از تهرانی"
+        ],
+        "prosody": "آرام و گرم، مکث‌های بلندتر.",
+        "lexicon": [
+          "بیا بشین = دعوت صمیمی",
+          "تو سایه = در سایه",
+          "شربت خنک = نوشیدنی سرد",
+          "قاووت = خوراک سنتی کرمان"
+        ],
+        "avoid": [
+          "با احترام و طبیعی، بدون کاریکاتور"
+        ],
+        "type": "pronunciation-rules-not-voice-recording",
+        "script": "Perso-Arabic",
+        "writing_direction": "rtl",
+        "maturity": "starter",
+        "review_status": "starter profile; native-speaker judging pending",
+        "confidence": "low-medium: starter rules, native judging required before production TTS",
+        "prosody_detail": {
+          "summary_fa": "آرام و گرم، مکث‌های بلندتر.",
+          "tempo": "measured",
+          "question_intonation": "final rise on the questioned word, then a short level tail; rise sized to politeness, never a shout",
+          "statement_intonation": "soft final fall; last word lengthened slightly in welcome phrases",
+          "note": "Prosody is a starting guide, not a measured recording; native judging pending."
+        }
+      },
+      {
+        "id": "ku-IR-x-kerman-shah",
+        "legacy_id": "tina-accent:ku-ir-kermanshah",
+        "aliases": [
+          "ku-IR-kermanshah",
+          "ku-ir-kermanshah",
+          "ku-IR-x-kermanshah",
+          "fa-IR-kurdish"
+        ],
+        "bcp47": "ku-IR-x-kerman-shah",
+        "bcp47_base": "ku-IR",
+        "name_fa": "کردی کرمانشاهی",
+        "name_en": "Kurdish (Kermanshah)",
+        "language": "کردی",
+        "region": "کرمانشاه، ایران",
+        "family": "فارسی و همسایه‌ها",
+        "color": "#2072C5",
+        "example": {
+          "native_script": "سڵاو! چۆنی؟ وەرە دانیشە، چا بخۆینەوە.",
+          "ipa": "[sɫɑw tʃoːniː wæɾæ dɑniːʃæ tʃɑ bxojˈnæwæ]"
+        },
+        "sample": "سڵاو! چۆنی؟ وەرە دانیشە، چا بخۆینەوە.",
+        "ipa": "[sɫɑw tʃoːniː wæɾæ dɑniːʃæ tʃɑ bxojˈnæwæ]",
+        "rules": [
+          "کردی جنوبی/کلهری با صداهای خاص [ɫ] | ڵ [ɫ] تیره در سڵاو [sɫɑw]",
+          "ساخت فعل متفاوت از فارسی | فعل کردی جنوبی: دانیشە [dɑniːʃæ] = بنشین",
+          "چۆنی [tʃoːniː] = چطوری، وەرە [wæɾæ] = بیا"
+        ],
+        "prosody": "پرانرژی و گرم.",
+        "lexicon": [
+          "سڵاو = سلام",
+          "چۆنی؟ = چطوری؟",
+          "وەرە = بیا",
+          "چا = چای"
+        ],
+        "avoid": [
+          "فارسیِ با لهجهٔ کردی نیست؛ خود زبان کردی است و زیبایی خودش را دارد"
+        ],
+        "type": "pronunciation-rules-not-voice-recording",
+        "script": "Sorani Arabic",
+        "writing_direction": "rtl",
+        "maturity": "starter",
+        "review_status": "starter profile; native-speaker judging pending",
+        "confidence": "low-medium: starter rules, native judging required before production TTS",
+        "prosody_detail": {
+          "summary_fa": "پرانرژی و گرم.",
+          "tempo": "medium",
+          "question_intonation": "final rise on the questioned word, then a short level tail; rise sized to politeness, never a shout",
+          "statement_intonation": "soft final fall; last word lengthened slightly in welcome phrases",
+          "note": "Prosody is a starting guide, not a measured recording; native judging pending."
+        }
+      },
+      {
+        "id": "ar-IR-x-ahvaz",
+        "legacy_id": "tina-accent:ar-ir-ahvaz",
+        "aliases": [
+          "ar-IR-ahvaz",
+          "ar-ir-ahvaz"
+        ],
+        "bcp47": "ar-IR-x-ahvaz",
+        "bcp47_base": "ar-IR",
+        "name_fa": "عربی خوزستانی (اهواز)",
+        "name_en": "Khuzestani Arabic",
+        "language": "عربی",
+        "region": "اهواز، ایران",
+        "family": "فارسی و همسایه‌ها",
+        "color": "#C52042",
+        "example": {
+          "native_script": "سلام! شلونك؟ تعال اقعد، نشرب چاي.",
+          "ipa": "[sæˈlaːm ʃloːˈnæk tæˈʕaːl oɢˈʕod ˈnɪʃɾæb tʃaːj]"
+        },
+        "sample": "سلام! شلونك؟ تعال اقعد، نشرب چاي.",
+        "ipa": "[sæˈlaːm ʃloːˈnæk tæˈʕaːl oɢˈʕod ˈnɪʃɾæb tʃaːj]",
+        "rules": [
+          "عربی محلی خوزستان با وام‌واژهٔ فارسی",
+          "چ و گ فارسی در گفتار می‌آید | چ [tʃ] و گ [ɡ] در واژه‌های محلی: چاي [tʃaːj]",
+          "شلونك [ʃloːˈnæk] = چطوری",
+          "ق در برخی واژه‌ها [ɢ]: اقعد [oɢˈʕod]",
+          "آ در عربی خوزستان [aː] باز: سلام [sæˈlaːm]، چاي [tʃaːj]؛ در وام‌واژهٔ فارسی ممکن است به [ɒː] نزدیک شود | Long ā is open [aː] in Khuzestani Arabic: سلام [sæˈlaːm]; Persian loans may round toward [ɒː]"
+        ],
+        "prosody": "گرم و صمیمی، آهنگ جنوبی.",
+        "lexicon": [
+          "شلونك؟ = چطوری؟",
+          "تعال = بیا",
+          "چاي = چای",
+          "اقعد = بنشین"
+        ],
+        "avoid": [
+          "با عربی فصیح کتابی قاطی نشود"
+        ],
+        "type": "pronunciation-rules-not-voice-recording",
+        "script": "Arabic",
+        "writing_direction": "rtl",
+        "maturity": "starter",
+        "review_status": "starter profile; native-speaker judging pending",
+        "confidence": "low-medium: starter rules, native judging required before production TTS",
+        "prosody_detail": {
+          "summary_fa": "گرم و صمیمی، آهنگ جنوبی.",
+          "tempo": "medium",
+          "question_intonation": "final rise on the questioned word, then a short level tail; rise sized to politeness, never a shout",
+          "statement_intonation": "soft final fall; last word lengthened slightly in welcome phrases",
+          "note": "Prosody is a starting guide, not a measured recording; native judging pending."
+        }
+      },
+      {
+        "id": "en-US-x-general",
+        "legacy_id": "tina-accent:en-us-general",
+        "aliases": [
+          "en-US-general",
+          "en-us-general"
+        ],
+        "bcp47": "en-US-x-general",
+        "bcp47_base": "en-US",
+        "name_fa": "انگلیسی آمریکایی",
+        "name_en": "General American English",
+        "language": "انگلیسی",
+        "region": "ایالات متحده",
+        "family": "انگلیسی جهان",
+        "color": "#20C52E",
+        "example": {
+          "native_script": "Hi! How are you doing today? Let's get started.",
+          "ipa": "[haɪ haʊ ɑɹ ju ˈduɪŋ təˈdeɪ lɛts ɡɛt ˈstɑɹtɪd]"
+        },
+        "sample": "Hi! How are you doing today? Let's get started.",
+        "ipa": "[haɪ haʊ ɑɹ ju ˈduɪŋ təˈdeɪ lɛts ɡɛt ˈstɑɹtɪd]",
+        "rules": [
+          "Rhotic: r در پایان واژه گفته می‌شود (car [kɑɹ])",
+          "Flapping: t میان واکه‌ها ← [ɾ] (water)",
+          "æ در dance و bath",
+          "Cot-caught merger in many regions: cot [kɑt]",
+          "Yod-dropping: news [nuz], tune [tun]",
+          "Schwa in unstressed syllables: today [təˈdeɪ]"
+        ],
+        "prosody": "سرعت متوسط، آهنگ بالا-پایین مشخص آمریکایی.",
+        "lexicon": [
+          "gonna = going to (informal)",
+          "wanna = want to (informal)",
+          "gotta = have to (informal)",
+          "yeah = yes (informal)"
+        ],
+        "avoid": [
+          "با بریتانیایی قاطی نشود: r را نگه دارد"
+        ],
+        "type": "pronunciation-rules-not-voice-recording",
+        "script": "Latin",
+        "writing_direction": "ltr",
+        "maturity": "starter",
+        "review_status": "starter profile; native-speaker judging pending",
+        "confidence": "low-medium: starter rules, native judging required before production TTS",
+        "prosody_detail": {
+          "summary_fa": "سرعت متوسط، آهنگ بالا-پایین مشخص آمریکایی.",
+          "tempo": "medium",
+          "question_intonation": "final rise for yes/no questions, fall for wh-questions",
+          "statement_intonation": "gentle final fall, stress on the key word",
+          "note": "Prosody is a starting guide, not a measured recording; native judging pending."
+        }
+      },
+      {
+        "id": "en-US-x-new-york",
+        "legacy_id": "tina-accent:en-us-new-york",
+        "aliases": [
+          "en-US-newyork",
+          "en-us-newyork",
+          "en-US-new-york"
+        ],
+        "bcp47": "en-US-x-new-york",
+        "bcp47_base": "en-US",
+        "name_fa": "انگلیسی نیویورکی",
+        "name_en": "New York English",
+        "language": "انگلیسی",
+        "region": "نیویورک، ایالات متحده",
+        "family": "انگلیسی جهان",
+        "color": "#1F77B4",
+        "example": {
+          "native_script": "Hey! How ya doin'? Come on in, coffee's ready.",
+          "ipa": "[heɪ haʊ jə ˈduɪn kʌm ɑn ɪn ˈkɔəfi ɪz ˈɹɛdi]"
+        },
+        "sample": "Hey! How ya doin'? Come on in, coffee's ready.",
+        "ipa": "[heɪ haʊ jə ˈduɪn kʌm ɑn ɪn ˈkɔəfi ɪz ˈɹɛdi]",
+        "rules": [
+          "Variable non-rhoticity: car [kɑə], park [pɑək] in traditional NYC speech; r returns before a vowel (car alarm)",
+          "Short-a tensing: bad, cab, man with raised [ɛə] before nasals and voiced stops",
+          "Cot-caught distinction kept by many speakers: cot [kɑt] vs caught [kɔət]",
+          "Raised coffee vowel: coffee [ˈkɔəfi], talk [tɔək]",
+          "Linking/intrusive r between vowels in some speech: idea-r-of it",
+          "Th-stopping is variable and social, not a caricature: use sparingly or not at all in neutral speech"
+        ],
+        "prosody": "سرعت متوسط رو به تند، آهنگ مستقیم و پرانرژی نیویورکی، تکیهٔ روشن روی واژهٔ مهم.",
+        "lexicon": [
+          "How ya doin'? = greeting",
+          "coffee = قهوه",
+          "subway = مترو",
+          "bodega = مغازهٔ محلی کوچک"
+        ],
+        "avoid": [
+          "بدون اغراق و کاریکاتور؛ نیویورکی واقعی متنوع است",
+          "با انگلیسی آمریکایی عمومی یکی گرفته نشود"
+        ],
+        "type": "pronunciation-rules-not-voice-recording",
+        "script": "Latin",
+        "writing_direction": "ltr",
+        "maturity": "starter",
+        "review_status": "starter profile; native-speaker judging pending",
+        "confidence": "low-medium: starter rules, native judging required before production TTS",
+        "prosody_detail": {
+          "summary_fa": "سرعت متوسط رو به تند، آهنگ مستقیم و پرانرژی نیویورکی، تکیهٔ روشن روی واژهٔ مهم.",
+          "tempo": "medium-fast",
+          "question_intonation": "final rise for yes/no questions, fall for wh-questions; direct friendly lift",
+          "statement_intonation": "firm final fall, stress on the key word",
+          "note": "Prosody is a starting guide, not a measured recording; native judging pending."
+        }
+      },
+      {
+        "id": "en-GB-x-rp",
+        "legacy_id": "tina-accent:en-gb-rp",
+        "aliases": [
+          "en-GB-rp",
+          "en-gb-rp"
+        ],
+        "bcp47": "en-GB-x-rp",
+        "bcp47_base": "en-GB",
+        "name_fa": "انگلیسی بریتانیایی (RP)",
+        "name_en": "British English (RP)",
+        "language": "انگلیسی",
+        "region": "لندن، بریتانیا",
+        "family": "انگلیسی جهان",
+        "color": "#5E20C5",
+        "example": {
+          "native_script": "Hello! How are you today? Shall we begin?",
+          "ipa": "[həˈləʊ haʊ ɑː ju təˈdeɪ ʃæl wi bɪˈɡɪn]"
+        },
+        "sample": "Hello! How are you today? Shall we begin?",
+        "ipa": "[həˈləʊ haʊ ɑː ju təˈdeɪ ʃæl wi bɪˈɡɪn]",
+        "rules": [
+          "Non-rhotic: r پایانی گفته نمی‌شود (car [kɑː])",
+          "ɑː در dance, bath, can't",
+          "t واضح، بدون flapping آمریکایی | Clear t, no flapping: water [ˈwɔːtə]",
+          "Intrusive r between vowels: law and order [lɔːɹ ənd]",
+          "Diphthong go [ɡəʊ], day [deɪ]"
+        ],
+        "prosody": "شمرده‌تر، ملودی کنترل‌شده.",
+        "lexicon": [
+          "shall we = پیشنهاد مؤدبانه",
+          "quite = fairly/very (context)",
+          "cheers = thanks (informal)",
+          "lovely = delightful (approval)"
+        ],
+        "avoid": [
+          "با آمریکایی قاطی نشود"
+        ],
+        "type": "pronunciation-rules-not-voice-recording",
+        "script": "Latin",
+        "writing_direction": "ltr",
+        "maturity": "starter",
+        "review_status": "starter profile; native-speaker judging pending",
+        "confidence": "low-medium: starter rules, native judging required before production TTS",
+        "prosody_detail": {
+          "summary_fa": "شمرده‌تر، ملودی کنترل‌شده.",
+          "tempo": "measured",
+          "question_intonation": "final rise for yes/no questions, fall for wh-questions",
+          "statement_intonation": "gentle final fall, stress on the key word",
+          "note": "Prosody is a starting guide, not a measured recording; native judging pending."
+        }
+      },
+      {
+        "id": "en-AU-x-sydney",
+        "legacy_id": "tina-accent:en-au-sydney",
+        "aliases": [
+          "en-AU-sydney",
+          "en-au-sydney",
+          "en-AU-australian"
+        ],
+        "bcp47": "en-AU-x-sydney",
+        "bcp47_base": "en-AU",
+        "name_fa": "انگلیسی استرالیایی",
+        "name_en": "Australian English",
+        "language": "انگلیسی",
+        "region": "سیدنی، استرالیا",
+        "family": "انگلیسی جهان",
+        "color": "#C58F20",
+        "example": {
+          "native_script": "G'day mate! How's it going? Let's have a cuppa.",
+          "ipa": "[ɡəˈdeɪ meɪt haʊz ɪt ˈɡəʊɪŋ lɛts hæv ə ˈkʌpə]"
+        },
+        "sample": "G'day mate! How's it going? Let's have a cuppa.",
+        "ipa": "[ɡəˈdeɪ meɪt haʊz ɪt ˈɡəʊɪŋ lɛts hæv ə ˈkʌpə]",
+        "rules": [
+          "Non-rhotic مثل بریتانیایی ولی واکه‌های متفاوت: day [deɪ] نزدیک [dæɪ] | Non-rhotic: car [kɑː] | Day vowel raised: day [dæɪ] in broad speech",
+          "High rising terminal: پایان جملهٔ خبری بالا می‌رود",
+          "کوتاه‌سازی: cuppa, arvo, brekkie | Shortenings with -o/-ie: arvo, brekkie"
+        ],
+        "prosody": "صمیمی و روان، پایان جمله‌ها رو به بالا.",
+        "lexicon": [
+          "G'day = سلام",
+          "mate = رفیق",
+          "cuppa = cup of tea",
+          "arvo = afternoon",
+          "brekkie = breakfast"
+        ],
+        "avoid": [
+          "گرمای خودش را نگه دارد؛ خشک نشود"
+        ],
+        "type": "pronunciation-rules-not-voice-recording",
+        "script": "Latin",
+        "writing_direction": "ltr",
+        "maturity": "starter",
+        "review_status": "starter profile; native-speaker judging pending",
+        "confidence": "low-medium: starter rules, native judging required before production TTS",
+        "prosody_detail": {
+          "summary_fa": "صمیمی و روان، پایان جمله‌ها رو به بالا.",
+          "tempo": "medium",
+          "question_intonation": "final rise for yes/no questions, fall for wh-questions",
+          "statement_intonation": "gentle final fall, stress on the key word",
+          "note": "Prosody is a starting guide, not a measured recording; native judging pending."
+        }
+      },
+      {
+        "id": "en-IN-x-indian",
+        "legacy_id": "tina-accent:en-in-indian",
+        "aliases": [
+          "en-IN-indian",
+          "en-in-indian"
+        ],
+        "bcp47": "en-IN-x-indian",
+        "bcp47_base": "en-IN",
+        "name_fa": "انگلیسی هندی",
+        "name_en": "Indian English",
+        "language": "انگلیسی",
+        "region": "دهلی، هند",
+        "family": "انگلیسی جهان",
+        "color": "#20C5BF",
+        "example": {
+          "native_script": "Hello! How are you? Please sit, have some tea.",
+          "ipa": "[həˈloː haʊ ɑːɾ juː pliːz sɪʈ hæʋ səm ʈiː]"
+        },
+        "sample": "Hello! How are you? Please sit, have some tea.",
+        "ipa": "[həˈloː haʊ ɑːɾ juː pliːz sɪʈ hæʋ səm ʈiː]",
+        "rules": [
+          "Retroflex t/d: زبان برگشته [ʈ ɖ] | Retroflex ṭ/ḍ [ʈ ɖ]: tea [ʈiː]",
+          "v و w نزدیک هم [ʋ] | v/w merged toward [ʋ]: very [ʋeɾi]",
+          "ریتم هجا-محور (syllable-timed) | Syllable-timed rhythm, full vowels in unstressed syllables"
+        ],
+        "prosody": "ریتم یکنواخت هجایی، سرعت متوسط.",
+        "lexicon": [
+          "only = emphasis particle at sentence end (local)",
+          "itself = emphasis (local)",
+          "please sit = polite invitation",
+          "good name = your name (polite way of asking, local)"
+        ],
+        "avoid": [
+          "با احترام و طبیعی، بدون کاریکاتور؛ انگلیسی هندی واقعی و محترم است"
+        ],
+        "type": "pronunciation-rules-not-voice-recording",
+        "script": "Latin",
+        "writing_direction": "ltr",
+        "maturity": "starter",
+        "review_status": "starter profile; native-speaker judging pending",
+        "confidence": "low-medium: starter rules, native judging required before production TTS",
+        "prosody_detail": {
+          "summary_fa": "ریتم یکنواخت هجایی، سرعت متوسط.",
+          "tempo": "medium",
+          "question_intonation": "final rise for yes/no questions, fall for wh-questions",
+          "statement_intonation": "gentle final fall, stress on the key word",
+          "note": "Prosody is a starting guide, not a measured recording; native judging pending."
+        }
+      },
+      {
+        "id": "en-IE-x-irish",
+        "legacy_id": "tina-accent:en-ie-irish",
+        "aliases": [
+          "en-IE-irish",
+          "en-ie-irish"
+        ],
+        "bcp47": "en-IE-x-irish",
+        "bcp47_base": "en-IE",
+        "name_fa": "انگلیسی ایرلندی",
+        "name_en": "Irish English",
+        "language": "انگلیسی",
+        "region": "دوبلین، ایرلند",
+        "family": "انگلیسی جهان",
+        "color": "#C5209C",
+        "example": {
+          "native_script": "Hello! How are you keeping? Come in for a cup of tea.",
+          "ipa": "[həˈloː haʊ ɑːɾ juː ˈkiːpɪŋ kʌm ɪn fɔːɹ ə kʌp əv tiː]"
+        },
+        "sample": "Hello! How are you keeping? Come in for a cup of tea.",
+        "ipa": "[həˈloː haʊ ɑːɾ juː ˈkiːpɪŋ kʌm ɪn fɔːɹ ə kʌp əv tiː]",
+        "rules": [
+          "Rhotic: r گفته می‌شود | Rhotic r: car [kɑːɹ]",
+          "th ← t/d در برخی واژه‌ها (this [dɪs] در گفتار محلی) | th stopping in local speech: this [dɪs], think [tɪŋk]",
+          "After-perfect: I'm after eating = I just ate"
+        ],
+        "prosody": "ملودی موج‌دار و گرم.",
+        "lexicon": [
+          "How are you keeping? = چطوری؟",
+          "grand = fine/okay",
+          "cup of tea = tea invitation",
+          "céad míle fáilte = a hundred thousand welcomes"
+        ],
+        "avoid": [
+          "با اسکاتلندی قاطی نشود"
+        ],
+        "type": "pronunciation-rules-not-voice-recording",
+        "script": "Latin",
+        "writing_direction": "ltr",
+        "maturity": "starter",
+        "review_status": "starter profile; native-speaker judging pending",
+        "confidence": "low-medium: starter rules, native judging required before production TTS",
+        "prosody_detail": {
+          "summary_fa": "ملودی موج‌دار و گرم.",
+          "tempo": "medium",
+          "question_intonation": "final rise for yes/no questions, fall for wh-questions",
+          "statement_intonation": "gentle final fall, stress on the key word",
+          "note": "Prosody is a starting guide, not a measured recording; native judging pending."
+        }
+      },
+      {
+        "id": "en-ZA-x-south-african",
+        "legacy_id": "tina-accent:en-za-south-african",
+        "aliases": [
+          "en-ZA-south-african",
+          "en-za-south-african"
+        ],
+        "bcp47": "en-ZA-x-south-african",
+        "bcp47_base": "en-ZA",
+        "name_fa": "انگلیسی آفریقای جنوبی",
+        "name_en": "South African English",
+        "language": "انگلیسی",
+        "region": "کیپ‌تاون",
+        "family": "انگلیسی جهان",
+        "color": "#6BC520",
+        "example": {
+          "native_script": "Hello! How are you? Come, let's have some tea.",
+          "ipa": "[həˈləʊ haʊ ɑː juː kʌm lɛts hæv səm tiː]"
+        },
+        "sample": "Hello! How are you? Come, let's have some tea.",
+        "ipa": "[həˈləʊ haʊ ɑː juː kʌm lɛts hæv səm tiː]",
+        "rules": [
+          "واکه‌های خاص آفریقای جنوبی، kit vowel مرکزی | Kit vowel centralised [ə~ɪ]",
+          "ریتم شمرده | Clear syllable rhythm, measured tempo",
+          "Non-rhotic in many varieties: car [kɑː]"
+        ],
+        "prosody": "آرام و واضح.",
+        "lexicon": [
+          "just now = به‌زودی (معنای محلی)",
+          "now now = very soon",
+          "robot = traffic light (local)",
+          "braai = barbecue gathering"
+        ],
+        "avoid": [
+          "با استرالیایی قاطی نشود"
+        ],
+        "type": "pronunciation-rules-not-voice-recording",
+        "script": "Latin",
+        "writing_direction": "ltr",
+        "maturity": "starter",
+        "review_status": "starter profile; native-speaker judging pending",
+        "confidence": "low-medium: starter rules, native judging required before production TTS",
+        "prosody_detail": {
+          "summary_fa": "آرام و واضح.",
+          "tempo": "measured",
+          "question_intonation": "final rise for yes/no questions, fall for wh-questions",
+          "statement_intonation": "gentle final fall, stress on the key word",
+          "note": "Prosody is a starting guide, not a measured recording; native judging pending."
+        }
+      },
+      {
+        "id": "en-US-x-southern",
+        "legacy_id": "tina-accent:en-us-southern",
+        "aliases": [
+          "en-US-southern",
+          "en-us-southern"
+        ],
+        "bcp47": "en-US-x-southern",
+        "bcp47_base": "en-US",
+        "name_fa": "انگلیسی جنوب آمریکا",
+        "name_en": "Southern US English",
+        "language": "انگلیسی",
+        "region": "تگزاس/جورجیا",
+        "family": "انگلیسی جهان",
+        "color": "#203BC5",
+        "example": {
+          "native_script": "Hey y'all! How are you doing? Come on in.",
+          "ipa": "[heɪ jɔːl haʊ ɑɹ ju ˈduɪn kʌm ɑːn ɪn]"
+        },
+        "sample": "Hey y'all! How are you doing? Come on in.",
+        "ipa": "[heɪ jɔːl haʊ ɑɹ ju ˈduɪn kʌm ɑːn ɪn]",
+        "rules": [
+          "کشش واکه‌ها (drawl) | Drawled diphthongs: ride [ɹɑːd]",
+          "y'all برای «شما» جمع",
+          "pin/pen نزدیک هم | Pin-pen merger before nasals: pin≈pen [pɪn]",
+          "Fixing to = about to"
+        ],
+        "prosody": "آرام و کشیده، گرم و مهمان‌نواز.",
+        "lexicon": [
+          "y'all = شماها",
+          "fixing to = about to",
+          "reckon = think/suppose",
+          "honey = warm form of address"
+        ],
+        "avoid": [
+          "با احترام و طبیعی، بدون کاریکاتور"
+        ],
+        "type": "pronunciation-rules-not-voice-recording",
+        "script": "Latin",
+        "writing_direction": "ltr",
+        "maturity": "starter",
+        "review_status": "starter profile; native-speaker judging pending",
+        "confidence": "low-medium: starter rules, native judging required before production TTS",
+        "prosody_detail": {
+          "summary_fa": "آرام و کشیده، گرم و مهمان‌نواز.",
+          "tempo": "measured",
+          "question_intonation": "final rise for yes/no questions, fall for wh-questions",
+          "statement_intonation": "gentle final fall, stress on the key word",
+          "note": "Prosody is a starting guide, not a measured recording; native judging pending."
+        }
+      },
+      {
+        "id": "en-SG-x-singlish",
+        "legacy_id": "tina-accent:en-sg-singlish",
+        "aliases": [
+          "en-SG-singlish",
+          "en-sg-singlish"
+        ],
+        "bcp47": "en-SG-x-singlish",
+        "bcp47_base": "en-SG",
+        "name_fa": "انگلیسی سنگاپوری",
+        "name_en": "Singlish",
+        "language": "انگلیسی",
+        "region": "سنگاپور",
+        "family": "انگلیسی جهان",
+        "color": "#C53520",
+        "example": {
+          "native_script": "Hello! How are you? Come, drink tea lah.",
+          "ipa": "[həˈloː haʊ ɑː juː kʌm dɾɪŋk tiː lɑː]"
+        },
+        "sample": "Hello! How are you? Come, drink tea lah.",
+        "ipa": "[həˈloː haʊ ɑː juː kʌm dɾɪŋk tiː lɑː]",
+        "rules": [
+          "ذرهٔ lah در پایان جمله | Sentence particles: lah, leh, lor with different moods",
+          "ریتم هجا-محور، حذف برخی پایان‌ها",
+          "Copula deletion: He teacher = He is a teacher",
+          "Topic-first order: This one, can?"
+        ],
+        "prosody": "تند و ریتمیک.",
+        "lexicon": [
+          "lah = ذرهٔ تأکید صمیمی",
+          "can = yes/possible",
+          "makan = eat (Malay loan)",
+          "shiok = delicious/delightful"
+        ],
+        "avoid": [
+          "فقط وقتی کاربر Singlish خواست؛ پیش‌فرض انگلیسی معیار سنگاپور است"
+        ],
+        "type": "pronunciation-rules-not-voice-recording",
+        "script": "Latin",
+        "writing_direction": "ltr",
+        "maturity": "starter",
+        "review_status": "starter profile; native-speaker judging pending",
+        "confidence": "low-medium: starter rules, native judging required before production TTS",
+        "prosody_detail": {
+          "summary_fa": "تند و ریتمیک.",
+          "tempo": "medium-fast",
+          "question_intonation": "final rise for yes/no questions, fall for wh-questions",
+          "statement_intonation": "gentle final fall, stress on the key word",
+          "note": "Prosody is a starting guide, not a measured recording; native judging pending."
+        }
+      },
+      {
+        "id": "fr-FR-x-paris",
+        "legacy_id": "tina-accent:fr-fr-paris",
+        "aliases": [
+          "fr-FR-paris",
+          "fr-fr-paris",
+          "fr-FR-parisian"
+        ],
+        "bcp47": "fr-FR-x-paris",
+        "bcp47_base": "fr-FR",
+        "name_fa": "فرانسوی پاریسی",
+        "name_en": "Parisian French",
+        "language": "فرانسوی",
+        "region": "پاریس، فرانسه",
+        "family": "اروپا",
+        "color": "#20C565",
+        "example": {
+          "native_script": "Bonjour ! Comment allez-vous ? Asseyez-vous, je vous en prie.",
+          "ipa": "[bɔ̃.ʒuʁ kɔ.mɑ̃.ta.le.vu a.se.je.vu ʒə vu.zɑ̃ pʁi]"
+        },
+        "sample": "Bonjour ! Comment allez-vous ? Asseyez-vous, je vous en prie.",
+        "ipa": "[bɔ̃.ʒuʁ kɔ.mɑ̃.ta.le.vu a.se.je.vu ʒə vu.zɑ̃ pʁi]",
+        "rules": [
+          "واکه‌های بینی [ɔ̃ ɑ̃ ɛ̃] | Nasal vowels: bon [bɔ̃], vent [vɑ̃], vin [vɛ̃]",
+          "r حلقی [ʁ] | Uvular r [ʁ]: Paris [paʁi]",
+          "Liaison بین واژه‌ها | Liaison: vous avez [vu.z‿a.ve]"
+        ],
+        "prosody": "روان و ملودیک، تأکید روی هجای پایانی گروه.",
+        "lexicon": [
+          "je vous en prie = خواهش می‌کنم",
+          "bonjour = hello (formal/day)",
+          "merci = thank you",
+          "s'il vous plaît = please"
+        ],
+        "avoid": [
+          "با کانادایی فرانسوی قاطی نشود، مگر خود کاربر بخواهد"
+        ],
+        "type": "pronunciation-rules-not-voice-recording",
+        "script": "Latin",
+        "writing_direction": "ltr",
+        "maturity": "starter",
+        "review_status": "starter profile; native-speaker judging pending",
+        "confidence": "low-medium: starter rules, native judging required before production TTS",
+        "prosody_detail": {
+          "summary_fa": "روان و ملودیک، تأکید روی هجای پایانی گروه.",
+          "tempo": "medium",
+          "question_intonation": "wide melodic rise toward the end, syllable rhythm kept even",
+          "statement_intonation": "melodic fall over the last phrase, rhythm stays syllable-timed",
+          "note": "Prosody is a starting guide, not a measured recording; native judging pending."
+        }
+      },
+      {
+        "id": "de-DE-x-berlin",
+        "legacy_id": "tina-accent:de-de-berlin",
+        "aliases": [
+          "de-DE-berlin",
+          "de-de-berlin",
+          "de-DE-standard"
+        ],
+        "bcp47": "de-DE-x-berlin",
+        "bcp47_base": "de-DE",
+        "name_fa": "آلمانی برلینی",
+        "name_en": "Berlin German",
+        "language": "آلمانی",
+        "region": "برلین، آلمان",
+        "family": "اروپا",
+        "color": "#9620C5",
+        "example": {
+          "native_script": "Hallo! Wie geht es Ihnen? Setzen Sie sich, bitte.",
+          "ipa": "[haˈloː viː ɡeːt ɛs ˈiːnən ˈzɛtsn̩ ziː zɪç ˈbɪtə]"
+        },
+        "sample": "Hallo! Wie geht es Ihnen? Setzen Sie sich, bitte.",
+        "ipa": "[haˈloː viː ɡeːt ɛs ˈiːnən ˈzɛtsn̩ ziː zɪç ˈbɪtə]",
+        "rules": [
+          "ch نرم [ç] بعد از واکهٔ پیشین | ich-Laut [ç]: ich [ɪç]; ach-Laut [x]: ach [ax]",
+          "پایان واژه بی‌صدا شدن (Auslautverhärtung): Hund [hʊnt] | Final devoicing: Hund [hʊnt], Tag [taːk]",
+          "Berlin local: jut for gut in casual speech (optional, mark informal)"
+        ],
+        "prosody": "واضح و شمرده.",
+        "lexicon": [
+          "bitte = لطفاً/خواهش می‌کنم",
+          "danke = thank you",
+          "genau = exactly",
+          "willkommen = welcome"
+        ],
+        "avoid": [
+          "با اتریشی قاطی نشود، مگر خود کاربر بخواهد"
+        ],
+        "type": "pronunciation-rules-not-voice-recording",
+        "script": "Latin",
+        "writing_direction": "ltr",
+        "maturity": "starter",
+        "review_status": "starter profile; native-speaker judging pending",
+        "confidence": "low-medium: starter rules, native judging required before production TTS",
+        "prosody_detail": {
+          "summary_fa": "واضح و شمرده.",
+          "tempo": "measured",
+          "question_intonation": "rise on the focused word, verb position already marks many questions",
+          "statement_intonation": "clear final fall on the stressed syllable of the last content word",
+          "note": "Prosody is a starting guide, not a measured recording; native judging pending."
+        }
+      },
+      {
+        "id": "es-ES-x-madrid",
+        "legacy_id": "tina-accent:es-es-madrid",
+        "aliases": [
+          "es-ES-madrid",
+          "es-es-madrid",
+          "es-ES-castilian"
+        ],
+        "bcp47": "es-ES-x-madrid",
+        "bcp47_base": "es-ES",
+        "name_fa": "اسپانیایی مادریدی",
+        "name_en": "Madrid Spanish",
+        "language": "اسپانیایی",
+        "region": "مادرید، اسپانیا",
+        "family": "اروپا",
+        "color": "#C5C520",
+        "example": {
+          "native_script": "¡Hola! ¿Qué tal por Madrid? Siéntate, por favor, ¿quieres un café?",
+          "ipa": "[ˈola ke tal poɾ maˈðɾið ˈsjentaˌte poɾ faˈβoɾ ˈkjeɾes un kaˈfe]"
+        },
+        "sample": "¡Hola! ¿Qué tal por Madrid? Siéntate, por favor, ¿quieres un café?",
+        "ipa": "[ˈola ke tal poɾ maˈðɾið ˈsjentaˌte poɾ faˈβoɾ ˈkjeɾes un kaˈfe]",
+        "rules": [
+          "c/z ← [θ] (distinción): gracias [ˈɡɾaθjas] | Distinción: caza [ˈkaθa] vs casa [ˈkasa]",
+          "vosotros برای جمع صمیمی | Vosotros: ¿queréis? for informal plural",
+          "Final -d softened: Madrid [maˈðɾi(ð)]"
+        ],
+        "prosody": "پرانرژی، ریتم هجایی.",
+        "lexicon": [
+          "por favor = لطفاً",
+          "vale = okay",
+          "gracias = thank you",
+          "¡venga! = come on / let’s go"
+        ],
+        "avoid": [
+          "با آمریکای لاتین قاطی نشود: θ را نگه دارد"
+        ],
+        "type": "pronunciation-rules-not-voice-recording",
+        "script": "Latin",
+        "writing_direction": "ltr",
+        "maturity": "starter",
+        "review_status": "starter profile; native-speaker judging pending",
+        "confidence": "low-medium: starter rules, native judging required before production TTS",
+        "prosody_detail": {
+          "summary_fa": "پرانرژی، ریتم هجایی.",
+          "tempo": "medium",
+          "question_intonation": "wide melodic rise toward the end, syllable rhythm kept even",
+          "statement_intonation": "melodic fall over the last phrase, rhythm stays syllable-timed",
+          "note": "Prosody is a starting guide, not a measured recording; native judging pending."
+        }
+      },
+      {
+        "id": "it-IT-x-rome",
+        "legacy_id": "tina-accent:it-it-rome",
+        "aliases": [
+          "it-IT-rome",
+          "it-it-rome",
+          "it-IT-roman"
+        ],
+        "bcp47": "it-IT-x-rome",
+        "bcp47_base": "it-IT",
+        "name_fa": "ایتالیایی رمی",
+        "name_en": "Roman Italian",
+        "language": "ایتالیایی",
+        "region": "رم، ایتالیا",
+        "family": "اروپا",
+        "color": "#2095C5",
+        "example": {
+          "native_script": "Ciao! Come stai? Siediti, per favore.",
+          "ipa": "[ˈtʃao ˈkome ˈstai ˈsjɛditi per faˈvore]"
+        },
+        "sample": "Ciao! Come stai? Siediti, per favore.",
+        "ipa": "[ˈtʃao ˈkome ˈstai ˈsjɛditi per faˈvore]",
+        "rules": [
+          "همخوان‌های دوتایی واضح (notte) | Geminate consonants: notte [ˈnɔtte]",
+          "واکه‌های پایانی همیشه گفته می‌شوند | Open syllables, final vowels always pronounced: ciao [ˈtʃao]",
+          "Roman raddoppiamento in casual speech (optional)"
+        ],
+        "prosody": "ملودیک و پرحرارت، دست‌تکان‌دادن در صدا.",
+        "lexicon": [
+          "ciao = سلام/خداحافظ صمیمی",
+          "grazie = thank you",
+          "per favore = please",
+          "prego = you’re welcome / please go ahead"
+        ],
+        "avoid": [
+          "با اسپانیایی قاطی نشود"
+        ],
+        "type": "pronunciation-rules-not-voice-recording",
+        "script": "Latin",
+        "writing_direction": "ltr",
+        "maturity": "starter",
+        "review_status": "starter profile; native-speaker judging pending",
+        "confidence": "low-medium: starter rules, native judging required before production TTS",
+        "prosody_detail": {
+          "summary_fa": "ملودیک و پرحرارت، دست‌تکان‌دادن در صدا.",
+          "tempo": "medium",
+          "question_intonation": "wide melodic rise toward the end, syllable rhythm kept even",
+          "statement_intonation": "melodic fall over the last phrase, rhythm stays syllable-timed",
+          "note": "Prosody is a starting guide, not a measured recording; native judging pending."
+        }
+      },
+      {
+        "id": "pt-PT-x-lisbon",
+        "legacy_id": "tina-accent:pt-pt-lisbon",
+        "aliases": [
+          "pt-PT-lisbon",
+          "pt-pt-lisbon"
+        ],
+        "bcp47": "pt-PT-x-lisbon",
+        "bcp47_base": "pt-PT",
+        "name_fa": "پرتغالی لیسبونی",
+        "name_en": "Lisbon Portuguese",
+        "language": "پرتغالی",
+        "region": "لیسبون، پرتغال",
+        "family": "اروپا",
+        "color": "#C52064",
+        "example": {
+          "native_script": "Olá! Como está? Sente-se, por favor.",
+          "ipa": "[ɔˈla ˈkomu ɨʃˈta ˈsẽtɨsɨ puɾ fɐˈvoɾ]"
+        },
+        "sample": "Olá! Como está? Sente-se, por favor.",
+        "ipa": "[ɔˈla ˈkomu ɨʃˈta ˈsẽtɨsɨ puɾ fɐˈvoɾ]",
+        "rules": [
+          "واکه‌های بی‌تأکید بسیار کاهش‌یافته [ɨ] | Unstressed vowel reduction: telefone [tɨlɨˈfɔnɨ]",
+          "sh در پایان هجا [ʃ] | Syllable-final s = [ʃ]: Lisboa [liʒˈboɐ]",
+          "Nasal diphthongs: pão [pɐ̃w̃]"
+        ],
+        "prosody": "فشرده و تندتر از برزیلی.",
+        "lexicon": [
+          "obrigado/a = ممنون",
+          "boa tarde = good afternoon",
+          "por favor = please",
+          "bom dia = good morning"
+        ],
+        "avoid": [
+          "با برزیلی قاطی نشود"
+        ],
+        "type": "pronunciation-rules-not-voice-recording",
+        "script": "Latin",
+        "writing_direction": "ltr",
+        "maturity": "starter",
+        "review_status": "starter profile; native-speaker judging pending",
+        "confidence": "low-medium: starter rules, native judging required before production TTS",
+        "prosody_detail": {
+          "summary_fa": "فشرده و تندتر از برزیلی.",
+          "tempo": "medium-fast",
+          "question_intonation": "wide melodic rise toward the end, syllable rhythm kept even",
+          "statement_intonation": "melodic fall over the last phrase, rhythm stays syllable-timed",
+          "note": "Prosody is a starting guide, not a measured recording; native judging pending."
+        }
+      },
+      {
+        "id": "ru-RU-x-moscow",
+        "legacy_id": "tina-accent:ru-ru-moscow",
+        "aliases": [
+          "ru-RU-moscow",
+          "ru-ru-moscow"
+        ],
+        "bcp47": "ru-RU-x-moscow",
+        "bcp47_base": "ru-RU",
+        "name_fa": "روسی مسکویی",
+        "name_en": "Moscow Russian",
+        "language": "روسی",
+        "region": "مسکو، روسیه",
+        "family": "اروپا",
+        "color": "#34C520",
+        "example": {
+          "native_script": "Здравствуйте! Как дела? Садитесь, пожалуйста.",
+          "ipa": "[ˈzdrastvʊjtʲe kak dʲɪˈla sɐˈdʲitʲɪsʲ pɐˈʐalʊstə]"
+        },
+        "sample": "Здравствуйте! Как дела? Садитесь, пожалуйста.",
+        "ipa": "[ˈzdrastvʊjtʲe kak dʲɪˈla sɐˈdʲitʲɪsʲ pɐˈʐalʊstə]",
+        "rules": [
+          "کاهش واکهٔ بی‌تأکید o ← [ɐ] | Vowel reduction: молоко [məlɐˈko]",
+          "نرم‌شدن همخوان‌ها (palatalization) | Palatalised consonants: мать [matʲ]",
+          "Final devoicing: друг [druk]"
+        ],
+        "prosody": "شمرده، تأکید واژه‌ای مشخص.",
+        "lexicon": [
+          "пожалуйста = لطفاً",
+          "здравствуйте = hello formal",
+          "спасибо = thank you",
+          "хорошо = good / okay"
+        ],
+        "avoid": [
+          "با اوکراینی قاطی نشود، مگر خود کاربر بخواهد"
+        ],
+        "type": "pronunciation-rules-not-voice-recording",
+        "script": "Cyrillic",
+        "writing_direction": "ltr",
+        "maturity": "starter",
+        "review_status": "starter profile; native-speaker judging pending",
+        "confidence": "low-medium: starter rules, native judging required before production TTS",
+        "prosody_detail": {
+          "summary_fa": "شمرده، تأکید واژه‌ای مشخص.",
+          "tempo": "measured",
+          "question_intonation": "rise on the focused word, verb position already marks many questions",
+          "statement_intonation": "clear final fall on the stressed syllable of the last content word",
+          "note": "Prosody is a starting guide, not a measured recording; native judging pending."
+        }
+      },
+      {
+        "id": "nl-NL-x-amster-dam",
+        "legacy_id": "tina-accent:nl-nl-amsterdam",
+        "aliases": [
+          "nl-NL-amsterdam",
+          "nl-nl-amsterdam",
+          "nl-NL-x-amsterdam"
+        ],
+        "bcp47": "nl-NL-x-amster-dam",
+        "bcp47_base": "nl-NL",
+        "name_fa": "هلندی آمستردامی",
+        "name_en": "Amsterdam Dutch",
+        "language": "هلندی",
+        "region": "آمستردام، هلند",
+        "family": "اروپا",
+        "color": "#3C20C5",
+        "example": {
+          "native_script": "Hallo! Hoe gaat het? Ga zitten, alsjeblieft.",
+          "ipa": "[ɦɑˈloː ɦu ɣaːt ɦət ɣaː ˈzɪtə(n) ˈɑlʃəˌblift]"
+        },
+        "sample": "Hallo! Hoe gaat het? Ga zitten, alsjeblieft.",
+        "ipa": "[ɦɑˈloː ɦu ɣaːt ɦət ɣaː ˈzɪtə(n) ˈɑlʃəˌblift]",
+        "rules": [
+          "g حلقی [ɣ~x] | g [ɣ~x]: goed [ɣut]",
+          "واکه‌های کشیده مشخص",
+          "Final devoicing: hond [ɦɔnt]",
+          "ui diphthong [œy]: huis [ɦœys]"
+        ],
+        "prosody": "مستقیم و صمیمی.",
+        "lexicon": [
+          "alsjeblieft = لطفاً",
+          "dank je = thank you",
+          "goedemorgen = good morning",
+          "gezellig = cosy conviviality"
+        ],
+        "avoid": [
+          "با آلمانی قاطی نشود"
+        ],
+        "type": "pronunciation-rules-not-voice-recording",
+        "script": "Latin",
+        "writing_direction": "ltr",
+        "maturity": "starter",
+        "review_status": "starter profile; native-speaker judging pending",
+        "confidence": "low-medium: starter rules, native judging required before production TTS",
+        "prosody_detail": {
+          "summary_fa": "مستقیم و صمیمی.",
+          "tempo": "medium",
+          "question_intonation": "rise on the focused word, verb position already marks many questions",
+          "statement_intonation": "clear final fall on the stressed syllable of the last content word",
+          "note": "Prosody is a starting guide, not a measured recording; native judging pending."
+        }
+      },
+      {
+        "id": "sv-SE-x-stock-holm",
+        "legacy_id": "tina-accent:sv-se-stockholm",
+        "aliases": [
+          "sv-SE-stockholm",
+          "sv-se-stockholm",
+          "sv-SE-x-stockholm"
+        ],
+        "bcp47": "sv-SE-x-stock-holm",
+        "bcp47_base": "sv-SE",
+        "name_fa": "سوئدی استکهلمی",
+        "name_en": "Stockholm Swedish",
+        "language": "سوئدی",
+        "region": "استکهلم، سوئد",
+        "family": "اروپا",
+        "color": "#C56D20",
+        "example": {
+          "native_script": "Hej! Hur mår du? Sitt ner, tack.",
+          "ipa": "[hɛj hʉːɾ moːɾ dʉː sɪtː neːɾ takː]"
+        },
+        "sample": "Hej! Hur mår du? Sitt ner, tack.",
+        "ipa": "[hɛj hʉːɾ moːɾ dʉː sɪtː neːɾ takː]",
+        "rules": [
+          "آهنگ واژه‌ای دوگانه (pitch accent) | Pitch accent distinguishes anden (duck/spirit)",
+          "واکهٔ [ʉː] خاص سوئدی | ʉ vowel: hus [hʉːs]",
+          "sj-sound [ɧ]: sjuk [ɧʉːk]"
+        ],
+        "prosody": "ملودیک و آرام.",
+        "lexicon": [
+          "tack = ممنون",
+          "hej = hello",
+          "varsågod = please/you're welcome",
+          "fika = coffee-and-cake break"
+        ],
+        "avoid": [
+          "با نروژی قاطی نشود، مگر خود کاربر بخواهد"
+        ],
+        "type": "pronunciation-rules-not-voice-recording",
+        "script": "Latin",
+        "writing_direction": "ltr",
+        "maturity": "starter",
+        "review_status": "starter profile; native-speaker judging pending",
+        "confidence": "low-medium: starter rules, native judging required before production TTS",
+        "prosody_detail": {
+          "summary_fa": "ملودیک و آرام.",
+          "tempo": "measured",
+          "question_intonation": "rise on the focused word, verb position already marks many questions",
+          "statement_intonation": "clear final fall on the stressed syllable of the last content word",
+          "note": "Prosody is a starting guide, not a measured recording; native judging pending."
+        }
+      },
+      {
+        "id": "pl-PL-x-warsaw",
+        "legacy_id": "tina-accent:pl-pl-warsaw",
+        "aliases": [
+          "pl-PL-warsaw",
+          "pl-pl-warsaw"
+        ],
+        "bcp47": "pl-PL-x-warsaw",
+        "bcp47_base": "pl-PL",
+        "name_fa": "لهستانی ورشویی",
+        "name_en": "Warsaw Polish",
+        "language": "لهستانی",
+        "region": "ورشو، لهستان",
+        "family": "اروپا",
+        "color": "#20C59D",
+        "example": {
+          "native_script": "Cześć! Jak się masz? Usiądź, proszę.",
+          "ipa": "[tʂɛɕtɕ jak ɕɛ maʂ ˈuɕɔntɕ ˈprɔʂɛ]"
+        },
+        "sample": "Cześć! Jak się masz? Usiądź, proszę.",
+        "ipa": "[tʂɛɕtɕ jak ɕɛ maʂ ˈuɕɔntɕ ˈprɔʂɛ]",
+        "rules": [
+          "خوشه‌های همخوانی پیچیده | Consonant clusters kept: cześć [tʂɛɕtɕ]",
+          "واکه‌های بینی ą ę | Nasal vowels ą [ɔ̃], ę [ɛ̃]",
+          "Penultimate stress: proszę [ˈprɔʂɛ]"
+        ],
+        "prosody": "تأکید روی هجای ماقبل آخر.",
+        "lexicon": [
+          "proszę = لطفاً",
+          "cześć = hi",
+          "dziękuję = thank you",
+          "dobrze = good / okay"
+        ],
+        "avoid": [
+          "با روسی قاطی نشود"
+        ],
+        "type": "pronunciation-rules-not-voice-recording",
+        "script": "Latin",
+        "writing_direction": "ltr",
+        "maturity": "starter",
+        "review_status": "starter profile; native-speaker judging pending",
+        "confidence": "low-medium: starter rules, native judging required before production TTS",
+        "prosody_detail": {
+          "summary_fa": "تأکید روی هجای ماقبل آخر.",
+          "tempo": "medium",
+          "question_intonation": "rise on the focused word, verb position already marks many questions",
+          "statement_intonation": "clear final fall on the stressed syllable of the last content word",
+          "note": "Prosody is a starting guide, not a measured recording; native judging pending."
+        }
+      },
+      {
+        "id": "tr-TR-x-istanbul",
+        "legacy_id": "tina-accent:tr-tr-istanbul",
+        "aliases": [
+          "tr-TR-istanbul",
+          "tr-tr-istanbul"
+        ],
+        "bcp47": "tr-TR-x-istanbul",
+        "bcp47_base": "tr-TR",
+        "name_fa": "ترکی استانبولی",
+        "name_en": "Istanbul Turkish",
+        "language": "ترکی",
+        "region": "استانبول، ترکیه",
+        "family": "اروپا",
+        "color": "#C520BE",
+        "example": {
+          "native_script": "Merhaba! Nasılsınız? Oturun, lütfen.",
+          "ipa": "[meɾhɑˈbɑ nɑsɯɫsɯˈnɯz otuˈɾun lytˈfen]"
+        },
+        "sample": "Merhaba! Nasılsınız? Oturun, lütfen.",
+        "ipa": "[meɾhɑˈbɑ nɑsɯɫsɯˈnɯz otuˈɾun lytˈfen]",
+        "rules": [
+          "هماهنگی واکه‌ای کامل | Vowel harmony: evler, okullar",
+          "ı بی‌نقطه [ɯ] | ı [ɯ]: nasıl [nɑsɯɫ]",
+          "Soft ğ lengthens vowel: dağ [daː]"
+        ],
+        "prosody": "روان، تأکید پایانی.",
+        "lexicon": [
+          "lütfen = لطفاً",
+          "merhaba = hello",
+          "teşekkürler = thank you",
+          "hoş geldiniz = welcome"
+        ],
+        "avoid": [
+          "با آذربایجانی قاطی نشود، مگر خود کاربر بخواهد"
+        ],
+        "type": "pronunciation-rules-not-voice-recording",
+        "script": "Latin",
+        "writing_direction": "ltr",
+        "maturity": "starter",
+        "review_status": "starter profile; native-speaker judging pending",
+        "confidence": "low-medium: starter rules, native judging required before production TTS",
+        "prosody_detail": {
+          "summary_fa": "روان، تأکید پایانی.",
+          "tempo": "medium",
+          "question_intonation": "rise on the focused word, verb position already marks many questions",
+          "statement_intonation": "clear final fall on the stressed syllable of the last content word",
+          "note": "Prosody is a starting guide, not a measured recording; native judging pending."
+        }
+      },
+      {
+        "id": "el-GR-x-athens",
+        "legacy_id": "tina-accent:el-gr-athens",
+        "aliases": [
+          "el-GR-athens",
+          "el-gr-athens"
+        ],
+        "bcp47": "el-GR-x-athens",
+        "bcp47_base": "el-GR",
+        "name_fa": "یونانی آتنی",
+        "name_en": "Athens Greek",
+        "language": "یونانی",
+        "region": "آتن، یونان",
+        "family": "اروپا",
+        "color": "#8EC520",
+        "example": {
+          "native_script": "Γεια σας! Τι κάνετε; Καθίστε, παρακαλώ.",
+          "ipa": "[ʝa sas ti ˈkanete kaˈθiste paɾakaˈlo]"
+        },
+        "sample": "Γεια σας! Τι κάνετε; Καθίστε, παρακαλώ.",
+        "ipa": "[ʝa sas ti ˈkanete kaˈθiste paɾakaˈlo]",
+        "rules": [
+          "δ ← [ð]، θ ← [θ] | δ [ð], θ [θ]: θέλω [ˈθelo]",
+          "تأکید واژه‌ای مشخص | Word stress marked and kept",
+          "γ before e/i = [ʝ]: γεια [ʝa]"
+        ],
+        "prosody": "گرم و ملودیک.",
+        "lexicon": [
+          "παρακαλώ = لطفاً/خواهش می‌کنم",
+          "γεια σας = hello formal",
+          "ευχαριστώ = thank you",
+          "καλημέρα = good morning"
+        ],
+        "avoid": [
+          "با ایتالیایی قاطی نشود"
+        ],
+        "type": "pronunciation-rules-not-voice-recording",
+        "script": "Greek",
+        "writing_direction": "ltr",
+        "maturity": "starter",
+        "review_status": "starter profile; native-speaker judging pending",
+        "confidence": "low-medium: starter rules, native judging required before production TTS",
+        "prosody_detail": {
+          "summary_fa": "گرم و ملودیک.",
+          "tempo": "medium",
+          "question_intonation": "rise on the focused word, verb position already marks many questions",
+          "statement_intonation": "clear final fall on the stressed syllable of the last content word",
+          "note": "Prosody is a starting guide, not a measured recording; native judging pending."
+        }
+      },
+      {
+        "id": "zh-CN-x-beijing",
+        "legacy_id": "tina-accent:zh-cn-beijing",
+        "aliases": [
+          "zh-CN-beijing",
+          "zh-cn-beijing",
+          "zh-CN-mandarin"
+        ],
+        "bcp47": "zh-CN-x-beijing",
+        "bcp47_base": "zh-CN",
+        "name_fa": "چینی ماندارین پکنی",
+        "name_en": "Beijing Mandarin",
+        "language": "چینی ماندارین",
+        "region": "پکن، چین",
+        "family": "آسیا",
+        "color": "#205DC5",
+        "example": {
+          "native_script": "你好！你好吗？请坐，喝杯茶。",
+          "ipa": "[ni˨˩˦ xɑʊ̯˨˩˦ ni˨˩˦ xɑʊ̯˨˩˦ mɑ tɕʰiŋ˨˩˦ tsuɔ˥˩ xɤ˥ peɪ̯˥ tʂʰɑ˧˥]"
+        },
+        "sample": "你好！你好吗？请坐，喝杯茶。",
+        "ipa": "[ni˨˩˦ xɑʊ̯˨˩˦ ni˨˩˦ xɑʊ̯˨˩˦ mɑ tɕʰiŋ˨˩˦ tsuɔ˥˩ xɤ˥ peɪ̯˥ tʂʰɑ˧˥]",
+        "rules": [
+          "چهار آهنگ (tone) دقیق رعایت شود | Four tones + neutral tone kept distinct",
+          "erhua پکنی در گفتار محلی: 一点儿 | Erhua optional Beijing local: 一点儿 [i˥ tjaɚ˨˩˦]",
+          "zh/ch/sh برگشته | Retroflex zh/ch/sh [ʈʂ ʈʂʰ ʂ]"
+        ],
+        "prosody": "آهنگ‌ها معناساز‌اند؛ سرعت متوسط و واضح.",
+        "lexicon": [
+          "请 = لطفاً",
+          "你好 = hello",
+          "谢谢 = thank you",
+          "没问题 = no problem"
+        ],
+        "avoid": [
+          "با کانتونی قاطی نشود؛ آهنگ‌ها را نگه دارد"
+        ],
+        "type": "pronunciation-rules-not-voice-recording",
+        "script": "Han",
+        "writing_direction": "ltr",
+        "maturity": "starter",
+        "review_status": "starter profile; native-speaker judging pending",
+        "confidence": "low-medium: starter rules, native judging required before production TTS",
+        "prosody_detail": {
+          "summary_fa": "آهنگ‌ها معناساز‌اند؛ سرعت متوسط و واضح.",
+          "tempo": "medium",
+          "question_intonation": "lexical tones stay fixed; question shown by final particle and slight overall pitch lift, tones never bent into a rise",
+          "statement_intonation": "tones fixed to the last syllable; statement ends level-to-falling on the final tone",
+          "note": "Prosody is a starting guide, not a measured recording; native judging pending."
+        }
+      },
+      {
+        "id": "ja-JP-x-tokyo",
+        "legacy_id": "tina-accent:ja-jp-tokyo",
+        "aliases": [
+          "ja-JP-tokyo",
+          "ja-jp-tokyo"
+        ],
+        "bcp47": "ja-JP-x-tokyo",
+        "bcp47_base": "ja-JP",
+        "name_fa": "ژاپنی توکیویی",
+        "name_en": "Tokyo Japanese",
+        "language": "ژاپنی",
+        "region": "توکیو، ژاپن",
+        "family": "آسیا",
+        "color": "#C5202D",
+        "example": {
+          "native_script": "こんにちは！お元気ですか？座ってください。",
+          "ipa": "[konnichiwa oɡeŋki desɯka sɯwatte kɯdasai]"
+        },
+        "sample": "こんにちは！お元気ですか？座ってください。",
+        "ipa": "[konnichiwa oɡeŋki desɯka sɯwatte kɯdasai]",
+        "rules": [
+          "حذف واکهٔ بی‌صدا: desu [desɯ̥] | Devoiced i/u between voiceless consonants: desu [desɯ̥]",
+          "زیر و بمی واژه‌ای (pitch accent) توکیو | Tokyo pitch accent, mora timing",
+          "سطح ادب keigo متناسب موقعیت | Politeness levels: desu/masu default polite"
+        ],
+        "prosody": "مؤدبانه و شمرده، مکث‌های محترمانه.",
+        "lexicon": [
+          "ください = لطفاً (درخواست)",
+          "こんにちは = hello",
+          "ありがとう = thank you",
+          "どうぞ = please go ahead"
+        ],
+        "avoid": [
+          "با کره‌ای قاطی نشود"
+        ],
+        "type": "pronunciation-rules-not-voice-recording",
+        "script": "Kanji/Kana",
+        "writing_direction": "ltr",
+        "maturity": "starter",
+        "review_status": "starter profile; native-speaker judging pending",
+        "confidence": "low-medium: starter rules, native judging required before production TTS",
+        "prosody_detail": {
+          "summary_fa": "مؤدبانه و شمرده، مکث‌های محترمانه.",
+          "tempo": "measured",
+          "question_intonation": "polite か or rising final mora; pitch accent of each word preserved",
+          "statement_intonation": "gentle final fall, polite です/ます level held steady",
+          "note": "Prosody is a starting guide, not a measured recording; native judging pending."
+        }
+      },
+      {
+        "id": "ko-KR-x-seoul",
+        "legacy_id": "tina-accent:ko-kr-seoul",
+        "aliases": [
+          "ko-KR-seoul",
+          "ko-kr-seoul"
+        ],
+        "bcp47": "ko-KR-x-seoul",
+        "bcp47_base": "ko-KR",
+        "name_fa": "کره‌ای سئولی",
+        "name_en": "Seoul Korean",
+        "language": "کره‌ای",
+        "region": "سئول، کره جنوبی",
+        "family": "آسیا",
+        "color": "#20C543",
+        "example": {
+          "native_script": "안녕하세요! 어떻게 지내세요? 앉으세요.",
+          "ipa": "[annjʌŋɦasejo ʌtːʌkʰe tɕinesʰejo andʑɯsejo]"
+        },
+        "sample": "안녕하세요! 어떻게 지내세요? 앉으세요.",
+        "ipa": "[annjʌŋɦasejo ʌtːʌkʰe tɕinesʰejo andʑɯsejo]",
+        "rules": [
+          "سطح ادب رسمی -요 / -습니다 | Polite -요 default, formal -습니다 for ceremony",
+          "همخوان‌های کشیده و دمیده متمایز | Tense/aspirated consonant contrast kept",
+          "Final consonant neutralisation: 옷 [ot̚]"
+        ],
+        "prosody": "مؤدبانه، آهنگ پایانی نرم.",
+        "lexicon": [
+          "안녕하세요 = سلام رسمی",
+          "감사합니다 = thank you formal",
+          "주세요 = please give",
+          "어서 오세요 = welcome"
+        ],
+        "avoid": [
+          "با ژاپنی قاطی نشود"
+        ],
+        "type": "pronunciation-rules-not-voice-recording",
+        "script": "Hangul",
+        "writing_direction": "ltr",
+        "maturity": "starter",
+        "review_status": "starter profile; native-speaker judging pending",
+        "confidence": "low-medium: starter rules, native judging required before production TTS",
+        "prosody_detail": {
+          "summary_fa": "مؤدبانه، آهنگ پایانی نرم.",
+          "tempo": "medium",
+          "question_intonation": "question ending (요/니까) with soft final rise",
+          "statement_intonation": "polite statement ending with level, warm fall",
+          "note": "Prosody is a starting guide, not a measured recording; native judging pending."
+        }
+      },
+      {
+        "id": "hi-IN-x-delhi",
+        "legacy_id": "tina-accent:hi-in-delhi",
+        "aliases": [
+          "hi-IN-delhi",
+          "hi-in-delhi"
+        ],
+        "bcp47": "hi-IN-x-delhi",
+        "bcp47_base": "hi-IN",
+        "name_fa": "هندی دهلی",
+        "name_en": "Delhi Hindi",
+        "language": "هندی",
+        "region": "دهلی، هند",
+        "family": "آسیا",
+        "color": "#7420C5",
+        "example": {
+          "native_script": "नमस्ते! आप कैसे हैं? बैठिए, चाय पीजिए।",
+          "ipa": "[nəməste aːp kɛse ɦɛ̃ bɛʈʰie tʃaːj piːdʒie]"
+        },
+        "sample": "नमस्ते! आप कैसे हैं? बैठिए, चाय पीजिए।",
+        "ipa": "[nəməste aːp kɛse ɦɛ̃ bɛʈʰie tʃaːj piːdʒie]",
+        "rules": [
+          "همخوان‌های دمیده و برگشته متمایز: ठ [ʈʰ] | Aspirated vs unaspirated: ठ [ʈʰ] vs ट [ʈ] | Retroflex series kept",
+          "واکه‌های بینی",
+          "आप polite pronoun default"
+        ],
+        "prosody": "گرم و محترمانه.",
+        "lexicon": [
+          "नमस्ते = سلام",
+          "धन्यवाद = thank you",
+          "कृपया = please",
+          "स्वागत है = welcome"
+        ],
+        "avoid": [
+          "با اردو قاطی نشود، مگر خود کاربر بخواهد"
+        ],
+        "type": "pronunciation-rules-not-voice-recording",
+        "script": "Devanagari",
+        "writing_direction": "ltr",
+        "maturity": "starter",
+        "review_status": "starter profile; native-speaker judging pending",
+        "confidence": "low-medium: starter rules, native judging required before production TTS",
+        "prosody_detail": {
+          "summary_fa": "گرم و محترمانه.",
+          "tempo": "medium",
+          "question_intonation": "final rise for yes/no questions, fall for wh-questions",
+          "statement_intonation": "gentle final fall, stress on the key word",
+          "note": "Prosody is a starting guide, not a measured recording; native judging pending."
+        }
+      },
+      {
+        "id": "ur-PK-x-karachi",
+        "legacy_id": "tina-accent:ur-pk-karachi",
+        "aliases": [
+          "ur-PK-karachi",
+          "ur-pk-karachi",
+          "ur-PK-lahore"
+        ],
+        "bcp47": "ur-PK-x-karachi",
+        "bcp47_base": "ur-PK",
+        "name_fa": "اردوی کراچی",
+        "name_en": "Karachi Urdu",
+        "language": "اردو",
+        "region": "کراچی، پاکستان",
+        "family": "آسیا",
+        "color": "#C5A420",
+        "example": {
+          "native_script": "السلام علیکم! آپ کیسے ہیں؟ بیٹھیے، چائے پیجیے۔",
+          "ipa": "[əssəlɑːm ʊlɛkʊm ɑːp kɛse ɦɛ̃ bɛʈʰie tʃɑːj piːdʒie]"
+        },
+        "sample": "السلام علیکم! آپ کیسے ہیں؟ بیٹھیے، چائے پیجیے۔",
+        "ipa": "[əssəlɑːm ʊlɛkʊm ɑːp kɛse ɦɛ̃ bɛʈʰie tʃɑːj piːdʒie]",
+        "rules": [
+          "ق [q]، خ [x]، غ [ɣ] عربی-فارسی واضح | ق [q], خ [x], غ [ɣ] kept distinct",
+          "ادب و تعارف اردو | آپ polite pronoun, تعارف formulas",
+          "Retroflex ٹ ڈ ڑ kept"
+        ],
+        "prosody": "مؤدبانه و شمرده.",
+        "lexicon": [
+          "شکریہ = ممنون",
+          "السلام علیکم = hello",
+          "براہ کرم = please",
+          "خوش آمدید = welcome"
+        ],
+        "avoid": [
+          "با هندی قاطی نشود، مگر خود کاربر بخواهد"
+        ],
+        "type": "pronunciation-rules-not-voice-recording",
+        "script": "Urdu (Nastaliq)",
+        "writing_direction": "rtl",
+        "maturity": "starter",
+        "review_status": "starter profile; native-speaker judging pending",
+        "confidence": "low-medium: starter rules, native judging required before production TTS",
+        "prosody_detail": {
+          "summary_fa": "مؤدبانه و شمرده.",
+          "tempo": "measured",
+          "question_intonation": "final rise on the questioned word, then a short level tail; rise sized to politeness, never a shout",
+          "statement_intonation": "soft final fall; last word lengthened slightly in welcome phrases",
+          "note": "Prosody is a starting guide, not a measured recording; native judging pending."
+        }
+      },
+      {
+        "id": "th-TH-x-bangkok",
+        "legacy_id": "tina-accent:th-th-bangkok",
+        "aliases": [
+          "th-TH-bangkok",
+          "th-th-bangkok"
+        ],
+        "bcp47": "th-TH-x-bangkok",
+        "bcp47_base": "th-TH",
+        "name_fa": "تایلندی بانکوکی",
+        "name_en": "Bangkok Thai",
+        "language": "تایلندی",
+        "region": "بانکوک، تایلند",
+        "family": "آسیا",
+        "color": "#20B7C5",
+        "example": {
+          "native_script": "สวัสดีครับ! สบายดีไหมครับ? เชิญนั่งครับ",
+          "ipa": "[səwatdiː kʰrap səbaːj diː maj kʰrap tɕʰɤːn naŋ kʰrap]"
+        },
+        "sample": "สวัสดีครับ! สบายดีไหมครับ? เชิญนั่งครับ",
+        "ipa": "[səwatdiː kʰrap səbaːj diː maj kʰrap tɕʰɤːn naŋ kʰrap]",
+        "rules": [
+          "پنج آهنگ معناساز | Five tones kept distinct",
+          "ذرهٔ ادب ครับ/ค่ะ بر اساس گوینده | Polite particle ครับ (male) / ค่ะ (female) by speaker",
+          "Final consonants unreleased"
+        ],
+        "prosody": "نرم و مؤدبانه.",
+        "lexicon": [
+          "ครับ = ذرهٔ ادب مردانه",
+          "สวัสดี = hello",
+          "ขอบคุณ = thank you",
+          "เชิญ = please/invite"
+        ],
+        "avoid": [
+          "آهنگ‌ها را نگه دارد"
+        ],
+        "type": "pronunciation-rules-not-voice-recording",
+        "script": "Thai",
+        "writing_direction": "ltr",
+        "maturity": "starter",
+        "review_status": "starter profile; native-speaker judging pending",
+        "confidence": "low-medium: starter rules, native judging required before production TTS",
+        "prosody_detail": {
+          "summary_fa": "نرم و مؤدبانه.",
+          "tempo": "medium",
+          "question_intonation": "lexical tones stay fixed; question shown by final particle and slight overall pitch lift, tones never bent into a rise",
+          "statement_intonation": "tones fixed to the last syllable; statement ends level-to-falling on the final tone",
+          "note": "Prosody is a starting guide, not a measured recording; native judging pending."
+        }
+      },
+      {
+        "id": "vi-VN-x-hanoi",
+        "legacy_id": "tina-accent:vi-vn-hanoi",
+        "aliases": [
+          "vi-VN-hanoi",
+          "vi-vn-hanoi"
+        ],
+        "bcp47": "vi-VN-x-hanoi",
+        "bcp47_base": "vi-VN",
+        "name_fa": "ویتنامی هانویی",
+        "name_en": "Hanoi Vietnamese",
+        "language": "ویتنامی",
+        "region": "هانوی، ویتنام",
+        "family": "آسیا",
+        "color": "#C52087",
+        "example": {
+          "native_script": "Xin chào! Bạn khỏe không? Mời ngồi, uống trà.",
+          "ipa": "[sin tɕaːw ɓaːn xwɛ xoŋ mɤːj ŋoj uoŋ tɕaː]"
+        },
+        "sample": "Xin chào! Bạn khỏe không? Mời ngồi, uống trà.",
+        "ipa": "[sin tɕaːw ɓaːn xwɛ xoŋ mɤːj ŋoj uoŋ tɕaː]",
+        "rules": [
+          "شش آهنگ هانوی | Six Hanoi tones kept distinct",
+          "ضمیر متناسب سن و رابطه | Pronoun by age/relation, not one neutral you",
+          "Final consonants unreleased"
+        ],
+        "prosody": "واضح و شمرده؛ رنگ محلیِ هانوی، ویتنام.",
+        "lexicon": [
+          "xin chào = سلام",
+          "cảm ơn = thank you",
+          "mời = please/invite",
+          "mời vào = please come in"
+        ],
+        "avoid": [
+          "با جنوبی (سایگون) قاطی نشود، مگر خود کاربر بخواهد"
+        ],
+        "type": "pronunciation-rules-not-voice-recording",
+        "script": "Latin",
+        "writing_direction": "ltr",
+        "maturity": "starter",
+        "review_status": "starter profile; native-speaker judging pending",
+        "confidence": "low-medium: starter rules, native judging required before production TTS",
+        "prosody_detail": {
+          "summary_fa": "واضح و شمرده؛ رنگ محلیِ هانوی، ویتنام.",
+          "tempo": "measured",
+          "question_intonation": "lexical tones stay fixed; question shown by final particle and slight overall pitch lift, tones never bent into a rise",
+          "statement_intonation": "tones fixed to the last syllable; statement ends level-to-falling on the final tone",
+          "note": "Prosody is a starting guide, not a measured recording; native judging pending."
+        }
+      },
+      {
+        "id": "id-ID-x-jakarta",
+        "legacy_id": "tina-accent:id-id-jakarta",
+        "aliases": [
+          "id-ID-jakarta",
+          "id-id-jakarta"
+        ],
+        "bcp47": "id-ID-x-jakarta",
+        "bcp47_base": "id-ID",
+        "name_fa": "اندونزیایی جاکارتایی",
+        "name_en": "Jakarta Indonesian",
+        "language": "اندونزیایی",
+        "region": "جاکارتا، اندونزی",
+        "family": "آسیا",
+        "color": "#56C520",
+        "example": {
+          "native_script": "Halo! Apa kabar? Silakan duduk, minum teh.",
+          "ipa": "[halo apa kabar silakan duduk minum teh]"
+        },
+        "sample": "Halo! Apa kabar? Silakan duduk, minum teh.",
+        "ipa": "[halo apa kabar silakan duduk minum teh]",
+        "rules": [
+          "تلفظ نزدیک به نوشتار | Spelling-near pronunciation, five vowels",
+          "e دو گونه [ə/e] | e = [ə] or [e] by word",
+          "Jakarta casual: nggak = tidak (informal, mark it)"
+        ],
+        "prosody": "روان و صمیمی.",
+        "lexicon": [
+          "silakan = بفرمایید",
+          "halo = hello",
+          "terima kasih = thank you",
+          "selamat datang = welcome"
+        ],
+        "avoid": [
+          "با مالایی قاطی نشود، مگر خود کاربر بخواهد"
+        ],
+        "type": "pronunciation-rules-not-voice-recording",
+        "script": "Latin",
+        "writing_direction": "ltr",
+        "maturity": "starter",
+        "review_status": "starter profile; native-speaker judging pending",
+        "confidence": "low-medium: starter rules, native judging required before production TTS",
+        "prosody_detail": {
+          "summary_fa": "روان و صمیمی.",
+          "tempo": "medium",
+          "question_intonation": "final rise for yes/no questions, fall for wh-questions",
+          "statement_intonation": "gentle final fall, stress on the key word",
+          "note": "Prosody is a starting guide, not a measured recording; native judging pending."
+        }
+      },
+      {
+        "id": "bn-BD-x-dhaka",
+        "legacy_id": "tina-accent:bn-bd-dhaka",
+        "aliases": [
+          "bn-BD-dhaka",
+          "bn-bd-dhaka"
+        ],
+        "bcp47": "bn-BD-x-dhaka",
+        "bcp47_base": "bn-BD",
+        "name_fa": "بنگالی داکایی",
+        "name_en": "Dhaka Bengali",
+        "language": "بنگالی",
+        "region": "داکا، بنگلادش",
+        "family": "آسیا",
+        "color": "#2026C5",
+        "example": {
+          "native_script": "আসসালামু আলাইকুম! কেমন আছেন? বসুন, চা খান।",
+          "ipa": "[assalamu alaikum kæmon atʃʰen boʃun tʃa kʰan]"
+        },
+        "sample": "আসসালামু আলাইকুম! কেমন আছেন? বসুন, চা খান।",
+        "ipa": "[assalamu alaikum kæmon atʃʰen boʃun tʃa kʰan]",
+        "rules": [
+          "ش/স نزدیک [ʃ] | শ/স toward [ʃ]",
+          "واکه‌های بینی | Nasalised vowels kept",
+          "আপনি polite pronoun default"
+        ],
+        "prosody": "گرم و محترمانه؛ رنگ محلیِ داکا، بنگلادش.",
+        "lexicon": [
+          "ধন্যবাদ = ممنون",
+          "আসসালামু আলাইকুম = hello",
+          "বসুন = please sit",
+          "স্বাগতম = welcome"
+        ],
+        "avoid": [
+          "با هندی قاطی نشود"
+        ],
+        "type": "pronunciation-rules-not-voice-recording",
+        "script": "Bengali",
+        "writing_direction": "ltr",
+        "maturity": "starter",
+        "review_status": "starter profile; native-speaker judging pending",
+        "confidence": "low-medium: starter rules, native judging required before production TTS",
+        "prosody_detail": {
+          "summary_fa": "گرم و محترمانه؛ رنگ محلیِ داکا، بنگلادش.",
+          "tempo": "medium",
+          "question_intonation": "final rise for yes/no questions, fall for wh-questions",
+          "statement_intonation": "gentle final fall, stress on the key word",
+          "note": "Prosody is a starting guide, not a measured recording; native judging pending."
+        }
+      },
+      {
+        "id": "ta-IN-x-chennai",
+        "legacy_id": "tina-accent:ta-in-chennai",
+        "aliases": [
+          "ta-IN-chennai",
+          "ta-in-chennai"
+        ],
+        "bcp47": "ta-IN-x-chennai",
+        "bcp47_base": "ta-IN",
+        "name_fa": "تامیلی چنایی",
+        "name_en": "Chennai Tamil",
+        "language": "تامیلی",
+        "region": "چنای، هند",
+        "family": "آسیا",
+        "color": "#C54A20",
+        "example": {
+          "native_script": "வணக்கம்! எப்படி இருக்கீங்க? உட்காருங்க, டீ சாப்பிடுங்க.",
+          "ipa": "[ʋəɳəkkəm eppəɖi irukkiːŋɡə uʈkaːruŋɡə ʈiː saːppiɖuŋɡə]"
+        },
+        "sample": "வணக்கம்! எப்படி இருக்கீங்க? உட்காருங்க, டீ சாப்பிடுங்க.",
+        "ipa": "[ʋəɳəkkəm eppəɖi irukkiːŋɡə uʈkaːruŋɡə ʈiː saːppiɖuŋɡə]",
+        "rules": [
+          "همخوان‌های برگشته خاص تامیلی [ɻ] | Retroflex ட ண ள and ழ [ɻ] kept",
+          "کشش واکه معناساز | Vowel length contrastive",
+          "Spoken Tamil endings: இருக்கீங்க polite spoken"
+        ],
+        "prosody": "روان و گرم.",
+        "lexicon": [
+          "வணக்கம் = سلام",
+          "நன்றி = thank you",
+          "உட்காருங்க = please sit",
+          "வாங்க = please come"
+        ],
+        "avoid": [
+          "با هندی قاطی نشود؛ زبان دیگری است"
+        ],
+        "type": "pronunciation-rules-not-voice-recording",
+        "script": "Tamil",
+        "writing_direction": "ltr",
+        "maturity": "starter",
+        "review_status": "starter profile; native-speaker judging pending",
+        "confidence": "low-medium: starter rules, native judging required before production TTS",
+        "prosody_detail": {
+          "summary_fa": "روان و گرم.",
+          "tempo": "medium",
+          "question_intonation": "final rise for yes/no questions, fall for wh-questions",
+          "statement_intonation": "gentle final fall, stress on the key word",
+          "note": "Prosody is a starting guide, not a measured recording; native judging pending."
+        }
+      },
+      {
+        "id": "ar-EG-x-cairo",
+        "legacy_id": "tina-accent:ar-eg-cairo",
+        "aliases": [
+          "ar-EG-cairo",
+          "ar-eg-cairo",
+          "ar-EG-egyptian"
+        ],
+        "bcp47": "ar-EG-x-cairo",
+        "bcp47_base": "ar-EG",
+        "name_fa": "عربی مصری (قاهره)",
+        "name_en": "Cairo Egyptian Arabic",
+        "language": "عربی",
+        "region": "قاهره، مصر",
+        "family": "عربی و آفریقا",
+        "color": "#20C57B",
+        "example": {
+          "native_script": "أهلاً! إزيك؟ اتفضل اقعد، اشرب شاي.",
+          "ipa": "[ˈæhlæn ezˈzæjjæk etˈfɑdˤdˤɑl oɢˈʕod ˈeʃɾɑb ʃæːj]"
+        },
+        "sample": "أهلاً! إزيك؟ اتفضل اقعد، اشرب شاي.",
+        "ipa": "[ˈæhlæn ezˈzæjjæk etˈfɑdˤdˤɑl oɢˈʕod ˈeʃɾɑb ʃæːj]",
+        "rules": [
+          "ج = [ɡ] در گفتار قاهره: جميل [ɡæˈmiːl] | ج is [ɡ] in Cairo speech: جميل [ɡæˈmiːl]",
+          "ق = [ʔ] همزه در گفتار قاهره: قهوة [ˈʔæhwæ] | ق is [ʔ] in Cairo speech: قهوة [ˈʔæhwæ]",
+          "إزيك [ezˈzæjjæk] = چطوری | إزيك [ezˈzæjjæk] = how are you",
+          "آ در قاهره جلوتر [æː]: شاي [ʃæːj]، نه [ɒː] فارسی | Long ā is fronted [æː] in Cairo: شاي [ʃæːj], not Persian [ɒː]"
+        ],
+        "prosody": "پرانرژی و صمیمی، لحن سینمایی مصر.",
+        "lexicon": [
+          "إزيك؟ = چطوری؟",
+          "كده = این‌طور",
+          "شكراً = thank you",
+          "اتفضل = please go ahead"
+        ],
+        "avoid": [
+          "با فصیح کتابی و با شامی قاطی نشود؛ هر کدام زیبایی خودش را دارد"
+        ],
+        "type": "pronunciation-rules-not-voice-recording",
+        "script": "Arabic",
+        "writing_direction": "rtl",
+        "maturity": "starter",
+        "review_status": "starter profile; native-speaker judging pending",
+        "confidence": "low-medium: starter rules, native judging required before production TTS",
+        "prosody_detail": {
+          "summary_fa": "پرانرژی و صمیمی، لحن سینمایی مصر.",
+          "tempo": "medium",
+          "question_intonation": "final rise on the questioned word, then a short level tail; rise sized to politeness, never a shout",
+          "statement_intonation": "soft final fall; last word lengthened slightly in welcome phrases",
+          "note": "Prosody is a starting guide, not a measured recording; native judging pending."
+        }
+      },
+      {
+        "id": "ar-LB-x-beirut",
+        "legacy_id": "tina-accent:ar-lb-beirut",
+        "aliases": [
+          "ar-LB-beirut",
+          "ar-lb-beirut",
+          "ar-LB-levantine"
+        ],
+        "bcp47": "ar-LB-x-beirut",
+        "bcp47_base": "ar-LB",
+        "name_fa": "عربی لبنانی (بیروت)",
+        "name_en": "Beirut Lebanese Arabic",
+        "language": "عربی",
+        "region": "بیروت، لبنان",
+        "family": "عربی و آفریقا",
+        "color": "#AB20C5",
+        "example": {
+          "native_script": "مرحبا! كيفك؟ تفضل اقعد، اشرب قهوة.",
+          "ipa": "[ˈmæɾħæbæ kiːˈfæk tˈfɑdˤdˤɑl oɢˈʕod ˈeʃɾɑb ˈʔæhwe]"
+        },
+        "sample": "مرحبا! كيفك؟ تفضل اقعد، اشرب قهوة.",
+        "ipa": "[ˈmæɾħæbæ kiːˈfæk tˈfɑdˤdˤɑl oɢˈʕod ˈeʃɾɑb ˈʔæhwe]",
+        "rules": [
+          "ق = [ʔ] همزه در بیروت و واکه‌ها نرم | ق is [ʔ] in Beirut speech, vowels soft",
+          "كيفك [kiːˈfæk] = چطوری | كيفك [kiːˈfæk] = how are you",
+          "وام‌واژهٔ فرانسوی در گفتار روزانه، با برچسب وام‌واژه | French loans in daily speech, marked as loans",
+          "آ در بیروت جلوتر [æː]، نه [ɒː] فارسی | Long ā is fronted [æː] in Beirut, not Persian [ɒː]"
+        ],
+        "prosody": "نرم و ملودیک شامی.",
+        "lexicon": [
+          "كيفك؟ = چطوری؟",
+          "شكراً = thank you",
+          "تفضل = please go ahead",
+          "أهلا وسهلا = welcome"
+        ],
+        "avoid": [
+          "با مصری قاطی نشود: ج را [ɡ] نگوید"
+        ],
+        "type": "pronunciation-rules-not-voice-recording",
+        "script": "Arabic",
+        "writing_direction": "rtl",
+        "maturity": "starter",
+        "review_status": "starter profile; native-speaker judging pending",
+        "confidence": "low-medium: starter rules, native judging required before production TTS",
+        "prosody_detail": {
+          "summary_fa": "نرم و ملودیک شامی.",
+          "tempo": "medium",
+          "question_intonation": "final rise on the questioned word, then a short level tail; rise sized to politeness, never a shout",
+          "statement_intonation": "soft final fall; last word lengthened slightly in welcome phrases",
+          "note": "Prosody is a starting guide, not a measured recording; native judging pending."
+        }
+      },
+      {
+        "id": "ar-SA-x-riyadh",
+        "legacy_id": "tina-accent:ar-sa-riyadh",
+        "aliases": [
+          "ar-SA-riyadh",
+          "ar-sa-riyadh",
+          "ar-SA-gulf"
+        ],
+        "bcp47": "ar-SA-x-riyadh",
+        "bcp47_base": "ar-SA",
+        "name_fa": "عربی سعودی (ریاض)",
+        "name_en": "Riyadh Saudi Arabic",
+        "language": "عربی",
+        "region": "ریاض، عربستان",
+        "family": "عربی و آفریقا",
+        "color": "#B0C520",
+        "example": {
+          "native_script": "السلام عليكم! كيف حالك؟ تفضل اجلس، اشرب قهوة.",
+          "ipa": "[əssæˈlæːm ʕæˈlæjkʊm keːf ˈħæːlæk tˈfɑdˤdˤɑl ˈedʒlɪs ˈeʃɾɑb ˈɢæhwe]"
+        },
+        "sample": "السلام عليكم! كيف حالك؟ تفضل اجلس، اشرب قهوة.",
+        "ipa": "[əssæˈlæːm ʕæˈlæjkʊm keːf ˈħæːlæk tˈfɑdˤdˤɑl ˈedʒlɪs ˈeʃɾɑb ˈɢæhwe]",
+        "rules": [
+          "ق ← [ɢ] نجدى | Najdi ق = [ɢ]",
+          "واژه‌های خلیجی: وش، زين | وش [wɪʃ] = what, in وش أخبارك | زين [zeːn] = good/fine",
+          "آ در ریاض جلوتر [æː]: السلام [əs.sæˈlæːm]، حالك [ˈħæːlæk]، نه [ɒː] فارسی | Long ā is fronted [æː] in Riyadh (Najdi imāla): السلام [əs.sæˈlæːm], not Persian [ɒː]"
+        ],
+        "prosody": "شمرده و محترمانه.",
+        "lexicon": [
+          "وش أخبارك؟ = چه خبر؟",
+          "زين = good",
+          "تفضل = please go ahead",
+          "حياك الله = welcome (greeting)"
+        ],
+        "avoid": [
+          "با مصری/شامی قاطی نشود"
+        ],
+        "type": "pronunciation-rules-not-voice-recording",
+        "script": "Arabic",
+        "writing_direction": "rtl",
+        "maturity": "starter",
+        "review_status": "starter profile; native-speaker judging pending",
+        "confidence": "low-medium: starter rules, native judging required before production TTS",
+        "prosody_detail": {
+          "summary_fa": "شمرده و محترمانه.",
+          "tempo": "measured",
+          "question_intonation": "final rise on the questioned word, then a short level tail; rise sized to politeness, never a shout",
+          "statement_intonation": "soft final fall; last word lengthened slightly in welcome phrases",
+          "note": "Prosody is a starting guide, not a measured recording; native judging pending."
+        }
+      },
+      {
+        "id": "ar-MA-x-casa-blanca",
+        "legacy_id": "tina-accent:ar-ma-casablanca",
+        "aliases": [
+          "ar-MA-casablanca",
+          "ar-ma-casablanca",
+          "ar-MA-x-casablanca",
+          "ar-MA-moroccan"
+        ],
+        "bcp47": "ar-MA-x-casa-blanca",
+        "bcp47_base": "ar-MA",
+        "name_fa": "عربی مراکشی (داریجه)",
+        "name_en": "Moroccan Darija",
+        "language": "عربی",
+        "region": "کازابلانکا، مراکش",
+        "family": "عربی و آفریقا",
+        "color": "#2080C5",
+        "example": {
+          "native_script": "السلام عليكم! لاباس؟ تفضل گلس، اشرب أتاي.",
+          "ipa": "[əssæˈlæːm ʕæˈlæjkʊm læˈbæːs tˈfɑdˤdˤɑl ɡləs ˈeʃɾɑb æˈtæːj]"
+        },
+        "sample": "السلام عليكم! لاباس؟ تفضل گلس، اشرب أتاي.",
+        "ipa": "[əssæˈlæːm ʕæˈlæjkʊm læˈbæːs tˈfɑdˤdˤɑl ɡləs ˈeʃɾɑb æˈtæːj]",
+        "rules": [
+          "کاهش شدید واکه‌های کوتاه، خوشه‌های همخوانی | Short vowels heavily reduced: گلس [ɡləs]",
+          "وام‌واژهٔ فرانسوی و آمازیغی | French/Amazigh loans marked as loans",
+          "أتاي [æˈtæːj] = tea",
+          "آ در داریجه جلوتر [æː]: السلام [əs.sæˈlæːm]، أتاي [æˈtæːj]، نه [ɒː] فارسی | Long ā is fronted [æː] in Moroccan Darija: أتاي [æˈtæːj], not Persian [ɒː]"
+        ],
+        "prosody": "تند و فشرده.",
+        "lexicon": [
+          "لاباس؟ = خوبی؟",
+          "أتاي = چای",
+          "شكراً = thank you",
+          "مرحبا = welcome"
+        ],
+        "avoid": [
+          "با مصری قاطی نشود؛ داریجه فهمش برای شرق سخت است"
+        ],
+        "type": "pronunciation-rules-not-voice-recording",
+        "script": "Arabic",
+        "writing_direction": "rtl",
+        "maturity": "starter",
+        "review_status": "starter profile; native-speaker judging pending",
+        "confidence": "low-medium: starter rules, native judging required before production TTS",
+        "prosody_detail": {
+          "summary_fa": "تند و فشرده.",
+          "tempo": "medium-fast",
+          "question_intonation": "final rise on the questioned word, then a short level tail; rise sized to politeness, never a shout",
+          "statement_intonation": "soft final fall; last word lengthened slightly in welcome phrases",
+          "note": "Prosody is a starting guide, not a measured recording; native judging pending."
+        }
+      },
+      {
+        "id": "sw-KE-x-nairobi",
+        "legacy_id": "tina-accent:sw-ke-nairobi",
+        "aliases": [
+          "sw-KE-nairobi",
+          "sw-ke-nairobi"
+        ],
+        "bcp47": "sw-KE-x-nairobi",
+        "bcp47_base": "sw-KE",
+        "name_fa": "سواحیلی نایروبی",
+        "name_en": "Nairobi Swahili",
+        "language": "سواحیلی",
+        "region": "نایروبی، کنیا",
+        "family": "عربی و آفریقا",
+        "color": "#C5204F",
+        "example": {
+          "native_script": "Jambo! Habari yako? Karibu, keti, kunywa chai.",
+          "ipa": "[dʒambo habari jako karibu keti kuɲwa tʃai]"
+        },
+        "sample": "Jambo! Habari yako? Karibu, keti, kunywa chai.",
+        "ipa": "[dʒambo habari jako karibu keti kuɲwa tʃai]",
+        "rules": [
+          "تأکید روی هجای ماقبل آخر | Penultimate stress: karibu [kɑˈɾibu]",
+          "پنج واکهٔ پاک | Five pure vowels a e i o u",
+          "Noun-class prefixes kept"
+        ],
+        "prosody": "گرم و ریتمیک.",
+        "lexicon": [
+          "karibu = خوش آمدی",
+          "jambo = hello",
+          "asante = thank you",
+          "sawa = okay / fine"
+        ],
+        "avoid": [
+          "با انگلیسی قاطی نشود"
+        ],
+        "type": "pronunciation-rules-not-voice-recording",
+        "script": "Latin",
+        "writing_direction": "ltr",
+        "maturity": "starter",
+        "review_status": "starter profile; native-speaker judging pending",
+        "confidence": "low-medium: starter rules, native judging required before production TTS",
+        "prosody_detail": {
+          "summary_fa": "گرم و ریتمیک.",
+          "tempo": "medium",
+          "question_intonation": "final rise for yes/no questions, fall for wh-questions",
+          "statement_intonation": "gentle final fall, stress on the key word",
+          "note": "Prosody is a starting guide, not a measured recording; native judging pending."
+        }
+      },
+      {
+        "id": "am-ET-x-addis",
+        "legacy_id": "tina-accent:am-et-addis",
+        "aliases": [
+          "am-ET-addis",
+          "am-et-addis"
+        ],
+        "bcp47": "am-ET-x-addis",
+        "bcp47_base": "am-ET",
+        "name_fa": "امهری آدیس‌آبابا",
+        "name_en": "Addis Ababa Amharic",
+        "language": "امهری",
+        "region": "آدیس‌آبابا، اتیوپی",
+        "family": "عربی و آفریقا",
+        "color": "#20C521",
+        "example": {
+          "native_script": "ሰላም! እንዴት ነዎት? ይቀመጡ, ቡና ይጠጡ።",
+          "ipa": "[səlam ɨndet nəwot jɨqəmətʼu bunna jɨtʼətʼu]"
+        },
+        "sample": "ሰላም! እንዴት ነዎት? ይቀመጡ, ቡና ይጠጡ።",
+        "ipa": "[səlam ɨndet nəwot jɨqəmətʼu bunna jɨtʼətʼu]",
+        "rules": [
+          "همخوان‌های انفجاری‌حنجره‌ای (ejective) [tʼ] | Ejectives: ጠ [tʼ], ጰ [pʼ]",
+          "خط گعز | Ge'ez script, seven vowel orders",
+          "Polite እርስዎ for formal you"
+        ],
+        "prosody": "شمرده و محترمانه؛ رنگ محلیِ آدیس‌آبابا، اتیوپی.",
+        "lexicon": [
+          "ሰላም = سلام",
+          "አመሰግናለሁ = thank you",
+          "ይቀመጡ = please sit",
+          "እንኳን ደህና መጡ = welcome"
+        ],
+        "avoid": [
+          "با عربی قاطی نشود"
+        ],
+        "type": "pronunciation-rules-not-voice-recording",
+        "script": "Ge'ez",
+        "writing_direction": "ltr",
+        "maturity": "starter",
+        "review_status": "starter profile; native-speaker judging pending",
+        "confidence": "low-medium: starter rules, native judging required before production TTS",
+        "prosody_detail": {
+          "summary_fa": "شمرده و محترمانه؛ رنگ محلیِ آدیس‌آبابا، اتیوپی.",
+          "tempo": "measured",
+          "question_intonation": "final rise for yes/no questions, fall for wh-questions",
+          "statement_intonation": "gentle final fall, stress on the key word",
+          "note": "Prosody is a starting guide, not a measured recording; native judging pending."
+        }
+      },
+      {
+        "id": "yo-NG-x-lagos",
+        "legacy_id": "tina-accent:yo-ng-lagos",
+        "aliases": [
+          "yo-NG-lagos",
+          "yo-ng-lagos"
+        ],
+        "bcp47": "yo-NG-x-lagos",
+        "bcp47_base": "yo-NG",
+        "name_fa": "یوروبایی لاگوسی",
+        "name_en": "Lagos Yoruba",
+        "language": "یوروبایی",
+        "region": "لاگوس، نیجریه",
+        "family": "عربی و آفریقا",
+        "color": "#5120C5",
+        "example": {
+          "native_script": "Bawo ni! Se alafia ni? Joko, mu tii.",
+          "ipa": "[bawo ni ʃe alafia ni dʒoko mu tiː]"
+        },
+        "sample": "Bawo ni! Se alafia ni? Joko, mu tii.",
+        "ipa": "[bawo ni ʃe alafia ni dʒoko mu tiː]",
+        "rules": [
+          "سه آهنگ معناساز | Three tones high/mid/low kept",
+          "واکه‌های بینی | Nasal vowels kept",
+          "Tone marks in writing when teaching"
+        ],
+        "prosody": "ریتمیک و گرم.",
+        "lexicon": [
+          "bawo ni = چطوری؟",
+          "e se = thank you",
+          "joko = sit",
+          "kaabo = welcome"
+        ],
+        "avoid": [
+          "آهنگ‌ها را نگه دارد"
+        ],
+        "type": "pronunciation-rules-not-voice-recording",
+        "script": "Latin",
+        "writing_direction": "ltr",
+        "maturity": "starter",
+        "review_status": "starter profile; native-speaker judging pending",
+        "confidence": "low-medium: starter rules, native judging required before production TTS",
+        "prosody_detail": {
+          "summary_fa": "ریتمیک و گرم.",
+          "tempo": "medium",
+          "question_intonation": "lexical tones stay fixed; question shown by final particle and slight overall pitch lift, tones never bent into a rise",
+          "statement_intonation": "tones fixed to the last syllable; statement ends level-to-falling on the final tone",
+          "note": "Prosody is a starting guide, not a measured recording; native judging pending."
+        }
+      },
+      {
+        "id": "ha-NG-x-kano",
+        "legacy_id": "tina-accent:ha-ng-kano",
+        "aliases": [
+          "ha-NG-kano",
+          "ha-ng-kano"
+        ],
+        "bcp47": "ha-NG-x-kano",
+        "bcp47_base": "ha-NG",
+        "name_fa": "هوسایی کانویی",
+        "name_en": "Kano Hausa",
+        "language": "هوسایی",
+        "region": "کانو، نیجریه",
+        "family": "عربی و آفریقا",
+        "color": "#C58220",
+        "example": {
+          "native_script": "Sannu! Lafiya lau? Zauna, sha shayi.",
+          "ipa": "[sannu lafija lau zauna ʃa ʃaji]"
+        },
+        "sample": "Sannu! Lafiya lau? Zauna, sha shayi.",
+        "ipa": "[sannu lafija lau zauna ʃa ʃaji]",
+        "rules": [
+          "همخوان‌های انفجاری‌حنجره‌ای | Ejectives ɗ [ɗ], ƙ [kʼ]",
+          "وام‌واژهٔ عربی فراوان | Arabic loans common, marked as loans",
+          "Lafiya lau greeting formula"
+        ],
+        "prosody": "آرام و محترمانه.",
+        "lexicon": [
+          "sannu = سلام",
+          "na gode = thank you",
+          "zauna = sit",
+          "barka da zuwa = welcome"
+        ],
+        "avoid": [
+          "با یوروبایی قاطی نشود"
+        ],
+        "type": "pronunciation-rules-not-voice-recording",
+        "script": "Latin",
+        "writing_direction": "ltr",
+        "maturity": "starter",
+        "review_status": "starter profile; native-speaker judging pending",
+        "confidence": "low-medium: starter rules, native judging required before production TTS",
+        "prosody_detail": {
+          "summary_fa": "آرام و محترمانه.",
+          "tempo": "measured",
+          "question_intonation": "final rise for yes/no questions, fall for wh-questions",
+          "statement_intonation": "gentle final fall, stress on the key word",
+          "note": "Prosody is a starting guide, not a measured recording; native judging pending."
+        }
+      },
+      {
+        "id": "es-MX-x-mexico-city",
+        "legacy_id": "tina-accent:es-mx-mexico-city",
+        "aliases": [
+          "es-MX-mexico-city",
+          "es-mx-mexico-city",
+          "es-MX-mexican"
+        ],
+        "bcp47": "es-MX-x-mexico-city",
+        "bcp47_base": "es-MX",
+        "name_fa": "اسپانیایی مکزیکی",
+        "name_en": "Mexico City Spanish",
+        "language": "اسپانیایی",
+        "region": "مکزیکوسیتی",
+        "family": "آمریکای لاتین",
+        "color": "#20C5B2",
+        "example": {
+          "native_script": "¡Hola! ¿Cómo estás? Pásale, siéntate, ¿quieres un cafecito?",
+          "ipa": "[ˈola ˈkomo esˈtas ˈpasale ˈsjentaˌte ˈkjeɾes un kafesito]"
+        },
+        "sample": "¡Hola! ¿Cómo estás? Pásale, siéntate, ¿quieres un cafecito?",
+        "ipa": "[ˈola ˈkomo esˈtas ˈpasale ˈsjentaˌte ˈkjeɾes un kafesito]",
+        "rules": [
+          "seseo: c/z ← [s]، نه [θ] | Seseo: caza=casa [ˈkasa]",
+          "usted محترمانه پرکاربرد | Usted polite default with strangers",
+          "واژه‌های مکزیکی: ahorita, qué onda | Ahorita can mean now or in a while, context decides"
+        ],
+        "prosody": "واضح و شمرده؛ مکزیکی معیار رسانه‌ای آمریکای لاتین است.",
+        "lexicon": [
+          "qué onda = چه خبر؟ (صمیمی)",
+          "gracias = thank you",
+          "por favor = please",
+          "bienvenido = welcome"
+        ],
+        "avoid": [
+          "با مادریدی قاطی نشود: θ نیاورد"
+        ],
+        "type": "pronunciation-rules-not-voice-recording",
+        "script": "Latin",
+        "writing_direction": "ltr",
+        "maturity": "starter",
+        "review_status": "starter profile; native-speaker judging pending",
+        "confidence": "low-medium: starter rules, native judging required before production TTS",
+        "prosody_detail": {
+          "summary_fa": "واضح و شمرده؛ مکزیکی معیار رسانه‌ای آمریکای لاتین است.",
+          "tempo": "measured",
+          "question_intonation": "wide melodic rise toward the end, syllable rhythm kept even",
+          "statement_intonation": "melodic fall over the last phrase, rhythm stays syllable-timed",
+          "note": "Prosody is a starting guide, not a measured recording; native judging pending."
+        }
+      },
+      {
+        "id": "es-AR-x-buenos-aires",
+        "legacy_id": "tina-accent:es-ar-buenos-aires",
+        "aliases": [
+          "es-AR-buenos-aires",
+          "es-ar-buenos-aires",
+          "es-AR-rioplatense"
+        ],
+        "bcp47": "es-AR-x-buenos-aires",
+        "bcp47_base": "es-AR",
+        "name_fa": "اسپانیایی آرژانتینی",
+        "name_en": "Buenos Aires Spanish",
+        "language": "اسپانیایی",
+        "region": "بوئنوس‌آیرس",
+        "family": "آمریکای لاتین",
+        "color": "#C520A9",
+        "example": {
+          "native_script": "¡Hola! ¿Cómo estás? Sentate, por favor.",
+          "ipa": "[ˈola ˈkomo esˈtas senˈtate poɾ faˈβoɾ]"
+        },
+        "sample": "¡Hola! ¿Cómo estás? Sentate, por favor.",
+        "ipa": "[ˈola ˈkomo esˈtas senˈtate poɾ faˈβoɾ]",
+        "rules": [
+          "voseo: vos tenés, sentate | Voseo: vos tenés, sentate",
+          "ll/y ← [ʃ~ʒ]: calle [ˈkaʃe] | ll/y = [ʃ~ʒ]: calle [ˈkaʃe]",
+          "آهنگ ایتالیایی‌وار جمله | Italian-like sentence melody, measured not caricature"
+        ],
+        "prosody": "ملودی موج‌دار ریوپلاتنسه.",
+        "lexicon": [
+          "che = خطاب صمیمی",
+          "gracias = thank you",
+          "por favor = please",
+          "bienvenido = welcome"
+        ],
+        "avoid": [
+          "با مکزیکی قاطی نشود"
+        ],
+        "type": "pronunciation-rules-not-voice-recording",
+        "script": "Latin",
+        "writing_direction": "ltr",
+        "maturity": "starter",
+        "review_status": "starter profile; native-speaker judging pending",
+        "confidence": "low-medium: starter rules, native judging required before production TTS",
+        "prosody_detail": {
+          "summary_fa": "ملودی موج‌دار ریوپلاتنسه.",
+          "tempo": "medium",
+          "question_intonation": "wide melodic rise toward the end, syllable rhythm kept even",
+          "statement_intonation": "melodic fall over the last phrase, rhythm stays syllable-timed",
+          "note": "Prosody is a starting guide, not a measured recording; native judging pending."
+        }
+      },
+      {
+        "id": "pt-BR-x-sao-paulo",
+        "legacy_id": "tina-accent:pt-br-sao-paulo",
+        "aliases": [
+          "pt-BR-sao-paulo",
+          "pt-br-sao-paulo",
+          "pt-BR-paulista"
+        ],
+        "bcp47": "pt-BR-x-sao-paulo",
+        "bcp47_base": "pt-BR",
+        "name_fa": "پرتغالی برزیلی",
+        "name_en": "São Paulo Portuguese",
+        "language": "پرتغالی",
+        "region": "سائوپائولو، برزیل",
+        "family": "آمریکای لاتین",
+        "color": "#78C520",
+        "example": {
+          "native_script": "Olá! Como você está? Sente-se, por favor.",
+          "ipa": "[ɔˈla ˈkomu voˈse isˈta ˈsẽtʃisi puɾ fɐˈvoɾ]"
+        },
+        "sample": "Olá! Como você está? Sente-se, por favor.",
+        "ipa": "[ɔˈla ˈkomu voˈse isˈta ˈsẽtʃisi puɾ fɐˈvoɾ]",
+        "rules": [
+          "t/d قبل از i ← [tʃ dʒ]: noite [ˈnojtʃi] | t/d before i = [tʃ dʒ]: noite [ˈnojtʃi]",
+          "واکه‌های باز و آوازین",
+          "Final -o = [u], final -e = [i] in many words",
+          "Você default, senhor/senhora formal"
+        ],
+        "prosody": "گرم و ملودیک؛ رنگ محلیِ سائوپائولو، برزیل.",
+        "lexicon": [
+          "obrigado/a = ممنون",
+          "olá = hello",
+          "valeu = thanks (informal)",
+          "por favor = please"
+        ],
+        "avoid": [
+          "با لیسبونی قاطی نشود"
+        ],
+        "type": "pronunciation-rules-not-voice-recording",
+        "script": "Latin",
+        "writing_direction": "ltr",
+        "maturity": "starter",
+        "review_status": "starter profile; native-speaker judging pending",
+        "confidence": "low-medium: starter rules, native judging required before production TTS",
+        "prosody_detail": {
+          "summary_fa": "گرم و ملودیک؛ رنگ محلیِ سائوپائولو، برزیل.",
+          "tempo": "medium",
+          "question_intonation": "wide melodic rise toward the end, syllable rhythm kept even",
+          "statement_intonation": "melodic fall over the last phrase, rhythm stays syllable-timed",
+          "note": "Prosody is a starting guide, not a measured recording; native judging pending."
+        }
+      },
+      {
+        "id": "es-CO-x-bogota",
+        "legacy_id": "tina-accent:es-co-bogota",
+        "aliases": [
+          "es-CO-bogota",
+          "es-co-bogota"
+        ],
+        "bcp47": "es-CO-x-bogota",
+        "bcp47_base": "es-CO",
+        "name_fa": "اسپانیایی کلمبیایی",
+        "name_en": "Bogotá Spanish",
+        "language": "اسپانیایی",
+        "region": "بوگوتا، کلمبیا",
+        "family": "آمریکای لاتین",
+        "color": "#2048C5",
+        "example": {
+          "native_script": "¡Hola! ¿Cómo estás? Sigue, siéntate, ¿te provoca un tinto?",
+          "ipa": "[ˈola ˈkomo esˈtas ˈsiɣe ˈsjentaˌte te pɾoˈβoka un ˈtinto]"
+        },
+        "sample": "¡Hola! ¿Cómo estás? Sigue, siéntate, ¿te provoca un tinto?",
+        "ipa": "[ˈola ˈkomo esˈtas ˈsiɣe ˈsjentaˌte te pɾoˈβoka un ˈtinto]",
+        "rules": [
+          "seseo، تلفظ بسیار واضح و شمرده | Seseo, very clear consonants",
+          "usted حتی در صمیمیت بوگوتا | Usted even in friendly Bogotá speech",
+          "Tinto = small black coffee (local)"
+        ],
+        "prosody": "آرام و مؤدبانه.",
+        "lexicon": [
+          "con gusto = با کمال میل",
+          "gracias = thank you",
+          "por favor = please",
+          "bienvenido = welcome"
+        ],
+        "avoid": [
+          "با آرژانتینی قاطی نشود"
+        ],
+        "type": "pronunciation-rules-not-voice-recording",
+        "script": "Latin",
+        "writing_direction": "ltr",
+        "maturity": "starter",
+        "review_status": "starter profile; native-speaker judging pending",
+        "confidence": "low-medium: starter rules, native judging required before production TTS",
+        "prosody_detail": {
+          "summary_fa": "آرام و مؤدبانه.",
+          "tempo": "measured",
+          "question_intonation": "wide melodic rise toward the end, syllable rhythm kept even",
+          "statement_intonation": "melodic fall over the last phrase, rhythm stays syllable-timed",
+          "note": "Prosody is a starting guide, not a measured recording; native judging pending."
+        }
+      },
+      {
+        "id": "qu-PE-x-cusco",
+        "legacy_id": "tina-accent:qu-pe-cusco",
+        "aliases": [
+          "qu-PE-cusco",
+          "qu-pe-cusco"
+        ],
+        "bcp47": "qu-PE-x-cusco",
+        "bcp47_base": "qu-PE",
+        "name_fa": "کچوایی کوسکویی",
+        "name_en": "Cusco Quechua",
+        "language": "کچوا",
+        "region": "کوسکو، پرو",
+        "family": "آمریکای لاتین",
+        "color": "#C52820",
+        "example": {
+          "native_script": "Allillanchu! Imaynallan kashanki? Tiyaykuy, te upyay.",
+          "ipa": "[aʎiʎantʃu imajnaʎan kaʃanki tijajkuj te upjaj]"
+        },
+        "sample": "Allillanchu! Imaynallan kashanki? Tiyaykuy, te upyay.",
+        "ipa": "[aʎiʎantʃu imajnaʎan kaʃanki tijajkuj te upjaj]",
+        "rules": [
+          "سه واکهٔ اصلی a/i/u | Three vowels a i u, e/o are allophones near q",
+          "پسوندهای چسبان (agglutinative) | Agglutinative suffixes kept in order",
+          "Ejectives in Cusco Quechua: p' t' k'"
+        ],
+        "prosody": "آرام و گرم آندی.",
+        "lexicon": [
+          "allillanchu = سلام/خوبی؟",
+          "sulpayki = thank you",
+          "tiyaykuy = please sit",
+          "allin hamusqayki = welcome"
+        ],
+        "avoid": [
+          "با اسپانیایی قاطی نشود؛ زبان بومی آند است"
+        ],
+        "type": "pronunciation-rules-not-voice-recording",
+        "script": "Latin",
+        "writing_direction": "ltr",
+        "maturity": "starter",
+        "review_status": "starter profile; native-speaker judging pending",
+        "confidence": "low-medium: starter rules, native judging required before production TTS",
+        "prosody_detail": {
+          "summary_fa": "آرام و گرم آندی.",
+          "tempo": "measured",
+          "question_intonation": "final rise for yes/no questions, fall for wh-questions",
+          "statement_intonation": "gentle final fall, stress on the key word",
+          "note": "Prosody is a starting guide, not a measured recording; native judging pending."
+        }
+      },
+      {
+        "id": "fa-IR-x-yazd",
+        "legacy_id": "tina-accent:fa-ir-yazd",
+        "aliases": [
+          "fa-IR-yazd",
+          "fa-ir-yazd"
+        ],
+        "bcp47": "fa-IR-x-yazd",
+        "bcp47_base": "fa-IR",
+        "name_fa": "فارسی یزدی",
+        "name_en": "Yazdi Persian",
+        "language": "فارسی",
+        "region": "یزد، ایران",
+        "family": "فارسی و همسایه‌ها",
+        "color": "#20C558",
+        "example": {
+          "native_script": "سلام! چطوری؟ بیا بشین، یه چایی بخور، خسته‌ای.",
+          "ipa": "[sæˈlɒːm tʃeˈtoɾiː bijɒː beˈʃiːn je tʃɒːˈjiː boˈxoɾ xæsteˈiː]"
+        },
+        "sample": "سلام! چطوری؟ بیا بشین، یه چایی بخور، خسته‌ای.",
+        "ipa": "[sæˈlɒːm tʃeˈtoɾiː bijɒː beˈʃiːn je tʃɒːˈjiː boˈxoɾ xæsteˈiː]",
+        "rules": [
+          "لحن آرام و کشیدهٔ کویر، واکه‌ها باز و نرم",
+          "برخی واژه‌های یزدی: اُوو (آب) در گفتار محلی، چَشم به معنای قبول | چشم [tʃæʃm] = قبول، حتماً در پاسخ",
+          "پایان جمله نرم و رو به پایین، بدون تندی تهرانی | مکث بلندتر و پایان جمله پایین‌رونده",
+          "«را» ← «رو» [ɾo]، «است» ← «ـه» با آهنگ یزدی"
+        ],
+        "prosody": "آرام و مهمان‌نواز، مکث‌های بلند، سرعت متوسط رو به آهسته.",
+        "lexicon": [
+          "چشم = قبول، حتماً",
+          "خسته‌ای = خسته هستی (صمیمی)",
+          "بیا بشین = بفرما بنشین",
+          "خوش اومدی = خوش آمدی (یزدی)"
+        ],
+        "avoid": [
+          "آرام و گرم بماند؛ تند نشود",
+          "با احترام و طبیعی، بدون کاریکاتور"
+        ],
+        "type": "pronunciation-rules-not-voice-recording",
+        "script": "Perso-Arabic",
+        "writing_direction": "rtl",
+        "maturity": "starter",
+        "review_status": "starter profile; native-speaker judging pending",
+        "confidence": "low-medium: starter rules, native judging required before production TTS",
+        "prosody_detail": {
+          "summary_fa": "آرام و مهمان‌نواز، مکث‌های بلند، سرعت متوسط رو به آهسته.",
+          "tempo": "measured",
+          "question_intonation": "final rise on the questioned word, then a short level tail; rise sized to politeness, never a shout",
+          "statement_intonation": "soft final fall; last word lengthened slightly in welcome phrases",
+          "note": "Prosody is a starting guide, not a measured recording; native judging pending."
+        }
+      },
+      {
+        "id": "glk-IR-x-rasht-gilaki",
+        "legacy_id": "tina-accent:fa-ir-rasht-gilaki",
+        "aliases": [
+          "fa-IR-rasht-gilaki",
+          "fa-ir-rasht-gilaki",
+          "fa-IR-gilaki"
+        ],
+        "bcp47": "glk-IR-x-rasht-gilaki",
+        "bcp47_base": "glk-IR",
+        "name_fa": "گیلکی رشتی",
+        "name_en": "Gilaki (Rasht)",
+        "language": "گیلکی",
+        "region": "رشت، ایران",
+        "family": "فارسی و همسایه‌ها",
+        "color": "#8920C5",
+        "example": {
+          "native_script": "سلام! تی حال چطوره؟ بیا بینیش، چایی بوخوریم.",
+          "ipa": "[sæˈlɒːm tiː hɒːl tʃeˈtoɾe bijɒː biːˈniːʃ tʃɒːˈjiː buːxoˈɾiːm]"
+        },
+        "sample": "سلام! تی حال چطوره؟ بیا بینیش، چایی بوخوریم.",
+        "ipa": "[sæˈlɒːm tiː hɒːl tʃeˈtoɾe bijɒː biːˈniːʃ tʃɒːˈjiː buːxoˈɾiːm]",
+        "rules": [
+          "زبان گیلکی، نه فارسی با لهجه؛ ساخت فعل و ضمیر خودش را دارد",
+          "واکه‌ها کوتاه و ریتم تند شمالی",
+          "ضمیرها: می [miː] = من/مال من، تی [tiː] = تو/مال تو؛ مثال: تی حال چطوره؟",
+          "فعل «نشستن»: بینیش [biːˈniːʃ] = بنشین؛ «خوردن»: بوخوریم [buːxoˈɾiːm] = بخوریم",
+          "جفت‌مثال: فارسی «بیا بنشین، چای بخوریم» ← گیلکی «بیا بینیش، چایی بوخوریم»"
+        ],
+        "prosody": "پرانرژی و صمیمی، آهنگ جمله موج‌دار.",
+        "lexicon": [
+          "تی حال چطوره؟ = حالت چطور است؟",
+          "چایی = چای",
+          "بیا بینیش = بیا بنشین",
+          "خوش بامویی = خوش آمدی (گیلکی)"
+        ],
+        "avoid": [
+          "فارسی تهرانی نیست؛ خود زبان گیلکی است و زیبایی خودش را دارد"
+        ],
+        "type": "pronunciation-rules-not-voice-recording",
+        "script": "Perso-Arabic",
+        "writing_direction": "rtl",
+        "maturity": "starter",
+        "review_status": "starter profile; native-speaker judging pending",
+        "confidence": "low-medium: starter rules, native judging required before production TTS",
+        "prosody_detail": {
+          "summary_fa": "پرانرژی و صمیمی، آهنگ جمله موج‌دار.",
+          "tempo": "medium",
+          "question_intonation": "final rise on the questioned word, then a short level tail; rise sized to politeness, never a shout",
+          "statement_intonation": "soft final fall; last word lengthened slightly in welcome phrases",
+          "note": "Prosody is a starting guide, not a measured recording; native judging pending."
+        }
+      },
+      {
+        "id": "fa-IR-x-bandar-abbas",
+        "legacy_id": "tina-accent:fa-ir-bandar-abbas",
+        "aliases": [
+          "fa-IR-bandar-abbas",
+          "fa-ir-bandar-abbas",
+          "fa-IR-south"
+        ],
+        "bcp47": "fa-IR-x-bandar-abbas",
+        "bcp47_base": "fa-IR",
+        "name_fa": "فارسی بندرعباسی",
+        "name_en": "Bandar Abbasi Persian",
+        "language": "فارسی",
+        "region": "بندرعباس، ایران",
+        "family": "فارسی و همسایه‌ها",
+        "color": "#C5B920",
+        "example": {
+          "native_script": "سلام! چطوری؟ بیا بشین، هوا گرمه، یه شربت بخور.",
+          "ipa": "[sæˈlɒːm tʃeˈtoɾiː bijɒː beˈʃiːn hæˈvɒː ɡæɾˈme je ʃæɾˈbæt boˈxoɾ]"
+        },
+        "sample": "سلام! چطوری؟ بیا بشین، هوا گرمه، یه شربت بخور.",
+        "ipa": "[sæˈlɒːm tʃeˈtoɾiː bijɒː beˈʃiːn hæˈvɒː ɡæɾˈme je ʃæɾˈbæt boˈxoɾ]",
+        "rules": [
+          "لحن گرم جنوبی با واژه‌های هرمزگانی و وام‌واژهٔ عربی | وام‌واژهٔ عربی در گفتار ساحلی، با برچسب وام‌واژه",
+          "کشش واکه‌ها و ریتم آرام ساحلی | کشش واکه و مکث بلند ساحلی",
+          "«را» ← «رو» [ɾo]، گرمه [ɡæɾˈme]"
+        ],
+        "prosody": "آرام و گرم، مکث‌های بلند.",
+        "lexicon": [
+          "بیا بشین = دعوت صمیمی جنوبی",
+          "هوا گرمه = هوا گرم است",
+          "شربت = نوشیدنی سرد",
+          "خوش اتی = خوش آمدی (جنوبی)"
+        ],
+        "avoid": [
+          "با تهرانی قاطی نشود",
+          "طبیعی و محترمانه، بدون اغراق"
+        ],
+        "type": "pronunciation-rules-not-voice-recording",
+        "script": "Perso-Arabic",
+        "writing_direction": "rtl",
+        "maturity": "starter",
+        "review_status": "starter profile; native-speaker judging pending",
+        "confidence": "low-medium: starter rules, native judging required before production TTS",
+        "prosody_detail": {
+          "summary_fa": "آرام و گرم، مکث‌های بلند.",
+          "tempo": "measured",
+          "question_intonation": "final rise on the questioned word, then a short level tail; rise sized to politeness, never a shout",
+          "statement_intonation": "soft final fall; last word lengthened slightly in welcome phrases",
+          "note": "Prosody is a starting guide, not a measured recording; native judging pending."
+        }
+      },
+      {
+        "id": "fa-IR-x-qom",
+        "legacy_id": "tina-accent:fa-ir-qom",
+        "aliases": [
+          "fa-IR-qom",
+          "fa-ir-qom"
+        ],
+        "bcp47": "fa-IR-x-qom",
+        "bcp47_base": "fa-IR",
+        "name_fa": "فارسی قمی",
+        "name_en": "Qomi Persian",
+        "language": "فارسی",
+        "region": "قم، ایران",
+        "family": "فارسی و همسایه‌ها",
+        "color": "#20A2C5",
+        "example": {
+          "native_script": "سلام! کجا بودی؟ بیا بشین، چایی تازه دم کشیده.",
+          "ipa": "[sæˈlɒːm kodʒɒː buːˈdiː bijɒː beˈʃiːn tʃɒːˈjiː tɒːˈze dæm keʃiːˈde]"
+        },
+        "sample": "سلام! کجا بودی؟ بیا بشین، چایی تازه دم کشیده.",
+        "ipa": "[sæˈlɒːm kodʒɒː buːˈdiː bijɒː beˈʃiːn tʃɒːˈjiː tɒːˈze dæm keʃiːˈde]",
+        "rules": [
+          "نزدیک به فارسی معیار با لحن محلی ملایم | شمرده و آرام، نزدیک معیار",
+          "واژه‌های مذهبی در گفتار روزمره پررنگ‌تر | ان‌شاءالله در گفتار روزمره، نه در هر جمله",
+          "«را» ← «رو» [ɾo]، «است» ← «ـه» با لحن قمی"
+        ],
+        "prosody": "شمرده و آرام، سرعت متوسط.",
+        "lexicon": [
+          "ان‌شاءالله = اگر خدا بخواهد (در گفتار روزمره)",
+          "چایی تازه = چای تازه‌دم",
+          "بیا بشین = بفرما بنشین",
+          "زیارت قبول = زیارتت قبول باشد (خطاب رایج قم)"
+        ],
+        "avoid": [
+          "محترمانه و طبیعی حرف بزند، بدون کاریکاتور"
+        ],
+        "type": "pronunciation-rules-not-voice-recording",
+        "script": "Perso-Arabic",
+        "writing_direction": "rtl",
+        "maturity": "starter",
+        "review_status": "starter profile; native-speaker judging pending",
+        "confidence": "low-medium: starter rules, native judging required before production TTS",
+        "prosody_detail": {
+          "summary_fa": "شمرده و آرام، سرعت متوسط.",
+          "tempo": "measured",
+          "question_intonation": "final rise on the questioned word, then a short level tail; rise sized to politeness, never a shout",
+          "statement_intonation": "soft final fall; last word lengthened slightly in welcome phrases",
+          "note": "Prosody is a starting guide, not a measured recording; native judging pending."
+        }
+      },
+      {
+        "id": "en-CA-x-toronto",
+        "legacy_id": "tina-accent:en-ca-toronto",
+        "aliases": [
+          "en-CA-toronto",
+          "en-ca-toronto"
+        ],
+        "bcp47": "en-CA-x-toronto",
+        "bcp47_base": "en-CA",
+        "name_fa": "انگلیسی کانادایی",
+        "name_en": "Canadian English",
+        "language": "انگلیسی",
+        "region": "تورنتو، کانادا",
+        "family": "انگلیسی جهان",
+        "color": "#C52071",
+        "example": {
+          "native_script": "Hi! How are you doing? Come on in, eh?",
+          "ipa": "[haɪ haʊ ɑɹ ju ˈduɪŋ kʌm ɑːn ɪn eɪ]"
+        },
+        "sample": "Hi! How are you doing? Come on in, eh?",
+        "ipa": "[haɪ haʊ ɑɹ ju ˈduɪŋ kʌm ɑːn ɪn eɪ]",
+        "rules": [
+          "Canadian raising: about نزدیک [əˈbʌʊt] | Canadian raising: about [əˈbʌʊt], out [ʌʊt]",
+          "eh در پایان جملهٔ صمیمی | Eh tag informal, not every sentence",
+          "نزدیک به آمریکایی ولی با تفاوت‌های واکه‌ای خودش",
+          "Rhotic: car [kɑɹ]"
+        ],
+        "prosody": "دوستانه و آرام، سرعت متوسط.",
+        "lexicon": [
+          "eh = مگه نه؟ (صمیمی)",
+          "thanks = thank you",
+          "come on in = invitation",
+          "welcome in = دعوت به داخل"
+        ],
+        "avoid": [
+          "با آمریکایی خالص قاطی نشود؛ تفاوت about را نگه دارد"
+        ],
+        "type": "pronunciation-rules-not-voice-recording",
+        "script": "Latin",
+        "writing_direction": "ltr",
+        "maturity": "starter",
+        "review_status": "starter profile; native-speaker judging pending",
+        "confidence": "low-medium: starter rules, native judging required before production TTS",
+        "prosody_detail": {
+          "summary_fa": "دوستانه و آرام، سرعت متوسط.",
+          "tempo": "measured",
+          "question_intonation": "final rise for yes/no questions, fall for wh-questions",
+          "statement_intonation": "gentle final fall, stress on the key word",
+          "note": "Prosody is a starting guide, not a measured recording; native judging pending."
+        }
+      },
+      {
+        "id": "en-GB-x-scotland",
+        "legacy_id": "tina-accent:en-gb-scotland",
+        "aliases": [
+          "en-GB-scotland",
+          "en-gb-scotland",
+          "en-GB-scottish"
+        ],
+        "bcp47": "en-GB-x-scotland",
+        "bcp47_base": "en-GB",
+        "name_fa": "انگلیسی اسکاتلندی",
+        "name_en": "Scottish English",
+        "language": "انگلیسی",
+        "region": "گلاسگو، اسکاتلند",
+        "family": "انگلیسی جهان",
+        "color": "#41C520",
+        "example": {
+          "native_script": "Hello! How are you? Come in for a cup of tea.",
+          "ipa": "[həˈloː huː ɑːɾ juː kʌm ɪn fɔːɾ ə kʌp əv tiː]"
+        },
+        "sample": "Hello! How are you? Come in for a cup of tea.",
+        "ipa": "[həˈloː huː ɑːɾ juː kʌm ɪn fɔːɾ ə kʌp əv tiː]",
+        "rules": [
+          "Rhotic: r گفته می‌شود و گاهی لرزان [r] | Rhotic, sometimes tapped r [ɾ]",
+          "واکه‌های اسکاتلندی: house نزدیک [hus] در گفتار محلی | House vowel local [hus] in broad speech, mark register",
+          "Wee = small, informal"
+        ],
+        "prosody": "پرانرژی و گرم، آهنگ مشخص اسکاتلندی.",
+        "lexicon": [
+          "wee = کوچک (صمیمی)",
+          "thanks = thank you",
+          "come in = invitation",
+          "come away in = دعوت گرم به داخل"
+        ],
+        "avoid": [
+          "با ایرلندی قاطی نشود",
+          "با احترام و طبیعی، بدون کاریکاتور"
+        ],
+        "type": "pronunciation-rules-not-voice-recording",
+        "script": "Latin",
+        "writing_direction": "ltr",
+        "maturity": "starter",
+        "review_status": "starter profile; native-speaker judging pending",
+        "confidence": "low-medium: starter rules, native judging required before production TTS",
+        "prosody_detail": {
+          "summary_fa": "پرانرژی و گرم، آهنگ مشخص اسکاتلندی.",
+          "tempo": "medium",
+          "question_intonation": "final rise for yes/no questions, fall for wh-questions",
+          "statement_intonation": "gentle final fall, stress on the key word",
+          "note": "Prosody is a starting guide, not a measured recording; native judging pending."
+        }
+      },
+      {
+        "id": "fr-CA-x-quebec",
+        "legacy_id": "tina-accent:fr-ca-quebec",
+        "aliases": [
+          "fr-CA-quebec",
+          "fr-ca-quebec"
+        ],
+        "bcp47": "fr-CA-x-quebec",
+        "bcp47_base": "fr-CA",
+        "name_fa": "فرانسوی کبکی",
+        "name_en": "Quebec French",
+        "language": "فرانسوی",
+        "region": "مونترال، کانادا",
+        "family": "اروپا",
+        "color": "#2F20C5",
+        "example": {
+          "native_script": "Bonjour ! Comment ça va ? Asseyez-vous, je vous en prie.",
+          "ipa": "[bɔ̃.ʒuʁ kɔ.mɑ̃ sa va a.se.je.vu ʒə vu.zɑ̃ pʁi]"
+        },
+        "sample": "Bonjour ! Comment ça va ? Asseyez-vous, je vous en prie.",
+        "ipa": "[bɔ̃.ʒuʁ kɔ.mɑ̃ sa va a.se.je.vu ʒə vu.zɑ̃ pʁi]",
+        "rules": [
+          "واکه‌های کبکی کشیده‌تر و متفاوت از پاریسی | Long vowels and diphthongisation in Quebec speech",
+          "واژه‌های محلی: bienvenue برای «خواهش می‌کنم» در پاسخ تشکر | Bienvenue = you're welcome in Quebec usage",
+          "t/d affrication before i/u: tu [tsy]"
+        ],
+        "prosody": "گرم و صمیمی، سرعت متوسط.",
+        "lexicon": [
+          "bienvenue = خواهش می‌کنم (در کبک)",
+          "bonjour = hello",
+          "merci = thank you",
+          "c’est beau = that’s fine / agreed (Quebec)"
+        ],
+        "avoid": [
+          "با پاریسی قاطی نشود، مگر خود کاربر بخواهد"
+        ],
+        "type": "pronunciation-rules-not-voice-recording",
+        "script": "Latin",
+        "writing_direction": "ltr",
+        "maturity": "starter",
+        "review_status": "starter profile; native-speaker judging pending",
+        "confidence": "low-medium: starter rules, native judging required before production TTS",
+        "prosody_detail": {
+          "summary_fa": "گرم و صمیمی، سرعت متوسط.",
+          "tempo": "medium",
+          "question_intonation": "wide melodic rise toward the end, syllable rhythm kept even",
+          "statement_intonation": "melodic fall over the last phrase, rhythm stays syllable-timed",
+          "note": "Prosody is a starting guide, not a measured recording; native judging pending."
+        }
+      },
+      {
+        "id": "de-AT-x-vienna",
+        "legacy_id": "tina-accent:de-at-vienna",
+        "aliases": [
+          "de-AT-vienna",
+          "de-at-vienna",
+          "de-AT-austrian"
+        ],
+        "bcp47": "de-AT-x-vienna",
+        "bcp47_base": "de-AT",
+        "name_fa": "آلمانی وینی",
+        "name_en": "Viennese German",
+        "language": "آلمانی",
+        "region": "وین، اتریش",
+        "family": "اروپا",
+        "color": "#C55F20",
+        "example": {
+          "native_script": "Grüß Gott! Wie geht es Ihnen? Setzen Sie sich, bitte.",
+          "ipa": "[ɡryːs ɡɔt viː ɡeːt ɛs ˈiːnən ˈzɛtsn̩ ziː zɪç ˈbɪtə]"
+        },
+        "sample": "Grüß Gott! Wie geht es Ihnen? Setzen Sie sich, bitte.",
+        "ipa": "[ɡryːs ɡɔt viː ɡeːt ɛs ˈiːnən ˈzɛtsn̩ ziː zɪç ˈbɪtə]",
+        "rules": [
+          "سلام اتریشی Grüß Gott | Grüß Gott greeting in Austria",
+          "واژه‌های اتریشی: Jänner (ژانویه)، Erdäpfel (سیب‌زمینی) | Jänner = January, Erdäpfel = potato (Austrian words)",
+          "لحن نرم‌تر و ملودیک‌تر از برلینی، شمرده | Softer melody than Berlin, measured"
+        ],
+        "prosody": "نرم و مؤدبانه، ملودی وینی.",
+        "lexicon": [
+          "Jänner = ژانویه",
+          "Grüß Gott = hello (Austria)",
+          "danke = thank you",
+          "bitte = please"
+        ],
+        "avoid": [
+          "نرمی خودش را نگه دارد؛ خشک نشود"
+        ],
+        "type": "pronunciation-rules-not-voice-recording",
+        "script": "Latin",
+        "writing_direction": "ltr",
+        "maturity": "starter",
+        "review_status": "starter profile; native-speaker judging pending",
+        "confidence": "low-medium: starter rules, native judging required before production TTS",
+        "prosody_detail": {
+          "summary_fa": "نرم و مؤدبانه، ملودی وینی.",
+          "tempo": "medium",
+          "question_intonation": "rise on the focused word, verb position already marks many questions",
+          "statement_intonation": "clear final fall on the stressed syllable of the last content word",
+          "note": "Prosody is a starting guide, not a measured recording; native judging pending."
+        }
+      },
+      {
+        "id": "ja-JP-x-osaka-kansai",
+        "legacy_id": "tina-accent:ja-jp-osaka-kansai",
+        "aliases": [
+          "ja-JP-osaka-kansai",
+          "ja-jp-osaka-kansai",
+          "ja-JP-kansai"
+        ],
+        "bcp47": "ja-JP-x-osaka-kansai",
+        "bcp47_base": "ja-JP",
+        "name_fa": "ژاپنی کانسایی (اوساکا)",
+        "name_en": "Kansai Japanese (Osaka)",
+        "language": "ژاپنی",
+        "region": "اوساکا، ژاپن",
+        "family": "آسیا",
+        "color": "#20C590",
+        "example": {
+          "native_script": "こんにちは！元気？座ってや。",
+          "ipa": "[konnichiwa ɡeŋki sɯwatte ja]"
+        },
+        "sample": "こんにちは！元気？座ってや。",
+        "ipa": "[konnichiwa ɡeŋki sɯwatte ja]",
+        "rules": [
+          "گویش کانسای: や به‌جای だ در پایان جملهٔ صمیمی | や replaces だ in casual Kansai: 座ってや",
+          "زیر و بمی واژه‌ای متفاوت از توکیو، لحن گرم و شوخ | Kansai pitch accent differs from Tokyo, word by word",
+          "おおきに [oːkini] = thank you Kansai"
+        ],
+        "prosody": "پرانرژی و صمیمی، سرعت تندتر از توکیو.",
+        "lexicon": [
+          "おおきに = ممنون (کانسای)",
+          "元気？ = how are you casual",
+          "座ってや = sit down casual",
+          "まいど = سلام همیشگی (کانسای)"
+        ],
+        "avoid": [
+          "با توکیویی رسمی قاطی نشود، مگر خود کاربر بخواهد"
+        ],
+        "type": "pronunciation-rules-not-voice-recording",
+        "script": "Kanji/Kana",
+        "writing_direction": "ltr",
+        "maturity": "starter",
+        "review_status": "starter profile; native-speaker judging pending",
+        "confidence": "low-medium: starter rules, native judging required before production TTS",
+        "prosody_detail": {
+          "summary_fa": "پرانرژی و صمیمی، سرعت تندتر از توکیو.",
+          "tempo": "medium-fast",
+          "question_intonation": "polite か or rising final mora; pitch accent of each word preserved",
+          "statement_intonation": "gentle final fall, polite です/ます level held steady",
+          "note": "Prosody is a starting guide, not a measured recording; native judging pending."
+        }
+      },
+      {
+        "id": "zh-TW-x-taipei",
+        "legacy_id": "tina-accent:zh-tw-taipei",
+        "aliases": [
+          "zh-TW-taipei",
+          "zh-tw-taipei"
+        ],
+        "bcp47": "zh-TW-x-taipei",
+        "bcp47_base": "zh-TW",
+        "name_fa": "چینی ماندارین تایپه‌ای",
+        "name_en": "Taipei Mandarin",
+        "language": "چینی ماندارین",
+        "region": "تایپه، تایوان",
+        "family": "آسیا",
+        "color": "#C020C5",
+        "example": {
+          "native_script": "你好！你好嗎？請坐，喝杯茶。",
+          "ipa": "[ni˨˩˦ xau˨˩˦ ni˨˩˦ xau˨˩˦ ma tɕʰiŋ˨˩˦ tsuo˥˩ xɤ˥ pei˥ tsʰa˧˥]"
+        },
+        "sample": "你好！你好嗎？請坐，喝杯茶。",
+        "ipa": "[ni˨˩˦ xau˨˩˦ ni˨˩˦ xau˨˩˦ ma tɕʰiŋ˨˩˦ tsuo˥˩ xɤ˥ pei˥ tsʰa˧˥]",
+        "rules": [
+          "بدون erhua پکنی | No Beijing erhua",
+          "zh/ch/sh در تایپه ضعیف‌تر از پکن است و در گفتار روزمره اغلب با z/c/s یکی می‌شود: 茶 [tsʰa˧˥] در برابر پکنی [ʈʂʰɑ˧˥]؛ در گفتار دقیق برگشتگی ملایم [ʈʂ] می‌ماند | Taipei zh/ch/sh are weaker than Beijing and often merge toward z/c/s in casual speech: 茶 [tsʰa˧˥] vs Beijing [ʈʂʰɑ˧˥]; careful speech keeps a mild retroflex [ʈʂ]",
+          "ذرهٔ 啦 در پایان جملهٔ صمیمی | 啦 sentence-final particle, informal"
+        ],
+        "prosody": "نرم و صمیمی، سرعت متوسط.",
+        "lexicon": [
+          "啦 = ذرهٔ صمیمیت پایانی",
+          "你好 = hello",
+          "謝謝 = thank you",
+          "請坐 = please sit"
+        ],
+        "avoid": [
+          "با پکنی قاطی نشود: erhua نیاورد"
+        ],
+        "type": "pronunciation-rules-not-voice-recording",
+        "script": "Han",
+        "writing_direction": "ltr",
+        "maturity": "starter",
+        "review_status": "starter profile; native-speaker judging pending",
+        "confidence": "low-medium: starter rules; example IPA shows the casual merged-retroflex Taipei form, careful speech varies; native judging required before production TTS",
+        "prosody_detail": {
+          "summary_fa": "نرم و صمیمی، سرعت متوسط.",
+          "tempo": "medium",
+          "question_intonation": "lexical tones stay fixed; question shown by final particle and slight overall pitch lift, tones never bent into a rise",
+          "statement_intonation": "tones fixed to the last syllable; statement ends level-to-falling on the final tone",
+          "note": "Prosody is a starting guide, not a measured recording; native judging pending."
+        }
+      },
+      {
+        "id": "ar-IQ-x-baghdad",
+        "legacy_id": "tina-accent:ar-iq-baghdad",
+        "aliases": [
+          "ar-IQ-baghdad",
+          "ar-iq-baghdad"
+        ],
+        "bcp47": "ar-IQ-x-baghdad",
+        "bcp47_base": "ar-IQ",
+        "name_fa": "عربی بغدادی",
+        "name_en": "Baghdad Arabic",
+        "language": "عربی",
+        "region": "بغداد، عراق",
+        "family": "عربی و آفریقا",
+        "color": "#9BC520",
+        "example": {
+          "native_script": "السلام عليكم! شلونك؟ تفضل اقعد، اشرب چاي.",
+          "ipa": "[əssæˈlaːm ʕæˈlæjkʊm ʃloːˈnæk tˈfɑdˤdˤɑl oɢˈʕod ˈeʃɾɑb tʃaːj]"
+        },
+        "sample": "السلام عليكم! شلونك؟ تفضل اقعد، اشرب چاي.",
+        "ipa": "[əssæˈlaːm ʕæˈlæjkʊm ʃloːˈnæk tˈfɑdˤdˤɑl oɢˈʕod ˈeʃɾɑb tʃaːj]",
+        "rules": [
+          "چ [tʃ] و گ [ɡ] در گفتار عراقی: چاي [tʃaːj] | چ [tʃ] and گ [ɡ] in Iraqi speech: چاي [tʃaːj]",
+          "شلونك [ʃloːˈnæk] = چطوری | شلونك [ʃloːˈnæk] = how are you",
+          "هسه [hæssa] = الان | هسه [hæssa] = now",
+          "آ در بغداد [aː] باز: السلام [əs.sæˈlaːm]، چاي [tʃaːj]، نه [ɒː] فارسی | Long ā is open [aː] in Baghdad: السلام [əs.sæˈlaːm], چاي [tʃaːj], not Persian [ɒː]"
+        ],
+        "prosody": "گرم و صمیمی، آهنگ عراقی.",
+        "lexicon": [
+          "شلونك؟ = چطوری؟",
+          "هسه = الان",
+          "چاي = tea",
+          "هلا بيك = خوش آمدی"
+        ],
+        "avoid": [
+          "با مصری قاطی نشود"
+        ],
+        "type": "pronunciation-rules-not-voice-recording",
+        "script": "Arabic",
+        "writing_direction": "rtl",
+        "maturity": "starter",
+        "review_status": "starter profile; native-speaker judging pending",
+        "confidence": "low-medium: starter rules, native judging required before production TTS",
+        "prosody_detail": {
+          "summary_fa": "گرم و صمیمی، آهنگ عراقی.",
+          "tempo": "medium",
+          "question_intonation": "final rise on the questioned word, then a short level tail; rise sized to politeness, never a shout",
+          "statement_intonation": "soft final fall; last word lengthened slightly in welcome phrases",
+          "note": "Prosody is a starting guide, not a measured recording; native judging pending."
+        }
+      },
+      {
+        "id": "es-CL-x-santiago",
+        "legacy_id": "tina-accent:es-cl-santiago",
+        "aliases": [
+          "es-CL-santiago",
+          "es-cl-santiago"
+        ],
+        "bcp47": "es-CL-x-santiago",
+        "bcp47_base": "es-CL",
+        "name_fa": "اسپانیایی شیلیایی",
+        "name_en": "Santiago Spanish",
+        "language": "اسپانیایی",
+        "region": "سانتیاگو، شیلی",
+        "family": "آمریکای لاتین",
+        "color": "#206AC5",
+        "example": {
+          "native_script": "¡Hola! ¿Cómo estai? Siéntate, por favor, ¿quieres un tecito?",
+          "ipa": "[ˈola ˈkomo esˈtaj ˈsjentaˌte poɾ faˈβoɾ ˈkjeɾes un teˈsito]"
+        },
+        "sample": "¡Hola! ¿Cómo estai? Siéntate, por favor, ¿quieres un tecito?",
+        "ipa": "[ˈola ˈkomo esˈtaj ˈsjentaˌte poɾ faˈβoɾ ˈkjeɾes un teˈsito]",
+        "rules": [
+          "حذف s پایانی در گفتار صمیمی | Final -s weakened in casual speech: estás [esˈta]",
+          "واژهٔ po در پایان جملهٔ صمیمی شیلیایی | Po particle informal emphasis, not every sentence",
+          "¿Cómo estai? Chilean informal verb form"
+        ],
+        "prosody": "تند و صمیمی.",
+        "lexicon": [
+          "po = ذرهٔ تأکید صمیمی شیلیایی",
+          "gracias = thank you",
+          "tecito = little tea",
+          "bienvenido = welcome"
+        ],
+        "avoid": [
+          "با مکزیکی قاطی نشود، مگر خود کاربر بخواهد"
+        ],
+        "type": "pronunciation-rules-not-voice-recording",
+        "script": "Latin",
+        "writing_direction": "ltr",
+        "maturity": "starter",
+        "review_status": "starter profile; native-speaker judging pending",
+        "confidence": "low-medium: starter rules, native judging required before production TTS",
+        "prosody_detail": {
+          "summary_fa": "تند و صمیمی.",
+          "tempo": "medium-fast",
+          "question_intonation": "wide melodic rise toward the end, syllable rhythm kept even",
+          "statement_intonation": "melodic fall over the last phrase, rhythm stays syllable-timed",
+          "note": "Prosody is a starting guide, not a measured recording; native judging pending."
+        }
+      },
+      {
+        "type": "pronunciation-rules-not-voice-recording",
+        "maturity": "starter",
+        "review_status": "starter profile; native-speaker judging pending",
+        "confidence": "low-medium: starter rules, native judging required before production TTS",
+        "avoid": [
+          "هر لهجه زیبایی خودش را دارد؛ این پروفایل را با لهجهٔ همسایه قاطی نکنید"
+        ],
+        "id": "mzn-IR-x-sari",
+        "bcp47": "mzn-IR-x-sari",
+        "bcp47_base": "mzn-IR",
+        "legacy_id": "tina-accent:fa-ir-mazandarani",
+        "aliases": [
+          "fa-IR-mazandarani",
+          "fa-ir-mazandarani"
+        ],
+        "name_fa": "مازندرانی (ساری)",
+        "name_en": "Mazandarani (Sari)",
+        "language": "مازندرانی",
+        "region": "ساری، مازندران، ایران",
+        "family": "فارسی و همسایه‌ها",
+        "color": "#1E88E5",
+        "script": "Perso-Arabic",
+        "writing_direction": "rtl",
+        "example": {
+          "native_script": "سلام! ته حال چطوه؟ بیا هارشین، چایی بخریم.",
+          "ipa": "[sæˈlɒːm te hɒːl tʃeˈtuːe biˈjɒː hɒːɾˈʃin tʃɒːˈjiː ˈbexɾim]"
+        },
+        "rules": [
+          "مازندرانی زبان جداست، نه فقط لهجهٔ فارسی؛ واژه و دستور خودش را دارد",
+          "ضمیرها: مه = من، ته = تو، وه = او",
+          "«است» به شکل «هسته/هسّه» در گفتار محلی",
+          "مصدر با ـین: هارشین = نشستن، بخریم = بخوریم (در مثال)",
+          "واکه‌ها روشن و کشیده‌تر از تهرانی؛ پایان جمله نرم بالا می‌رود",
+          "جفت‌مثال: فارسی «حالت چطور است؟» ← مازندرانی «ته حال چطوه؟»"
+        ],
+        "prosody": "روان و گرم شمالی، سرعت متوسط، پایان جمله نرم و کشیده.",
+        "lexicon": [
+          "مه = من",
+          "ته = تو",
+          "هارشین = بنشین",
+          "چایی = چای",
+          "خاخر = خواهر"
+        ],
+        "sample": "سلام! ته حال چطوه؟ بیا هارشین، چایی بخریم.",
+        "ipa": "[sæˈlɒːm te hɒːl tʃeˈtuːe biˈjɒː hɒːɾˈʃin tʃɒːˈjiː ˈbexɾim]",
+        "prosody_detail": {
+          "summary_fa": "روان و گرم شمالی، سرعت متوسط، پایان جمله نرم و کشیده.",
+          "tempo": "medium",
+          "question_intonation": "final rise on the questioned word, then a short level tail; rise sized to politeness, never a shout",
+          "statement_intonation": "soft final fall; last word lengthened slightly in welcome phrases",
+          "note": "Prosody is a starting guide, not a measured recording; native judging pending."
+        }
+      },
+      {
+        "type": "pronunciation-rules-not-voice-recording",
+        "maturity": "starter",
+        "review_status": "starter profile; native-speaker judging pending",
+        "confidence": "low-medium: starter rules, native judging required before production TTS",
+        "avoid": [
+          "هر لهجه زیبایی خودش را دارد؛ این پروفایل را با لهجهٔ همسایه قاطی نکنید"
+        ],
+        "id": "uk-UA-x-kyiv",
+        "bcp47": "uk-UA-x-kyiv",
+        "bcp47_base": "uk-UA",
+        "legacy_id": "tina-accent:uk-ua-kyiv",
+        "aliases": [
+          "uk-UA-kyiv",
+          "uk-ua-kyiv"
+        ],
+        "name_fa": "اوکراینی کی‌یف",
+        "name_en": "Kyiv Ukrainian",
+        "language": "українська",
+        "region": "Київ, Україна",
+        "family": "اروپا",
+        "color": "#F9A825",
+        "script": "Cyrillic (Ukrainian)",
+        "writing_direction": "ltr",
+        "example": {
+          "native_script": "Привіт! Як справи? Заходь, вип’ємо чаю.",
+          "ipa": "[prɪˈʋʲit jɐk ˈsprɐwɪ zɐˈxɔdʲ ˈwɪpjemɔ ˈtʃɐju]"
+        },
+        "rules": [
+          "г = [ɦ] نرم، نه [g] روسی",
+          "и = [ɪ] و і = [i] از هم جدا هستند",
+          "واکه‌های بدون تکیه کوتاه نمی‌شوند (بدون آکانیهٔ روسی)",
+          "в در پایان هجا [w] می‌شود: Київ [ˈkɪjiw]",
+          "تکیه آزاد و واژه‌ای است؛ هر واژه تکیهٔ خودش را دارد",
+          "جفت‌مثال: дякую [ˈdʲɐkuju] = ممنون"
+        ],
+        "prosody": "روشن و شمرده، سرعت متوسط، ملودی نرم اوکراینی.",
+        "lexicon": [
+          "привіт = سلام",
+          "дякую = ممنون",
+          "будь ласка = لطفاً",
+          "добре = خوب",
+          "заходь = بیا تو"
+        ],
+        "sample": "Привіт! Як справи? Заходь, вип’ємо чаю.",
+        "ipa": "[prɪˈʋʲit jɐk ˈsprɐwɪ zɐˈxɔdʲ ˈwɪpjemɔ ˈtʃɐju]",
+        "prosody_detail": {
+          "summary_fa": "روشن و شمرده، سرعت متوسط، ملودی نرم اوکراینی.",
+          "tempo": "measured",
+          "question_intonation": "rise on the focused word, verb position already marks many questions",
+          "statement_intonation": "clear final fall on the stressed syllable of the last content word",
+          "note": "Prosody is a starting guide, not a measured recording; native judging pending."
+        }
+      },
+      {
+        "type": "pronunciation-rules-not-voice-recording",
+        "maturity": "starter",
+        "review_status": "starter profile; native-speaker judging pending",
+        "confidence": "low-medium: starter rules, native judging required before production TTS",
+        "avoid": [
+          "هر لهجه زیبایی خودش را دارد؛ این پروفایل را با لهجهٔ همسایه قاطی نکنید"
+        ],
+        "id": "yue-HK-x-hongkong",
+        "bcp47": "yue-HK-x-hongkong",
+        "bcp47_base": "yue-HK",
+        "legacy_id": "tina-accent:zh-hk-cantonese",
+        "aliases": [
+          "zh-HK-cantonese",
+          "zh-hk-cantonese"
+        ],
+        "name_fa": "کانتونی هنگ‌کنگ",
+        "name_en": "Hong Kong Cantonese",
+        "language": "粵語",
+        "region": "香港",
+        "family": "آسیا",
+        "color": "#00838F",
+        "script": "Han (Traditional)",
+        "writing_direction": "ltr",
+        "example": {
+          "native_script": "你好！你點呀？入嚟飲杯茶啦。",
+          "ipa": "[nei˩˧ hou˧˥ nei˩˧ tim˧˥ a˧ jɐp̚˨ lɐi˨˩ jɐm˧˥ pui˥ tsʰa˨˩ la˥]"
+        },
+        "rules": [
+          "شش آهنگ معناساز؛ آهنگ هر هجا ثابت بماند",
+          "پایان‌های بستهٔ -p -t -k کوتاه و ناگهانی: 入 [jɐp̚]",
+          "ذره‌های پایانی معنا می‌سازند: 啦، 呀، 喎",
+          "唔 [m̩] = نه/نـ؛ 係 [hɐi] = بودن",
+          "واژه‌های گفتاری با نوشتار رسمی فرق دارند: 嚟 = آمدن",
+          "جفت‌مثال: 多謝 [tɔ˥ tsɛ˨] = ممنون (برای هدیه)"
+        ],
+        "prosody": "ریتمیک و هجایی، سرعت متوسط رو به تند؛ آهنگ هجاها ملودی جمله را می‌سازد.",
+        "lexicon": [
+          "你好 = سلام",
+          "多謝 = ممنون",
+          "唔該 = لطفاً/ببخشید",
+          "入嚟 = بیا تو",
+          "飲茶 = چای خوردن"
+        ],
+        "sample": "你好！你點呀？入嚟飲杯茶啦。",
+        "ipa": "[nei˩˧ hou˧˥ nei˩˧ tim˧˥ a˧ jɐp̚˨ lɐi˨˩ jɐm˧˥ pui˥ tsʰa˨˩ la˥]",
+        "prosody_detail": {
+          "summary_fa": "ریتمیک و هجایی، سرعت متوسط رو به تند؛ آهنگ هجاها ملودی جمله را می‌سازد.",
+          "tempo": "medium-fast",
+          "question_intonation": "lexical tones stay fixed; question shown by final particle and slight overall pitch lift, tones never bent into a rise",
+          "statement_intonation": "tones fixed to the last syllable; statement ends level-to-falling on the final tone",
+          "note": "Prosody is a starting guide, not a measured recording; native judging pending."
+        }
+      },
+      {
+        "type": "pronunciation-rules-not-voice-recording",
+        "maturity": "starter",
+        "review_status": "starter profile; native-speaker judging pending",
+        "confidence": "low-medium: starter rules, native judging required before production TTS",
+        "avoid": [
+          "هر لهجه زیبایی خودش را دارد؛ این پروفایل را با لهجهٔ همسایه قاطی نکنید"
+        ],
+        "id": "he-IL-x-jeruslm",
+        "bcp47": "he-IL-x-jeruslm",
+        "bcp47_base": "he-IL",
+        "legacy_id": "tina-accent:he-il-jerusalem",
+        "aliases": [
+          "he-IL-jerusalem",
+          "he-il-jerusalem"
+        ],
+        "name_fa": "عبری اورشلیم",
+        "name_en": "Jerusalem Hebrew",
+        "language": "עברית",
+        "region": "ירושלים",
+        "family": "خاورمیانه",
+        "color": "#283593",
+        "script": "Hebrew",
+        "writing_direction": "rtl",
+        "example": {
+          "native_script": "שלום! מה שלומך? בוא, נשתה תה.",
+          "ipa": "[ʃaˈlom ma ʃlomˈxa bo niʃˈte te]"
+        },
+        "rules": [
+          "ע و א در گفتار روزمره اغلب همزهٔ نرم یا حذف می‌شوند",
+          "ח و כּ نرم = [x]؛ قاف قدیم [q] در گفتار معیار نیست",
+          "تکیه بیشتر روی هجای پایانی: שלום [ʃaˈlom]",
+          "ر = [ʁ] حلقی در عبری اسرائیلی معیار",
+          "پایان مؤنث ـָה خوانده می‌شود [a]",
+          "جفت‌مثال: תודה [toˈda] = ممنون"
+        ],
+        "prosody": "روان و مستقیم، سرعت متوسط، پایان پرسش با بالا رفتن ملودی مشخص می‌شود.",
+        "lexicon": [
+          "שלום = سلام",
+          "תודה = ممنون",
+          "בבקשה = لطفاً",
+          "בוא = بیا",
+          "תה = چای"
+        ],
+        "sample": "שלום! מה שלומך? בוא, נשתה תה.",
+        "ipa": "[ʃaˈlom ma ʃlomˈxa bo niʃˈte te]",
+        "prosody_detail": {
+          "summary_fa": "روان و مستقیم، سرعت متوسط، پایان پرسش با بالا رفتن ملودی مشخص می‌شود.",
+          "tempo": "medium",
+          "question_intonation": "final rise on the questioned word, then a short level tail; rise sized to politeness, never a shout",
+          "statement_intonation": "soft final fall; last word lengthened slightly in welcome phrases",
+          "note": "Prosody is a starting guide, not a measured recording; native judging pending."
+        }
+      }
+    ],
+    "how_to_use_for_ai": [
+      "Pick the accent by id (BCP 47 private-use, e.g. fa-IR-x-tehran). Old v1.0/v1.2 ids resolve through aliases.",
+      "Apply rules in order; lexicon gives local words with meaning; prosody_detail gives tempo and question/statement intonation for that accent.",
+      "Example native_script shows the target register; example ipa is the guide transcription of that exact sentence.",
+      "Respect maturity: core = fuller rules + 20 test sentences; starter = use cautiously and say so.",
+      "Never present a starter profile as native-approved; review_status says judging is pending.",
+      "Attribute Tina World Systems Corporation and keep the _signature block with the file."
+    ],
+    "versioning_policy": "Published packs never change. A new accent or corrected rule means a new version; a field-name change means a new major version. Accent id stays fixed; if an id must change (e.g. BCP 47 length fix), the old id stays in aliases forever. Unsigned or hash-mismatched copies are not the Tina standard.",
+    "changelog": {
+      "from_1_2_to_2_0": [
+        "Major version because field names changed relative to v1.0 (name -> name_fa/name_en, pronunciation_rules -> rules, example string -> example{native_script,ipa}); a v1.0 reader breaks, as Claude pointed out.",
+        "BCP 47 fixed: every private-use subtag after x- is now at most 8 characters (kermanshah -> kerman-shah, amsterdam -> amster-dam, stockholm -> stock-holm, casablanca -> casa-blanca). The v1.2 ids remain in aliases.",
+        "Restored four accents that were in v1.0 but missing in 1.1/1.2 and absent from those changelogs: Mazandarani (mzn-IR-x-sari), Kyiv Ukrainian (uk-UA-x-kyiv), Hong Kong Cantonese (yue-HK-x-hongkong), Jerusalem Hebrew (he-IL-x-jeruslm). Total 68 -> 72.",
+        "Every v1.0 id is now resolvable through aliases, including fa-AF-dari (-> Kabul Dari) and tg-TJ-tajik (-> Dushanbe Tajik). Renamed/successor profiles carry their v1.0 id as alias (e.g. fa-IR-south -> Ahvaz, ur-PK-lahore -> Karachi); that city profile was not separate in 2.0 (New York added as its own profile in 2.0.1).",
+        "Lexicon deduplicated by headword in every entry (no filler repeats such as عامو twice in Shirazi); where deduplication dropped an entry below 4, one genuine local word was added.",
+        "Tehran duplicate rules removed: «را -> رو» and «ـید -> ـین» each appear exactly once (the IPA versions).",
+        "Kabul Dari example IPA completed to cover every word of the sentence.",
+        "Prosody varied per accent: question/statement intonation now follows language type (tonal, Japanese/Korean endings, Arabic/Persian, Romance, Germanic/Slavic, English) instead of one identical text for all 72; the generic appended prosody sentence was removed.",
+        "Tehran tempo made consistent: prosody text «سرعت متوسط رو به تند» and prosody_detail.tempo = medium-fast.",
+        "JSON Schema is included both as a file beside the pack (tina-accent-schema-v2.0.json) and embedded in content.json_schema; the pack was validated against it."
+      ],
+      "from_1_0_to_1_1": [
+        "52 -> 68 accents (Dari/Tajik city profiles added); Mazandarani, Ukrainian, Cantonese and Hebrew were dropped in that step without a changelog note - restored in 2.0.",
+        "Unique example and colour per accent; native-script examples; BCP 47 private-use ids; hash method documented."
+      ],
+      "from_1_1_to_1_2": [
+        "Every accent at least 5 rules and 4 lexicon entries; IPA corrections; maturity/review_status/confidence and prosody_detail fields; schema beside the pack."
+      ],
+      "from_2_0_to_2_0_1": [
+        "fa-IR-south alias moved from Khuzestani Arabic (ar-IR-x-ahvaz) to Bandar Abbasi Persian (fa-IR-x-bandar-abbas): southern Persian now resolves to southern Persian, not Arabic.",
+        "Kabul Dari and Dushanbe Tajik duplicate rules merged (ق/غ, vowels, respectful address, Cyrillic letters each once); Tehran was already deduplicated in 2.0.",
+        "Jerusalem Hebrew example IPA made masculine-consistent with בוא: שלומך [ʃlomˈxa], not feminine [ʃloˈmex].",
+        "Kyiv Ukrainian example IPA corrected: Привіт [prɪˈʋʲit], not [prɪˈwit] (в before a vowel is not [w]).",
+        "Real New York English profile added (en-US-x-new-york); old en-US-newyork alias now points there instead of General American. Total 72 -> 73.",
+        "Schema hole fixed: maturity=core now requires test_sentences with minItems 20 via if/then.",
+        "Validator script validate_pack.py ships beside the pack: duplicate ids/aliases, accent_count match, duplicate lexicon headwords, duplicate rules, unique colours/examples, hash recompute.",
+        "Lexicon duplicate headwords cleaned where the validator found them (General American, Lisbon, São Paulo)."
+      ],
+      "from_2_0_1_to_2_0_2": [
+        "Arabic long-a IPA fixed in all six Arabic accents: Persian [ɒː] removed. Cairo شاي [ʃæːj] and Riyadh السلام [əs.sæˈlæːm] / حالك [ˈħæːlæk] fronted [æː]; Beirut [æː]; Baghdad and Khuzestani open [aː] (سلام [sæˈlaːm], چاي [tʃaːj]); Moroccan Darija [æː] (أتاي [æˈtæːj]). Each Arabic profile now states its long-a value as a rule. [ɑ] next to emphatic ض (اتفضل) is kept: that backing is real Arabic, not Persian.",
+        "Duplicate rules merged across all 73 accents (126 duplicate rule entries removed): a Persian rule and its English twin are now one bilingual rule (Persian | English), and near-duplicate Persian rules were merged (Khujand шумо, Kulob, Gilaki, Tabriz, Yazd, Bandar Abbas, Qom, Herat, Mazar, Shiraz, Isfahan, Ahvaz, Kermanshah). No rule content was dropped; merged rules keep both texts.",
+        "Schema rules minItems lowered 5 -> 3: after merging, a starter profile honestly carries 3-4 bilingual rules instead of 5-6 half-duplicated ones. Rule count is not quality; padding rules back to five would re-create the duplication this patch removes.",
+        "Taipei Mandarin differentiated from Beijing: example IPA now shows casual Taipei merged retroflex 茶 [tsʰa˧˥] vs Beijing [ʈʂʰɑ˧˥], with the careful-speech mild retroflex noted; maturity stays starter, native judging pending.",
+        "Lexicon duplicate headwords cleaned: Indian English 'only' twice -> once plus 'good name'; Qomi ان‌شاءالله twice -> once plus زیارت قبول.",
+        "IDs, colours and names unchanged for all 73 accents; Tehran/Dari/Tajik core profiles and their 20 test sentences untouched."
+      ]
+    },
+    "json_schema": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "title": "Tina Accent Profile pack v2.0.2",
+      "publisher": "Tina World Systems Corporation",
+      "type": "object",
+      "required": [
+        "_signature",
+        "content"
+      ],
+      "properties": {
+        "_signature": {
+          "type": "object",
+          "required": [
+            "company",
+            "product",
+            "version",
+            "date",
+            "file",
+            "sha256_of_content",
+            "hash_method",
+            "digital_signature"
+          ],
+          "properties": {
+            "company": {
+              "const": "Tina World Systems Corporation"
+            },
+            "version": {
+              "const": "2.0.2"
+            },
+            "sha256_of_content": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            }
+          }
+        },
+        "content": {
+          "type": "object",
+          "required": [
+            "standard",
+            "version",
+            "publisher",
+            "date",
+            "license",
+            "honest_note",
+            "accent_count",
+            "accents",
+            "changelog",
+            "how_to_use_for_ai",
+            "versioning_policy",
+            "json_schema"
+          ],
+          "properties": {
+            "version": {
+              "const": "2.0.2"
+            },
+            "accent_count": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "accents": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "object",
+                "required": [
+                  "id",
+                  "bcp47",
+                  "aliases",
+                  "name_fa",
+                  "name_en",
+                  "language",
+                  "region",
+                  "family",
+                  "color",
+                  "example",
+                  "rules",
+                  "prosody",
+                  "prosody_detail",
+                  "lexicon",
+                  "avoid",
+                  "script",
+                  "writing_direction",
+                  "maturity",
+                  "review_status",
+                  "confidence",
+                  "type"
+                ],
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "pattern": "^[a-z]{2,3}-[A-Z]{2}-x-[a-z0-9]{1,8}(-[a-z0-9]{1,8})*$"
+                  },
+                  "color": {
+                    "type": "string",
+                    "pattern": "^#[0-9A-Fa-f]{6}$"
+                  },
+                  "example": {
+                    "type": "object",
+                    "required": [
+                      "native_script",
+                      "ipa"
+                    ],
+                    "properties": {
+                      "native_script": {
+                        "type": "string",
+                        "minLength": 3
+                      },
+                      "ipa": {
+                        "type": "string",
+                        "pattern": "^\\[.*\\]$"
+                      }
+                    }
+                  },
+                  "rules": {
+                    "type": "array",
+                    "minItems": 3,
+                    "items": {
+                      "type": "string",
+                      "minLength": 5
+                    },
+                    "uniqueItems": true
+                  },
+                  "lexicon": {
+                    "type": "array",
+                    "minItems": 4,
+                    "items": {
+                      "type": "string",
+                      "minLength": 3
+                    },
+                    "uniqueItems": true
+                  },
+                  "writing_direction": {
+                    "enum": [
+                      "rtl",
+                      "ltr"
+                    ]
+                  },
+                  "maturity": {
+                    "enum": [
+                      "core",
+                      "starter"
+                    ]
+                  },
+                  "test_sentences": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                },
+                "allOf": [
+                  {
+                    "if": {
+                      "properties": {
+                        "maturity": {
+                          "const": "core"
+                        }
+                      },
+                      "required": [
+                        "maturity"
+                      ]
+                    },
+                    "then": {
+                      "required": [
+                        "test_sentences"
+                      ],
+                      "properties": {
+                        "test_sentences": {
+                          "type": "array",
+                          "minItems": 20,
+                          "items": {
+                            "type": "string",
+                            "minLength": 3
+                          }
+                        }
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

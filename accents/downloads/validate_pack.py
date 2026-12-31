@@ -4,7 +4,7 @@ Schema alone cannot check cross-entry rules; this script does:
 duplicate ids, alias collisions, accent_count match, duplicate lexicon
 headwords, duplicate rules, unique colours/examples, core test sentences,
 BCP 47 private-use subtag length, and content hash recompute.
-Usage: python3 validate_pack.py tina-accents-full-pack-v2.0.1.json [schema.json]
+Usage: python3 validate_pack.py tina-accents-full-pack-v2.0.2.json [schema.json]
 Exit 0 = PASS, 1 = FAIL.
 """
 import json, hashlib, re, sys, collections
@@ -83,6 +83,19 @@ def main():
                 errors.append(f"{a.get('id')}: duplicate lexicon headword: {h} x{n}")
         if a.get("maturity") == "core" and len(a.get("test_sentences", [])) < 20:
             errors.append(f"{a.get('id')}: core profile with only {len(a.get('test_sentences', []))} test sentences (<20)")
+
+    # regression checks from Claude's v2.0.1 review (fixed in 2.0.2):
+    # no Persian [ɒ] in Arabic IPA fields; Taipei IPA differs from Beijing
+    by_id = {a.get("id"): a for a in accents}
+    for a in accents:
+        if a.get("id", "").startswith("ar-"):
+            for field, val in [("ipa", a.get("ipa", "")),
+                               ("example.ipa", a.get("example", {}).get("ipa", ""))]:
+                if "ɒ" in val:
+                    errors.append(f"{a.get('id')}: Persian [ɒ] in Arabic {field}: {val}")
+    bj, tp = by_id.get("zh-CN-x-beijing"), by_id.get("zh-TW-x-taipei")
+    if bj and tp and bj.get("ipa") == tp.get("ipa"):
+        errors.append("Taipei Mandarin IPA identical to Beijing (retroflex not differentiated)")
 
     # hash recompute
     sig = pack.get("_signature", {})

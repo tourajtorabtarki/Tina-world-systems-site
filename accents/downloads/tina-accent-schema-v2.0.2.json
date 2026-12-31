@@ -1,0 +1,185 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Tina Accent Profile pack v2.0.2",
+  "publisher": "Tina World Systems Corporation",
+  "type": "object",
+  "required": [
+    "_signature",
+    "content"
+  ],
+  "properties": {
+    "_signature": {
+      "type": "object",
+      "required": [
+        "company",
+        "product",
+        "version",
+        "date",
+        "file",
+        "sha256_of_content",
+        "hash_method",
+        "digital_signature"
+      ],
+      "properties": {
+        "company": {
+          "const": "Tina World Systems Corporation"
+        },
+        "version": {
+          "const": "2.0.2"
+        },
+        "sha256_of_content": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      }
+    },
+    "content": {
+      "type": "object",
+      "required": [
+        "standard",
+        "version",
+        "publisher",
+        "date",
+        "license",
+        "honest_note",
+        "accent_count",
+        "accents",
+        "changelog",
+        "how_to_use_for_ai",
+        "versioning_policy",
+        "json_schema"
+      ],
+      "properties": {
+        "version": {
+          "const": "2.0.2"
+        },
+        "accent_count": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "accents": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "bcp47",
+              "aliases",
+              "name_fa",
+              "name_en",
+              "language",
+              "region",
+              "family",
+              "color",
+              "example",
+              "rules",
+              "prosody",
+              "prosody_detail",
+              "lexicon",
+              "avoid",
+              "script",
+              "writing_direction",
+              "maturity",
+              "review_status",
+              "confidence",
+              "type"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[a-z]{2,3}-[A-Z]{2}-x-[a-z0-9]{1,8}(-[a-z0-9]{1,8})*$"
+              },
+              "color": {
+                "type": "string",
+                "pattern": "^#[0-9A-Fa-f]{6}$"
+              },
+              "example": {
+                "type": "object",
+                "required": [
+                  "native_script",
+                  "ipa"
+                ],
+                "properties": {
+                  "native_script": {
+                    "type": "string",
+                    "minLength": 3
+                  },
+                  "ipa": {
+                    "type": "string",
+                    "pattern": "^\\[.*\\]$"
+                  }
+                }
+              },
+              "rules": {
+                "type": "array",
+                "minItems": 3,
+                "items": {
+                  "type": "string",
+                  "minLength": 5
+                },
+                "uniqueItems": true
+              },
+              "lexicon": {
+                "type": "array",
+                "minItems": 4,
+                "items": {
+                  "type": "string",
+                  "minLength": 3
+                },
+                "uniqueItems": true
+              },
+              "writing_direction": {
+                "enum": [
+                  "rtl",
+                  "ltr"
+                ]
+              },
+              "maturity": {
+                "enum": [
+                  "core",
+                  "starter"
+                ]
+              },
+              "test_sentences": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "allOf": [
+              {
+                "if": {
+                  "properties": {
+                    "maturity": {
+                      "const": "core"
+                    }
+                  },
+                  "required": [
+                    "maturity"
+                  ]
+                },
+                "then": {
+                  "required": [
+                    "test_sentences"
+                  ],
+                  "properties": {
+                    "test_sentences": {
+                      "type": "array",
+                      "minItems": 20,
+                      "items": {
+                        "type": "string",
+                        "minLength": 3
+                      }
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}
